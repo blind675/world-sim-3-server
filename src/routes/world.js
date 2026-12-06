@@ -2,6 +2,7 @@
 
 const express = require('express');
 const { getWorld } = require('../world/world');
+const { TEMPERATURE_MODEL } = require('../world/climate');
 const { wrap } = require('../utils/wrap');
 
 const router = express.Router();
@@ -27,6 +28,7 @@ router.get('/meta', (req, res) => {
     cellSize: config.cellSize,
     chunkSize: config.chunkSize,
     wrapMode: config.wrapMode,
+    temperatureModel: TEMPERATURE_MODEL,
     terrain: {
       minHeight: config.terrain.minHeight,
       maxHeight: config.terrain.maxHeight,

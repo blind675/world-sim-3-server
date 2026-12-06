@@ -6,6 +6,7 @@ const { seasonalWave } = require('./seasons');
 // Weather is global for one simulated day. Its seed/day hash consumes no
 // simulation PRNG draws and requires no mutable state in the snapshot.
 const CLIMATE_MODEL_VERSION = 2;
+const TEMPERATURE_MODEL = Object.freeze({ polarCoolingC: 6, elevationCoolingCPerMetre: 0.08 });
 function weatherAt(config, tickCount) {
   const ticksPerDay = config.simulation.ticksPerDay || TICKS_PER_DAY;
   const day = Math.floor(tickCount / ticksPerDay);
@@ -24,7 +25,7 @@ function weatherAt(config, tickCount) {
 // makes the temperature continuous and smooth across the wrapped seam.
 function polarCoolingAt(y, worldHeight) {
   const wrappedY = ((y % worldHeight) + worldHeight) % worldHeight;
-  return 6 * (1 + Math.cos(2 * Math.PI * wrappedY / worldHeight)) / 2;
+  return TEMPERATURE_MODEL.polarCoolingC * (1 + Math.cos(2 * Math.PI * wrappedY / worldHeight)) / 2;
 }
 
 // Temperature is local; weather and season are shared by the current day.
@@ -37,7 +38,7 @@ function temperatureAt(config, height, tickCount, y = config.height / 2) {
   const altitude = Math.max(0, height - config.terrain.seaLevel);
   const seasonalOffset = 5 * seasonalWave(tickCount, ticksPerDay);
   return 22 + dailySwing + seasonalOffset - polarCoolingAt(y, config.height)
-    - altitude * 0.08 + weatherAt(config, tickCount).temperatureOffsetC;
+    - altitude * TEMPERATURE_MODEL.elevationCoolingCPerMetre + weatherAt(config, tickCount).temperatureOffsetC;
 }
 
 function thermalMultipliers(temperatureC) {
@@ -47,5 +48,5 @@ function thermalMultipliers(temperatureC) {
   };
 }
 
-module.exports = { CLIMATE_MODEL_VERSION, weatherAt, temperatureAt, polarCoolingAt,
+module.exports = { CLIMATE_MODEL_VERSION, TEMPERATURE_MODEL, weatherAt, temperatureAt, polarCoolingAt,
   thermalMultipliers };
