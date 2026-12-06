@@ -3,6 +3,7 @@
 const express = require('express');
 const { getWorld } = require('../world/world');
 const { TEMPERATURE_MODEL } = require('../world/climate');
+const { humidityAt } = require('../world/humidity');
 const { wrap } = require('../utils/wrap');
 
 const router = express.Router();
@@ -225,7 +226,7 @@ router.post('/chunks', (req, res, next) => {
 
 router.get('/cell', (req, res, next) => {
   try {
-    const { config, terrain } = getWorld();
+    const { config, terrain, simulation } = getWorld();
     const x = parseIntParam(req.query.x, NaN);
     const y = parseIntParam(req.query.y, NaN);
     if (!Number.isFinite(x) || !Number.isFinite(y)) {
@@ -242,6 +243,7 @@ router.get('/cell', (req, res, next) => {
       waterDepth: cell.waterDepth,
       baseMoveCost: cell.baseMoveCost === Infinity ? null : cell.baseMoveCost,
       blocksVision: cell.blocksVision,
+      ...humidityAt(config, terrain, wx, wy, simulation.getStatus().tickCount, cell),
     });
   } catch (e) {
     next(e);

@@ -72,6 +72,10 @@ test('production control routes require a valid bearer token', async () => {
     assert.ok(Number.isFinite(detail.serverTime));
     assert.ok(Number.isFinite(detail.lastTickAt));
     assert.equal(detail.temperatureC, agent.temperatureC);
+    const cell = await (await fetch(base + `/api/world/cell?x=${detail.x}&y=${detail.y}`)).json();
+    assert.ok(cell.airHumidityPct >= 15 && cell.airHumidityPct <= 100);
+    assert.equal(detail.airHumidityPct, cell.airHumidityPct);
+    assert.equal(detail.soilMoisturePct, cell.soilMoisturePct);
     for (const route of ['/api/agents/a-1/path', '/api/sim/step', '/api/admin/world/reset']) {
       const denied = await fetch(base + route, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' });
       assert.equal(denied.status, 401);

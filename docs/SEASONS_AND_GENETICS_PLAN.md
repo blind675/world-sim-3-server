@@ -1,6 +1,6 @@
 # Seasons, latitude, plants, and genetics
 
-**Status:** Phase 1, step 1 is implemented and its automated and local web checks pass on `staging`; native visual interaction remains unverified. Its [61-day comparison](baselines/season-step1-61d.md) shows increased hunger deaths, so longer balance work remains before a production release. The remaining steps and all of Phase 2 are plans, not current simulation behavior. The [roadmap](SIMULATION_ROADMAP.md) tracks releases. Backend state remains authoritative; web and mobile are read-only viewers.
+**Status:** Phase 1 has seasonal climate and the first humidity model on `staging`. Step 2 adds local air humidity and soil moisture readings. Step 3 will use those readings to tune food growth. The [61-day seasonal comparison](baselines/season-step1-61d.md) shows increased hunger deaths, so longer balance work remains before a production release. The [roadmap](SIMULATION_ROADMAP.md) tracks releases.
 
 ## Starting point and world shape
 
@@ -22,15 +22,15 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 
 ### Step 2. Air humidity and soil moisture
 
-- Start with air relative humidity (0–100%) derived from seeded daily weather, local temperature, latitude, and proximity to water. Make the field smooth across chunk and world seams. Report it as a local percentage in agent/tile details and the read-only API. Avoid a new full-world mutable air grid.
-- Soil moisture is different: rain should wet soil, while sunny heat and plant uptake gradually dry it. Track a coarse, bounded, persistent moisture value for active land patches or resource locations; avoid one saved value per world cell. Derive inactive patch moisture from deterministic weather history or a stable baseline, so visiting a chunk does not change it. Specify update cadence and snapshot migration before implementation.
-- First use soil moisture to change fruiting and regrowth for a small set of plants. Protect a minimum food supply and measure winter/drought survival before letting humidity change agent metabolism. Air humidity could later reduce heat-driven thirst in damp weather and increase it in dry heat, within the existing bounded survival budget.
-- Optionally tint damp soil or add light dry-ground cues. Keep snow/frost temperature-driven and water/agents/paths readable. Test drought and rain recovery, wrapping continuity, exact replay after restore, snapshot size, and tick cost.
+- **Implemented.** Local air humidity responds to weather, temperature, and nearby water. Soil moisture rises during rain and gradually dries in heat. It reconstructs the previous 14 days of seeded weather at the current location, so the saved clock is sufficient to recover the same readings after a restart.
+- The [climate model](CLIMATE_MODEL.md#humidity) describes the sampling rules and read-only agent and tile fields. Web shows both inspectors. Mobile shows the readings in the agent inspector.
+- Evaluate moisture ranges at coastal and inland locations across seasons before selecting plant thresholds. A soil moisture layer can help compare regions later. Add plant uptake only if rainfall and drying alone leave a gap in measured behavior.
 
 ### Step 3. Seasonal plants and food
 
 - Add an optional biological `lifeForm` such as `plant`, `fungus`, or `none` alongside the existing use category (`food`, `material`, etc.). A berry bush is plant+food, a tree or reed plant+material, a mushroom fungus+food, and fallen wood nonliving material. Do not recast mushrooms as plants or treat every material as living.
 - Give living definitions bounded climate/season rules for fruiting, yield, and regrowth. Start with berry bushes and mushrooms. Keep some winter food available while measuring scarcity, rather than shutting all food off. Seeded static positions and IDs remain stable across seasons; viewing a chunk must not advance growth.
+- Apply a modest soil moisture effect when scheduling regrowth for those first definitions. Compare fixed seed runs with and without that effect during wet spells, droughts, and winter before widening it to more species.
 - Regrowth and dynamic offspring must advance from simulation ticks and saved sparse timers/overrides. Avoid scanning every cell or serializing the whole world. Pin the changed object-catalogue schema and migrate the exact deployed catalogue without resetting live stock or timers.
 - Expose current availability in read-only object details. Visual changes such as leaf colour or snow are optional and must not hide resource state.
 
@@ -38,6 +38,7 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 
 - Add a bounded cold walking penalty, initially no more than about 10–15%, and make path timing/interpolation match the server. Keep cold's existing hunger cost and heat's existing thirst cost. Consider a separate small cold-related thirst cost only after measuring the combined effects.
 - Add genetic cold/heat tolerance only in Phase 2. Until then all agents use the same thermal rules. Prevent stacked winter darkness, slow travel, food scarcity, and metabolism from making extinction automatic.
+- Revisit air humidity and heat stress after the food balance runs. A small humidity modifier to heat-related thirst can share the existing cap if the measurements support it.
 
 ### Step 5. Balance and release gate
 

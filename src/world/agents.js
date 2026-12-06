@@ -10,6 +10,7 @@ const { splitmix32 } = require('../utils/prng');
 const { wrap } = require('../utils/wrap');
 const { circadianTypeFor, effectiveVisionRange } = require('./rhythm');
 const { temperatureAt } = require('./climate');
+const { humidityAt } = require('./humidity');
 const { loadAgentTemplate } = require('./agentTemplate');
 const crypto = require('node:crypto');
 
@@ -195,6 +196,7 @@ function createAgentStore(config, terrain, chunkIndex, agentTemplate = loadAgent
   function detailView(a, currentTick) {
     return {
       ...publicView(a, currentTick),
+      ...humidityAt(config, terrain, a.x, a.y, currentTick),
       inventory: a.inventory.slice(),
       memory: a.memory.map(serializeMemoryEntry),
       path: a.path.slice(a.pathIndex),
