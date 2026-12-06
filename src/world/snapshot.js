@@ -209,7 +209,10 @@ function createSnapshotStore(directory, config, objectCatalog, {
       && reproductionPolicy.hash !== M10_REPRODUCTION_HASH) {
       throw new Error('Snapshot reproduction policy mismatch: legacy snapshot requires the built-in policy');
     }
-    if (document.climateModelVersion !== undefined && document.climateModelVersion !== CLIMATE_MODEL_VERSION) {
+    // Version 1 has no extra mutable climate state. Its exact saved world can
+    // continue under the new tick/latitude-derived rules without a reset.
+    if (document.climateModelVersion !== undefined && document.climateModelVersion !== 1
+      && document.climateModelVersion !== CLIMATE_MODEL_VERSION) {
       throw new Error(`Snapshot climate model version ${document.climateModelVersion} is incompatible with ${CLIMATE_MODEL_VERSION}`);
     }
     const bytes = JSON.stringify(document.state);

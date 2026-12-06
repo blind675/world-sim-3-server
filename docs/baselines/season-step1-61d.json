@@ -1,0 +1,1718 @@
+{
+  "reportVersion": 2,
+  "mode": "natural",
+  "method": "ordinary ticks from birth",
+  "limits": "Offline reduced world/agent settings are not production 5120-cell survival evidence. The elder cohort skips 499 days; timing and RSS are host dependent. Death records retain 1000 entries.",
+  "settings": {
+    "mode": "natural",
+    "seeds": [
+      20260420,
+      20260421,
+      20260422
+    ],
+    "ticks": 21960,
+    "agents": 12,
+    "width": 512,
+    "height": 512,
+    "output": "/tmp/season-step1-population.json",
+    "policyPath": null
+  },
+  "worldConfig": {
+    "seed": 20260420,
+    "width": 5120,
+    "height": 5120,
+    "cellSize": 1,
+    "chunkSize": 64,
+    "terrainCacheMaxChunks": 256,
+    "wrapMode": "toroidal",
+    "terrain": {
+      "minHeight": -10,
+      "maxHeight": 80,
+      "seaLevel": 0
+    },
+    "simulation": {
+      "tickMs": 10000,
+      "ticksPerDay": 360
+    },
+    "agents": {
+      "count": 50,
+      "deepWaterThreshold": 1.2,
+      "moveCellsPerStep": 32
+    },
+    "survival": {
+      "hungerDecayRate": 0.0003968253968253968,
+      "thirstDecayRate": 0.000925925925925926,
+      "tirednessDecayRate": 0.001388888888888889,
+      "hungerThreshold": 0.2,
+      "thirstThreshold": 0.15,
+      "tirednessThreshold": 0.35,
+      "actionTicks": 8,
+      "actionRestoreRate": 0.05,
+      "foodRegrowTicks": 500,
+      "foodSpreadRadius": 15,
+      "foodSpreadChance": 0.02,
+      "foodSpreadInterval": 200,
+      "foodDensityRadius": 10,
+      "foodDensityMax": 4,
+      "foodStock": 3,
+      "drinkActionTicks": 4,
+      "drinkRestoreRate": 0.15,
+      "restActionTicks": 120,
+      "restRestoreRate": 0.004,
+      "fruitHydration": 0.2
+    },
+    "perception": {
+      "coneDeg": 100,
+      "coneHalfAngleRad": 0.8726646259971648,
+      "nearRadius": 4,
+      "memoryDecayFloor": 0.02,
+      "entityMemoryDecayRate": 0.002,
+      "clusterRadius": 10,
+      "clusterMinCount": 3,
+      "clusterDecayMultiplier": 100
+    },
+    "altitude": {
+      "uphillPenaltyMultiplier": 1.5,
+      "downhillBonusMultiplier": 0.9,
+      "altitudeDiffThreshold": 0.5,
+      "foodAltitudeBiasStrength": 0.7,
+      "restAltitudeBiasStrength": 0.6,
+      "preferredAltitudeMax": 30
+    }
+  },
+  "reproductionPolicyHash": "deec1f8b0183e40d07f5b4780dc6835b8df8b84f78b3819563a127b6dc219868",
+  "seeds": [
+    {
+      "seed": 20260420,
+      "ticksRun": 21960,
+      "elapsedDays": 61,
+      "births": 8,
+      "deaths": 10,
+      "deathsByCause": {
+        "hunger": 10
+      },
+      "alive": 10,
+      "maxLiving": 12,
+      "populationCap": 60,
+      "firstExtinctionTick": null,
+      "ageDays": {
+        "min": 2.3333333333333335,
+        "median": 29.33,
+        "max": 61
+      },
+      "traits": {
+        "visionRange": {
+          "min": 18,
+          "median": 20,
+          "max": 21
+        },
+        "memoryCapacity": {
+          "min": 45,
+          "median": 50,
+          "max": 54
+        },
+        "memoryDecayRate": {
+          "min": 0.00955,
+          "median": 0.01,
+          "max": 0.01153
+        },
+        "moveSpeed": {
+          "min": 0.97359,
+          "median": 1,
+          "max": 1.04997
+        }
+      },
+      "travelCells": 1067360,
+      "totalMemoryEntries": 482,
+      "foodServingsConsumed": 178,
+      "fruitPickups": 157,
+      "carriedMeals": 154,
+      "carriedAgentTicks": 48777,
+      "tickP50Ms": 2.76,
+      "tickP95Ms": 23.11,
+      "peakSampledRssBytes": 236605440,
+      "initialSnapshotBytes": 8892,
+      "finalSnapshotBytes": 91943,
+      "finalBackupBytes": 83106,
+      "maxSnapshotBytes": 130382,
+      "daily": [
+        {
+          "elapsedDays": 1,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 44104,
+          "backupBytes": 8892
+        },
+        {
+          "elapsedDays": 2,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 89195,
+          "backupBytes": 44104
+        },
+        {
+          "elapsedDays": 3,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 116274,
+          "backupBytes": 89195
+        },
+        {
+          "elapsedDays": 4,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 118582,
+          "backupBytes": 116274
+        },
+        {
+          "elapsedDays": 5,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 130382,
+          "backupBytes": 118582
+        },
+        {
+          "elapsedDays": 6,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 125285,
+          "backupBytes": 130382
+        },
+        {
+          "elapsedDays": 7,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 75736,
+          "backupBytes": 125285
+        },
+        {
+          "elapsedDays": 8,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 76526,
+          "backupBytes": 75736
+        },
+        {
+          "elapsedDays": 9,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 78715,
+          "backupBytes": 76526
+        },
+        {
+          "elapsedDays": 10,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 76685,
+          "backupBytes": 78715
+        },
+        {
+          "elapsedDays": 11,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 77460,
+          "backupBytes": 76685
+        },
+        {
+          "elapsedDays": 12,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 76656,
+          "backupBytes": 77460
+        },
+        {
+          "elapsedDays": 13,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 79280,
+          "backupBytes": 76656
+        },
+        {
+          "elapsedDays": 14,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 76437,
+          "backupBytes": 79280
+        },
+        {
+          "elapsedDays": 15,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 84994,
+          "backupBytes": 76437
+        },
+        {
+          "elapsedDays": 16,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 78847,
+          "backupBytes": 84994
+        },
+        {
+          "elapsedDays": 17,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 62797,
+          "backupBytes": 78847
+        },
+        {
+          "elapsedDays": 18,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 60139,
+          "backupBytes": 62797
+        },
+        {
+          "elapsedDays": 19,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 68619,
+          "backupBytes": 60139
+        },
+        {
+          "elapsedDays": 20,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 71015,
+          "backupBytes": 68619
+        },
+        {
+          "elapsedDays": 21,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65422,
+          "backupBytes": 71015
+        },
+        {
+          "elapsedDays": 22,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 70941,
+          "backupBytes": 65422
+        },
+        {
+          "elapsedDays": 23,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 68244,
+          "backupBytes": 70941
+        },
+        {
+          "elapsedDays": 24,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 70974,
+          "backupBytes": 68244
+        },
+        {
+          "elapsedDays": 25,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 43651,
+          "backupBytes": 70974
+        },
+        {
+          "elapsedDays": 26,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 45601,
+          "backupBytes": 43651
+        },
+        {
+          "elapsedDays": 27,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 45276,
+          "backupBytes": 45601
+        },
+        {
+          "elapsedDays": 28,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 46115,
+          "backupBytes": 45276
+        },
+        {
+          "elapsedDays": 29,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 46251,
+          "backupBytes": 46115
+        },
+        {
+          "elapsedDays": 30,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 49120,
+          "backupBytes": 46251
+        },
+        {
+          "elapsedDays": 31,
+          "alive": 5,
+          "births": 0,
+          "deaths": 7,
+          "primaryBytes": 46292,
+          "backupBytes": 49120
+        },
+        {
+          "elapsedDays": 32,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 53434,
+          "backupBytes": 46292
+        },
+        {
+          "elapsedDays": 33,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 56563,
+          "backupBytes": 53434
+        },
+        {
+          "elapsedDays": 34,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 60867,
+          "backupBytes": 56563
+        },
+        {
+          "elapsedDays": 35,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 62648,
+          "backupBytes": 60867
+        },
+        {
+          "elapsedDays": 36,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 66375,
+          "backupBytes": 62648
+        },
+        {
+          "elapsedDays": 37,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 66134,
+          "backupBytes": 66375
+        },
+        {
+          "elapsedDays": 38,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 63410,
+          "backupBytes": 66134
+        },
+        {
+          "elapsedDays": 39,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 67305,
+          "backupBytes": 63410
+        },
+        {
+          "elapsedDays": 40,
+          "alive": 7,
+          "births": 2,
+          "deaths": 7,
+          "primaryBytes": 65959,
+          "backupBytes": 67305
+        },
+        {
+          "elapsedDays": 41,
+          "alive": 8,
+          "births": 3,
+          "deaths": 7,
+          "primaryBytes": 69232,
+          "backupBytes": 65959
+        },
+        {
+          "elapsedDays": 42,
+          "alive": 8,
+          "births": 3,
+          "deaths": 7,
+          "primaryBytes": 76143,
+          "backupBytes": 69232
+        },
+        {
+          "elapsedDays": 43,
+          "alive": 8,
+          "births": 3,
+          "deaths": 7,
+          "primaryBytes": 76194,
+          "backupBytes": 76143
+        },
+        {
+          "elapsedDays": 44,
+          "alive": 8,
+          "births": 4,
+          "deaths": 8,
+          "primaryBytes": 69649,
+          "backupBytes": 76194
+        },
+        {
+          "elapsedDays": 45,
+          "alive": 8,
+          "births": 4,
+          "deaths": 8,
+          "primaryBytes": 73987,
+          "backupBytes": 69649
+        },
+        {
+          "elapsedDays": 46,
+          "alive": 8,
+          "births": 4,
+          "deaths": 8,
+          "primaryBytes": 72260,
+          "backupBytes": 73987
+        },
+        {
+          "elapsedDays": 47,
+          "alive": 8,
+          "births": 4,
+          "deaths": 8,
+          "primaryBytes": 69874,
+          "backupBytes": 72260
+        },
+        {
+          "elapsedDays": 48,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "primaryBytes": 66455,
+          "backupBytes": 69874
+        },
+        {
+          "elapsedDays": 49,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "primaryBytes": 68821,
+          "backupBytes": 66455
+        },
+        {
+          "elapsedDays": 50,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "primaryBytes": 74216,
+          "backupBytes": 68821
+        },
+        {
+          "elapsedDays": 51,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 76168,
+          "backupBytes": 74216
+        },
+        {
+          "elapsedDays": 52,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 77341,
+          "backupBytes": 76168
+        },
+        {
+          "elapsedDays": 53,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 91108,
+          "backupBytes": 77341
+        },
+        {
+          "elapsedDays": 54,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 82631,
+          "backupBytes": 91108
+        },
+        {
+          "elapsedDays": 55,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 77092,
+          "backupBytes": 82631
+        },
+        {
+          "elapsedDays": 56,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 78270,
+          "backupBytes": 77092
+        },
+        {
+          "elapsedDays": 57,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 86537,
+          "backupBytes": 78270
+        },
+        {
+          "elapsedDays": 58,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 81937,
+          "backupBytes": 86537
+        },
+        {
+          "elapsedDays": 59,
+          "alive": 10,
+          "births": 8,
+          "deaths": 10,
+          "primaryBytes": 86712,
+          "backupBytes": 81937
+        },
+        {
+          "elapsedDays": 60,
+          "alive": 10,
+          "births": 8,
+          "deaths": 10,
+          "primaryBytes": 83106,
+          "backupBytes": 86712
+        },
+        {
+          "elapsedDays": 61,
+          "alive": 10,
+          "births": 8,
+          "deaths": 10,
+          "primaryBytes": 91943,
+          "backupBytes": 83106
+        }
+      ]
+    },
+    {
+      "seed": 20260421,
+      "ticksRun": 21960,
+      "elapsedDays": 61,
+      "births": 7,
+      "deaths": 12,
+      "deathsByCause": {
+        "hunger": 12
+      },
+      "alive": 7,
+      "maxLiving": 12,
+      "populationCap": 60,
+      "firstExtinctionTick": null,
+      "ageDays": {
+        "min": 2.7777777777777777,
+        "median": 29.61,
+        "max": 61
+      },
+      "traits": {
+        "visionRange": {
+          "min": 18,
+          "median": 20,
+          "max": 21
+        },
+        "memoryCapacity": {
+          "min": 47,
+          "median": 50,
+          "max": 53
+        },
+        "memoryDecayRate": {
+          "min": 0.00832,
+          "median": 0.01,
+          "max": 0.01173
+        },
+        "moveSpeed": {
+          "min": 0.96148,
+          "median": 1,
+          "max": 1.01809
+        }
+      },
+      "travelCells": 1063141,
+      "totalMemoryEntries": 331,
+      "foodServingsConsumed": 190,
+      "fruitPickups": 108,
+      "carriedMeals": 107,
+      "carriedAgentTicks": 33568,
+      "tickP50Ms": 3.15,
+      "tickP95Ms": 23.21,
+      "peakSampledRssBytes": 344952832,
+      "initialSnapshotBytes": 8962,
+      "finalSnapshotBytes": 63490,
+      "finalBackupBytes": 62980,
+      "maxSnapshotBytes": 124895,
+      "daily": [
+        {
+          "elapsedDays": 1,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 54984,
+          "backupBytes": 8962
+        },
+        {
+          "elapsedDays": 2,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 101193,
+          "backupBytes": 54984
+        },
+        {
+          "elapsedDays": 3,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 118620,
+          "backupBytes": 101193
+        },
+        {
+          "elapsedDays": 4,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 124895,
+          "backupBytes": 118620
+        },
+        {
+          "elapsedDays": 5,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 116573,
+          "backupBytes": 124895
+        },
+        {
+          "elapsedDays": 6,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 122765,
+          "backupBytes": 116573
+        },
+        {
+          "elapsedDays": 7,
+          "alive": 9,
+          "births": 0,
+          "deaths": 3,
+          "primaryBytes": 85594,
+          "backupBytes": 122765
+        },
+        {
+          "elapsedDays": 8,
+          "alive": 9,
+          "births": 0,
+          "deaths": 3,
+          "primaryBytes": 82358,
+          "backupBytes": 85594
+        },
+        {
+          "elapsedDays": 9,
+          "alive": 9,
+          "births": 0,
+          "deaths": 3,
+          "primaryBytes": 86941,
+          "backupBytes": 82358
+        },
+        {
+          "elapsedDays": 10,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 78774,
+          "backupBytes": 86941
+        },
+        {
+          "elapsedDays": 11,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 80258,
+          "backupBytes": 78774
+        },
+        {
+          "elapsedDays": 12,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 81945,
+          "backupBytes": 80258
+        },
+        {
+          "elapsedDays": 13,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 81131,
+          "backupBytes": 81945
+        },
+        {
+          "elapsedDays": 14,
+          "alive": 8,
+          "births": 0,
+          "deaths": 4,
+          "primaryBytes": 79012,
+          "backupBytes": 81131
+        },
+        {
+          "elapsedDays": 15,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65144,
+          "backupBytes": 79012
+        },
+        {
+          "elapsedDays": 16,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 70508,
+          "backupBytes": 65144
+        },
+        {
+          "elapsedDays": 17,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65198,
+          "backupBytes": 70508
+        },
+        {
+          "elapsedDays": 18,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 68013,
+          "backupBytes": 65198
+        },
+        {
+          "elapsedDays": 19,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 62326,
+          "backupBytes": 68013
+        },
+        {
+          "elapsedDays": 20,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65038,
+          "backupBytes": 62326
+        },
+        {
+          "elapsedDays": 21,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 64983,
+          "backupBytes": 65038
+        },
+        {
+          "elapsedDays": 22,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65318,
+          "backupBytes": 64983
+        },
+        {
+          "elapsedDays": 23,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 65316,
+          "backupBytes": 65318
+        },
+        {
+          "elapsedDays": 24,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "primaryBytes": 68367,
+          "backupBytes": 65316
+        },
+        {
+          "elapsedDays": 25,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54327,
+          "backupBytes": 68367
+        },
+        {
+          "elapsedDays": 26,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 57334,
+          "backupBytes": 54327
+        },
+        {
+          "elapsedDays": 27,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54332,
+          "backupBytes": 57334
+        },
+        {
+          "elapsedDays": 28,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54354,
+          "backupBytes": 54332
+        },
+        {
+          "elapsedDays": 29,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 57631,
+          "backupBytes": 54354
+        },
+        {
+          "elapsedDays": 30,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 58477,
+          "backupBytes": 57631
+        },
+        {
+          "elapsedDays": 31,
+          "alive": 7,
+          "births": 1,
+          "deaths": 6,
+          "primaryBytes": 63653,
+          "backupBytes": 58477
+        },
+        {
+          "elapsedDays": 32,
+          "alive": 8,
+          "births": 2,
+          "deaths": 6,
+          "primaryBytes": 72951,
+          "backupBytes": 63653
+        },
+        {
+          "elapsedDays": 33,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 76889,
+          "backupBytes": 72951
+        },
+        {
+          "elapsedDays": 34,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 75733,
+          "backupBytes": 76889
+        },
+        {
+          "elapsedDays": 35,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 86260,
+          "backupBytes": 75733
+        },
+        {
+          "elapsedDays": 36,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 87840,
+          "backupBytes": 86260
+        },
+        {
+          "elapsedDays": 37,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 88784,
+          "backupBytes": 87840
+        },
+        {
+          "elapsedDays": 38,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 91713,
+          "backupBytes": 88784
+        },
+        {
+          "elapsedDays": 39,
+          "alive": 10,
+          "births": 4,
+          "deaths": 6,
+          "primaryBytes": 92306,
+          "backupBytes": 91713
+        },
+        {
+          "elapsedDays": 40,
+          "alive": 9,
+          "births": 4,
+          "deaths": 7,
+          "primaryBytes": 87990,
+          "backupBytes": 92306
+        },
+        {
+          "elapsedDays": 41,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 78322,
+          "backupBytes": 87990
+        },
+        {
+          "elapsedDays": 42,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 80950,
+          "backupBytes": 78322
+        },
+        {
+          "elapsedDays": 43,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 83260,
+          "backupBytes": 80950
+        },
+        {
+          "elapsedDays": 44,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 85464,
+          "backupBytes": 83260
+        },
+        {
+          "elapsedDays": 45,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 91208,
+          "backupBytes": 85464
+        },
+        {
+          "elapsedDays": 46,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 79542,
+          "backupBytes": 91208
+        },
+        {
+          "elapsedDays": 47,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "primaryBytes": 83548,
+          "backupBytes": 79542
+        },
+        {
+          "elapsedDays": 48,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66253,
+          "backupBytes": 83548
+        },
+        {
+          "elapsedDays": 49,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66310,
+          "backupBytes": 66253
+        },
+        {
+          "elapsedDays": 50,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66647,
+          "backupBytes": 66310
+        },
+        {
+          "elapsedDays": 51,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 60298,
+          "backupBytes": 66647
+        },
+        {
+          "elapsedDays": 52,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 61907,
+          "backupBytes": 60298
+        },
+        {
+          "elapsedDays": 53,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 64454,
+          "backupBytes": 61907
+        },
+        {
+          "elapsedDays": 54,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 67144,
+          "backupBytes": 64454
+        },
+        {
+          "elapsedDays": 55,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66843,
+          "backupBytes": 67144
+        },
+        {
+          "elapsedDays": 56,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66681,
+          "backupBytes": 66843
+        },
+        {
+          "elapsedDays": 57,
+          "alive": 7,
+          "births": 6,
+          "deaths": 11,
+          "primaryBytes": 66659,
+          "backupBytes": 66681
+        },
+        {
+          "elapsedDays": 58,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "primaryBytes": 52924,
+          "backupBytes": 66659
+        },
+        {
+          "elapsedDays": 59,
+          "alive": 7,
+          "births": 7,
+          "deaths": 12,
+          "primaryBytes": 59386,
+          "backupBytes": 52924
+        },
+        {
+          "elapsedDays": 60,
+          "alive": 7,
+          "births": 7,
+          "deaths": 12,
+          "primaryBytes": 62980,
+          "backupBytes": 59386
+        },
+        {
+          "elapsedDays": 61,
+          "alive": 7,
+          "births": 7,
+          "deaths": 12,
+          "primaryBytes": 63490,
+          "backupBytes": 62980
+        }
+      ]
+    },
+    {
+      "seed": 20260422,
+      "ticksRun": 21960,
+      "elapsedDays": 61,
+      "births": 9,
+      "deaths": 13,
+      "deathsByCause": {
+        "hunger": 13
+      },
+      "alive": 8,
+      "maxLiving": 12,
+      "populationCap": 60,
+      "firstExtinctionTick": null,
+      "ageDays": {
+        "min": 0.5555555555555556,
+        "median": 61,
+        "max": 61
+      },
+      "traits": {
+        "visionRange": {
+          "min": 20,
+          "median": 20,
+          "max": 22
+        },
+        "memoryCapacity": {
+          "min": 48,
+          "median": 50,
+          "max": 50
+        },
+        "memoryDecayRate": {
+          "min": 0.00909,
+          "median": 0.01,
+          "max": 0.01193
+        },
+        "moveSpeed": {
+          "min": 0.97965,
+          "median": 1,
+          "max": 1.01515
+        }
+      },
+      "travelCells": 1056806,
+      "totalMemoryEntries": 354,
+      "foodServingsConsumed": 167,
+      "fruitPickups": 147,
+      "carriedMeals": 143,
+      "carriedAgentTicks": 46191,
+      "tickP50Ms": 2.92,
+      "tickP95Ms": 23.54,
+      "peakSampledRssBytes": 349732864,
+      "initialSnapshotBytes": 8961,
+      "finalSnapshotBytes": 71028,
+      "finalBackupBytes": 74399,
+      "maxSnapshotBytes": 122005,
+      "daily": [
+        {
+          "elapsedDays": 1,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 49104,
+          "backupBytes": 8961
+        },
+        {
+          "elapsedDays": 2,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 91097,
+          "backupBytes": 49104
+        },
+        {
+          "elapsedDays": 3,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 121125,
+          "backupBytes": 91097
+        },
+        {
+          "elapsedDays": 4,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 120648,
+          "backupBytes": 121125
+        },
+        {
+          "elapsedDays": 5,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 119376,
+          "backupBytes": 120648
+        },
+        {
+          "elapsedDays": 6,
+          "alive": 12,
+          "births": 0,
+          "deaths": 0,
+          "primaryBytes": 122005,
+          "backupBytes": 119376
+        },
+        {
+          "elapsedDays": 7,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54359,
+          "backupBytes": 122005
+        },
+        {
+          "elapsedDays": 8,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 55659,
+          "backupBytes": 54359
+        },
+        {
+          "elapsedDays": 9,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 56929,
+          "backupBytes": 55659
+        },
+        {
+          "elapsedDays": 10,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 56963,
+          "backupBytes": 56929
+        },
+        {
+          "elapsedDays": 11,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 57012,
+          "backupBytes": 56963
+        },
+        {
+          "elapsedDays": 12,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 59083,
+          "backupBytes": 57012
+        },
+        {
+          "elapsedDays": 13,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 59500,
+          "backupBytes": 59083
+        },
+        {
+          "elapsedDays": 14,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 61007,
+          "backupBytes": 59500
+        },
+        {
+          "elapsedDays": 15,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 59839,
+          "backupBytes": 61007
+        },
+        {
+          "elapsedDays": 16,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 63426,
+          "backupBytes": 59839
+        },
+        {
+          "elapsedDays": 17,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 60068,
+          "backupBytes": 63426
+        },
+        {
+          "elapsedDays": 18,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 61405,
+          "backupBytes": 60068
+        },
+        {
+          "elapsedDays": 19,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54091,
+          "backupBytes": 61405
+        },
+        {
+          "elapsedDays": 20,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 53682,
+          "backupBytes": 54091
+        },
+        {
+          "elapsedDays": 21,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 53804,
+          "backupBytes": 53682
+        },
+        {
+          "elapsedDays": 22,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 52942,
+          "backupBytes": 53804
+        },
+        {
+          "elapsedDays": 23,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 53862,
+          "backupBytes": 52942
+        },
+        {
+          "elapsedDays": 24,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 59977,
+          "backupBytes": 53862
+        },
+        {
+          "elapsedDays": 25,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 54010,
+          "backupBytes": 59977
+        },
+        {
+          "elapsedDays": 26,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 56766,
+          "backupBytes": 54010
+        },
+        {
+          "elapsedDays": 27,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 62006,
+          "backupBytes": 56766
+        },
+        {
+          "elapsedDays": 28,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 56954,
+          "backupBytes": 62006
+        },
+        {
+          "elapsedDays": 29,
+          "alive": 6,
+          "births": 0,
+          "deaths": 6,
+          "primaryBytes": 63642,
+          "backupBytes": 56954
+        },
+        {
+          "elapsedDays": 30,
+          "alive": 7,
+          "births": 1,
+          "deaths": 6,
+          "primaryBytes": 57729,
+          "backupBytes": 63642
+        },
+        {
+          "elapsedDays": 31,
+          "alive": 8,
+          "births": 2,
+          "deaths": 6,
+          "primaryBytes": 67776,
+          "backupBytes": 57729
+        },
+        {
+          "elapsedDays": 32,
+          "alive": 8,
+          "births": 2,
+          "deaths": 6,
+          "primaryBytes": 73878,
+          "backupBytes": 67776
+        },
+        {
+          "elapsedDays": 33,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 80278,
+          "backupBytes": 73878
+        },
+        {
+          "elapsedDays": 34,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 84884,
+          "backupBytes": 80278
+        },
+        {
+          "elapsedDays": 35,
+          "alive": 9,
+          "births": 3,
+          "deaths": 6,
+          "primaryBytes": 92925,
+          "backupBytes": 84884
+        },
+        {
+          "elapsedDays": 36,
+          "alive": 8,
+          "births": 3,
+          "deaths": 7,
+          "primaryBytes": 74845,
+          "backupBytes": 92925
+        },
+        {
+          "elapsedDays": 37,
+          "alive": 8,
+          "births": 3,
+          "deaths": 7,
+          "primaryBytes": 76308,
+          "backupBytes": 74845
+        },
+        {
+          "elapsedDays": 38,
+          "alive": 7,
+          "births": 3,
+          "deaths": 8,
+          "primaryBytes": 65598,
+          "backupBytes": 76308
+        },
+        {
+          "elapsedDays": 39,
+          "alive": 8,
+          "births": 4,
+          "deaths": 8,
+          "primaryBytes": 65963,
+          "backupBytes": 65598
+        },
+        {
+          "elapsedDays": 40,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 70664,
+          "backupBytes": 65963
+        },
+        {
+          "elapsedDays": 41,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 75238,
+          "backupBytes": 70664
+        },
+        {
+          "elapsedDays": 42,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 84613,
+          "backupBytes": 75238
+        },
+        {
+          "elapsedDays": 43,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 86222,
+          "backupBytes": 84613
+        },
+        {
+          "elapsedDays": 44,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 93125,
+          "backupBytes": 86222
+        },
+        {
+          "elapsedDays": 45,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "primaryBytes": 90467,
+          "backupBytes": 93125
+        },
+        {
+          "elapsedDays": 46,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "primaryBytes": 79849,
+          "backupBytes": 90467
+        },
+        {
+          "elapsedDays": 47,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 74888,
+          "backupBytes": 79849
+        },
+        {
+          "elapsedDays": 48,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 78546,
+          "backupBytes": 74888
+        },
+        {
+          "elapsedDays": 49,
+          "alive": 9,
+          "births": 7,
+          "deaths": 10,
+          "primaryBytes": 79902,
+          "backupBytes": 78546
+        },
+        {
+          "elapsedDays": 50,
+          "alive": 8,
+          "births": 7,
+          "deaths": 11,
+          "primaryBytes": 77250,
+          "backupBytes": 79902
+        },
+        {
+          "elapsedDays": 51,
+          "alive": 8,
+          "births": 7,
+          "deaths": 11,
+          "primaryBytes": 77266,
+          "backupBytes": 77250
+        },
+        {
+          "elapsedDays": 52,
+          "alive": 8,
+          "births": 7,
+          "deaths": 11,
+          "primaryBytes": 74304,
+          "backupBytes": 77266
+        },
+        {
+          "elapsedDays": 53,
+          "alive": 8,
+          "births": 7,
+          "deaths": 11,
+          "primaryBytes": 77206,
+          "backupBytes": 74304
+        },
+        {
+          "elapsedDays": 54,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 71129,
+          "backupBytes": 77206
+        },
+        {
+          "elapsedDays": 55,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 65357,
+          "backupBytes": 71129
+        },
+        {
+          "elapsedDays": 56,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 73498,
+          "backupBytes": 65357
+        },
+        {
+          "elapsedDays": 57,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 74767,
+          "backupBytes": 73498
+        },
+        {
+          "elapsedDays": 58,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 74149,
+          "backupBytes": 74767
+        },
+        {
+          "elapsedDays": 59,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 77347,
+          "backupBytes": 74149
+        },
+        {
+          "elapsedDays": 60,
+          "alive": 8,
+          "births": 8,
+          "deaths": 12,
+          "primaryBytes": 74399,
+          "backupBytes": 77347
+        },
+        {
+          "elapsedDays": 61,
+          "alive": 8,
+          "births": 9,
+          "deaths": 13,
+          "primaryBytes": 71028,
+          "backupBytes": 74399
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,7 @@ This is the backend repository for a three-repository project. The [web client](
 
 Routine work is committed to `staging`; `main` is reserved for an explicitly requested production release. See the [release workflow](docs/RELEASE_WORKFLOW.md) and the [current simulation roadmap](docs/SIMULATION_ROADMAP.md).
 The former combined population milestone is now split into four deliverables in the [population plan](docs/POPULATION_PLAN.md).
+The [seasons and genetics plan](docs/SEASONS_AND_GENETICS_PLAN.md) defines the next ecology steps and a later 20-locus genome phase.
 
 ## Quick Start
 
@@ -70,6 +71,7 @@ All configuration via environment variables. See `.env.example` for complete lis
 - A completed fruit meal also reduces thirst by 0.2 by default; this does not count as drinking in the survival baseline. Tune with `FRUIT_HYDRATION` only after comparing fixed seeds.
 - Agents can carry one fruit from a berry bush, then eat it after moving. Pickup changes source stock once; carried fruit is saved with the agent. [Inventory model](docs/INVENTORY_MODEL.md) defines the action, capacity, and death rules.
 - Local air temperature follows simulated time and elevation. Daily seeded weather can cool or warm it; cold slightly increases hunger, heat slightly increases thirst, and rain shortens sight. See [Temperature and Weather](docs/CLIMATE_MODEL.md).
+- A 240-day calendar now varies daylight and equatorial temperature by season. The connected top/bottom map edge is up to 6°C cooler than the centre. Agent temperature uses its actual latitude; the status API exposes season, year, and equatorial sea-level air. Seasonal plant growth and cold walking penalties are planned next.
 
 ## Docker Deployment
 
@@ -94,7 +96,7 @@ docker-compose up -d
 
 ### Health & Status
 - `GET /api/health` - Basic health check
-- `GET /api/simulation/status` - Simulation status (tick count, deaths, world clock, ambient light, weather, sea-level air temperature)
+- `GET /api/simulation/status` - Simulation status (tick count, deaths, world clock, season/year, ambient light, weather, equatorial sea-level air temperature)
 
 ### World Data
 - `GET /api/world/meta` - World metadata
@@ -115,7 +117,7 @@ docker-compose up -d
 
 Agent summaries now include `type: "agent"`. The in-view response and agent detail include `serverTime` and `lastTickAt` (Unix milliseconds) so viewers can animate each two-tick movement step between polls. These fields describe the current instance's tick clock and are reset appropriately after a snapshot restore.
 Agent list and detail responses include `traits.circadianType` and `effectiveVisionRange`; the debug perception route reports that same effective range. The preference is assigned deterministically and saved, while current vision follows the clock and tiredness.
-Agent list and detail responses also include local `temperatureC`. The value is derived from the current cell and tick, so viewers can show it without adding mutable snapshot state.
+Agent list and detail responses also include local `temperatureC`. The value is derived from the current cell, latitude, and tick, so viewers can show it without adding mutable snapshot state.
 Agent responses also include the active `behavior` record. The checked-in [behavior catalogue](config/behavior-catalog.json) defines bounded idle/look-around action sequences, weighted exploration, and named survival policies. A stay or 90-degree turn consumes one tick; movement, eating, drinking, and resting retain their existing authoritative tick timing. Urgent needs interrupt leisure, and saved behavior progress resumes after a restart. `BEHAVIOR_CATALOG_PATH` can select another validated file at startup, but snapshots pin its hash; changing it requires a deliberate migration or reset. Public viewers cannot edit live behavior rules. See the [behavior model](docs/BEHAVIOR_MODEL.md) for timing and interruption details.
 Agent responses now include `templateId`, `species`, `birthTick`, simulated `age` and `ageDays`, `lifeStage`, and `lifespanDays`. Age derives from the saved tick and `SIM_TICKS_PER_DAY`; lifespan is a potential inherited trait and does not cause death yet. The validated [agent template](config/agent-template.json) supplies stage thresholds and trait bounds. Snapshots pin its hash; old agents migrate without resetting the world. See [agent template and life stages](docs/AGENT_TEMPLATE.md).
 Eligible adults can now reproduce when nearby, healthy, off cooldown, and below a hard population cap. Agent responses include `parentIds` and `lastBirthTick`; simulation status includes cumulative `birthCount` and `populationCap`. Successful births add bounded hunger and thirst to both parents, and the newborn inherits numeric traits within the template's bounds. The [reproduction policy](config/reproduction-policy.json) is checked in and pinned in snapshots. Older snapshots migrate without replacing the world. See [reproduction and inheritance](docs/REPRODUCTION_MODEL.md).

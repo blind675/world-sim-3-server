@@ -10,6 +10,7 @@ The project is split across three Git repositories:
 The simulation is agent-first: a deterministic, wrapped 5120 × 5120 cell world supports autonomous agents that move, perceive, remember, and respond to hunger, thirst, and tiredness. The browser shows terrain, resources, agents, and simulation statistics. The [current roadmap](SIMULATION_ROADMAP.md) tracks the active milestone sequence; the [PRD](PRODUCT_REQUIREMENTS.md) and [checklist](BUILD_CHECKLIST.md) use older milestone numbers and preserve historical plans.
 
 Current ideas for the next simulation phase are collected in a [discussion draft](SIMULATION_DESIGN_DRAFT.md). Its proposals and open questions are not implemented requirements.
+The [seasons and genetics plan](SEASONS_AND_GENETICS_PLAN.md) records the current staged work, including a 20-locus genome proposal for Phase 2.
 
 ## Design decisions
 
@@ -21,6 +22,7 @@ Current ideas for the next simulation phase are collected in a [discussion draft
 - Versioned object definitions live in a JSON catalogue. Legacy object IDs and positions stay stable; habitat definitions add deterministic mushroom, reed, and fallen-wood positions. Mushroom offspring can rot on a sparse tick schedule. Snapshots pin the catalogue hash and persist perishable offspring.
 - A separate versioned behavior catalogue schedules bounded idle, look-around, and exploration policies. Urgent survival needs interrupt leisure. Agent behavior progress and the catalogue hash are saved with the world; web and mobile viewers only display the active policy.
 - The emerging ground-bird simulation uses 360 ticks per simulated day. Agents traverse bounded walking path segments, remember reachable terrain shorelines, drink from adjacent terrain water, and rest on walkable ground. Tick-derived light reduces vision at night, and diurnal or nocturnal preference steers sleep to the inactive half of the day. Deterministic daily weather and local air temperature add bounded hunger, thirst, and visibility effects; see the roadmap and fixed-seed baseline reports for measured survival.
+- A 240-day seasonal calendar now changes daylight and air temperature. Latitude cools the connected top/bottom edge of the toroidal map; the centre remains the warm equatorial belt. The climate model has no extra mutable grid or timer, and exact version 1 snapshots continue under version 2. Seasonal plant production and genetic evolution remain planned.
 
 ## Run locally
 

@@ -2,6 +2,7 @@
 
 const { clockAt, TICKS_PER_DAY } = require('./clock');
 const { weatherAt } = require('./climate');
+const { seasonalWave } = require('./seasons');
 
 // A fixed circadian assignment adds no draws to the simulation PRNG. This is
 // also used when an older snapshot has no preference yet.
@@ -16,11 +17,14 @@ function circadianTypeFor(seed, id) {
 function lightAt(tickCount, ticksPerDay = TICKS_PER_DAY) {
   const clock = clockAt(tickCount, ticksPerDay);
   const hour = clock.hour + clock.minute / 60;
+  const daylightHours = 12 + 2 * seasonalWave(tickCount, ticksPerDay);
+  const sunrise = 12 - daylightHours / 2;
+  const sunset = 12 + daylightHours / 2;
   let level = 0.55;
-  if (hour >= 6 && hour < 18) level = 1;
-  else if (hour >= 5 && hour < 6) level = 0.55 + 0.45 * (hour - 5);
-  else if (hour >= 18 && hour < 19) level = 1 - 0.45 * (hour - 18);
-  return { phase: hour >= 6 && hour < 18 ? 'day' : 'night', level };
+  if (hour >= sunrise && hour < sunset) level = 1;
+  else if (hour >= sunrise - 1 && hour < sunrise) level = 0.55 + 0.45 * (hour - sunrise + 1);
+  else if (hour >= sunset && hour < sunset + 1) level = 1 - 0.45 * (hour - sunset);
+  return { phase: hour >= sunrise && hour < sunset ? 'day' : 'night', level };
 }
 
 function isPreferredSleepTime(agent, tickCount, ticksPerDay = TICKS_PER_DAY) {

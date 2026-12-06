@@ -1,10 +1,11 @@
 'use strict';
 
 const { clockAt, TICKS_PER_DAY } = require('./clock');
+const { seasonalWave } = require('./seasons');
 
 // Weather is global for one simulated day. Its seed/day hash consumes no
 // simulation PRNG draws and requires no mutable state in the snapshot.
-const CLIMATE_MODEL_VERSION = 1;
+const CLIMATE_MODEL_VERSION = 2;
 function weatherAt(config, tickCount) {
   const ticksPerDay = config.simulation.ticksPerDay || TICKS_PER_DAY;
   const day = Math.floor(tickCount / ticksPerDay);
@@ -18,14 +19,25 @@ function weatherAt(config, tickCount) {
   return { type: 'cold_front', temperatureOffsetC: -5, visionMultiplier: 1 };
 }
 
-// Temperature is local, but weather is shared by the current day.
-function temperatureAt(config, height, tickCount) {
+// Top and bottom meet on the toroidal map, forming one connected cold band.
+// The equatorial centre keeps the previous sea-level baseline. The cosine
+// makes the temperature continuous and smooth across the wrapped seam.
+function polarCoolingAt(y, worldHeight) {
+  const wrappedY = ((y % worldHeight) + worldHeight) % worldHeight;
+  return 6 * (1 + Math.cos(2 * Math.PI * wrappedY / worldHeight)) / 2;
+}
+
+// Temperature is local; weather and season are shared by the current day.
+// Omitting y means the equatorial centre, useful for the status reading.
+function temperatureAt(config, height, tickCount, y = config.height / 2) {
   const ticksPerDay = config.simulation.ticksPerDay || TICKS_PER_DAY;
   const { tickOfDay } = clockAt(tickCount, ticksPerDay);
   const dayFraction = tickOfDay / ticksPerDay;
   const dailySwing = 5 * Math.sin(2 * Math.PI * (dayFraction - 0.25));
   const altitude = Math.max(0, height - config.terrain.seaLevel);
-  return 22 + dailySwing - altitude * 0.08 + weatherAt(config, tickCount).temperatureOffsetC;
+  const seasonalOffset = 5 * seasonalWave(tickCount, ticksPerDay);
+  return 22 + dailySwing + seasonalOffset - polarCoolingAt(y, config.height)
+    - altitude * 0.08 + weatherAt(config, tickCount).temperatureOffsetC;
 }
 
 function thermalMultipliers(temperatureC) {
@@ -35,4 +47,5 @@ function thermalMultipliers(temperatureC) {
   };
 }
 
-module.exports = { CLIMATE_MODEL_VERSION, weatherAt, temperatureAt, thermalMultipliers };
+module.exports = { CLIMATE_MODEL_VERSION, weatherAt, temperatureAt, polarCoolingAt,
+  thermalMultipliers };

@@ -6,6 +6,7 @@ const { updateAgentMemory } = require('./memory');
 const { splitmix32 } = require('../utils/prng');
 const { wrappedDistance } = require('../utils/wrap');
 const { clockAt } = require('./clock');
+const { seasonAt } = require('./seasons');
 const { lightAt } = require('./rhythm');
 const { temperatureAt, weatherAt } = require('./climate');
 const { canDrinkAt, createWaterGuide } = require('./water');
@@ -228,7 +229,8 @@ function createSimulation(world, onTick = () => {}) {
 
     // 2. Needs decay. This may flip agent.dead = true; caller removes it
     //    from the store after this function returns.
-    const temperatureC = temperatureAt(config, world.terrain.cellAt(agent.x, agent.y).height, currentTick);
+    const temperatureC = temperatureAt(config, world.terrain.cellAt(agent.x, agent.y).height,
+      currentTick, agent.y);
     decayNeeds(agent, config, temperatureC);
     if (agent.dead) return;
 
@@ -411,6 +413,7 @@ function createSimulation(world, onTick = () => {}) {
       tickCount,
       tickMs,
       clock: clockAt(tickCount, simConfig.ticksPerDay || 360),
+      season: seasonAt(tickCount, simConfig.ticksPerDay || 360),
       light: lightAt(tickCount, simConfig.ticksPerDay || 360),
       temperatureC: Math.round(temperatureAt(config, config.terrain.seaLevel, tickCount) * 10) / 10,
       weather: weatherAt(config, tickCount).type,
