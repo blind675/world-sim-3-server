@@ -20,7 +20,8 @@ All ordinary work, including roadmap updates, is committed to `staging`. `main` 
 - [ ] **12. Seasonal ecology (Phase 1).** Follow the [seasonal plan](SEASONS_AND_GENETICS_PLAN.md): calendar and latitude climate; plant classification and yield; bounded agent thermal movement; then multi-year balance. The [first-step comparison](baselines/season-step1-61d.md) found living agents in all three seeds at day 61 but more hunger deaths than milestone 11, so production balance is still open.
   - [x] Step 1. Seasonal calendar, wrapped latitude cooling, elevation warming, seasonal daylight and temperature cues, and legacy climate snapshot support.
   - [x] Step 2. Local air humidity and soil moisture readings for inspectors, with weather history reconstructed from saved ticks.
-  - [ ] Steps 3–5. Seasonal plants and moisture-driven regrowth, agent thermal response, and multi-year measurements.
+  - [x] First food growth increment. Local soil moisture changes the refill delay for red berry bushes, blueberry bushes, and forest mushroom patches.
+  - [ ] Broader seasonal plant rules, agent thermal response, and the production balance gate. See the [seasonal ecology report](baselines/seasonal-ecology.md).
 - [ ] **13. Genome and genetic evolution (Phase 2).** The [20-locus proposal](SEASONS_AND_GENETICS_PLAN.md) separates inherited genotype from changing condition. Versioned alleles, recombination, mutation probability, phenotype effects, migration, and multi-generation diversity checks remain planned.
 
 **Mobile selection polish after milestone 1:** a compact agent/object card, persistent map highlight and label, clearer agent details, and optional live food stock are released on `main`. This uses an additive read-only object detail response. Typecheck, tests, and iOS/Android Expo exports passed; tapping, gestures, and frame rate still need a real device or native simulator because this cloud environment has neither.

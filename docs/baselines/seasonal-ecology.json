@@ -1,0 +1,7870 @@
+{
+  "reportVersion": 1,
+  "survey": {
+    "size": [
+      5120,
+      5120
+    ],
+    "results": [
+      {
+        "seed": 20260420,
+        "season": "spring",
+        "weather": "clear",
+        "nearWater": {
+          "samples": 258,
+          "airP10P50P90": [
+            43,
+            48,
+            52
+          ],
+          "soilP10P50P90": [
+            56,
+            60,
+            64
+          ]
+        },
+        "inland": {
+          "samples": 5923,
+          "airP10P50P90": [
+            39,
+            43,
+            48
+          ],
+          "soilP10P50P90": [
+            53,
+            56,
+            60
+          ]
+        }
+      },
+      {
+        "seed": 20260420,
+        "season": "summer",
+        "weather": "clear",
+        "nearWater": {
+          "samples": 258,
+          "airP10P50P90": [
+            43,
+            48,
+            52
+          ],
+          "soilP10P50P90": [
+            25,
+            31,
+            36
+          ]
+        },
+        "inland": {
+          "samples": 5923,
+          "airP10P50P90": [
+            39,
+            44,
+            48
+          ],
+          "soilP10P50P90": [
+            21,
+            25,
+            30
+          ]
+        }
+      },
+      {
+        "seed": 20260420,
+        "season": "autumn",
+        "weather": "heatwave",
+        "nearWater": {
+          "samples": 258,
+          "airP10P50P90": [
+            28,
+            33,
+            37
+          ],
+          "soilP10P50P90": [
+            36,
+            43,
+            48
+          ]
+        },
+        "inland": {
+          "samples": 5923,
+          "airP10P50P90": [
+            24,
+            29,
+            33
+          ],
+          "soilP10P50P90": [
+            31,
+            37,
+            42
+          ]
+        }
+      },
+      {
+        "seed": 20260420,
+        "season": "winter",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 258,
+          "airP10P50P90": [
+            86,
+            91,
+            95
+          ],
+          "soilP10P50P90": [
+            48,
+            54,
+            58
+          ]
+        },
+        "inland": {
+          "samples": 5923,
+          "airP10P50P90": [
+            82,
+            87,
+            92
+          ],
+          "soilP10P50P90": [
+            43,
+            48,
+            53
+          ]
+        }
+      },
+      {
+        "seed": 20260421,
+        "season": "spring",
+        "weather": "clear",
+        "nearWater": {
+          "samples": 242,
+          "airP10P50P90": [
+            43,
+            48,
+            52
+          ],
+          "soilP10P50P90": [
+            30,
+            37,
+            42
+          ]
+        },
+        "inland": {
+          "samples": 5858,
+          "airP10P50P90": [
+            39,
+            43,
+            48
+          ],
+          "soilP10P50P90": [
+            25,
+            30,
+            36
+          ]
+        }
+      },
+      {
+        "seed": 20260421,
+        "season": "summer",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 242,
+          "airP10P50P90": [
+            76,
+            81,
+            85
+          ],
+          "soilP10P50P90": [
+            56,
+            59,
+            63
+          ]
+        },
+        "inland": {
+          "samples": 5858,
+          "airP10P50P90": [
+            72,
+            77,
+            81
+          ],
+          "soilP10P50P90": [
+            54,
+            56,
+            58
+          ]
+        }
+      },
+      {
+        "seed": 20260421,
+        "season": "autumn",
+        "weather": "clear",
+        "nearWater": {
+          "samples": 242,
+          "airP10P50P90": [
+            54,
+            59,
+            62
+          ],
+          "soilP10P50P90": [
+            57,
+            62,
+            67
+          ]
+        },
+        "inland": {
+          "samples": 5858,
+          "airP10P50P90": [
+            50,
+            54,
+            59
+          ],
+          "soilP10P50P90": [
+            53,
+            57,
+            61
+          ]
+        }
+      },
+      {
+        "seed": 20260421,
+        "season": "winter",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 242,
+          "airP10P50P90": [
+            86,
+            92,
+            95
+          ],
+          "soilP10P50P90": [
+            73,
+            75,
+            78
+          ]
+        },
+        "inland": {
+          "samples": 5858,
+          "airP10P50P90": [
+            83,
+            87,
+            92
+          ],
+          "soilP10P50P90": [
+            71,
+            73,
+            74
+          ]
+        }
+      },
+      {
+        "seed": 20260422,
+        "season": "spring",
+        "weather": "clear",
+        "nearWater": {
+          "samples": 168,
+          "airP10P50P90": [
+            43,
+            48,
+            53
+          ],
+          "soilP10P50P90": [
+            43,
+            49,
+            56
+          ]
+        },
+        "inland": {
+          "samples": 6016,
+          "airP10P50P90": [
+            39,
+            43,
+            48
+          ],
+          "soilP10P50P90": [
+            39,
+            43,
+            48
+          ]
+        }
+      },
+      {
+        "seed": 20260422,
+        "season": "summer",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 168,
+          "airP10P50P90": [
+            76,
+            81,
+            87
+          ],
+          "soilP10P50P90": [
+            53,
+            58,
+            63
+          ]
+        },
+        "inland": {
+          "samples": 6016,
+          "airP10P50P90": [
+            72,
+            77,
+            81
+          ],
+          "soilP10P50P90": [
+            50,
+            53,
+            57
+          ]
+        }
+      },
+      {
+        "seed": 20260422,
+        "season": "autumn",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 168,
+          "airP10P50P90": [
+            87,
+            92,
+            97
+          ],
+          "soilP10P50P90": [
+            71,
+            74,
+            78
+          ]
+        },
+        "inland": {
+          "samples": 6016,
+          "airP10P50P90": [
+            83,
+            87,
+            92
+          ],
+          "soilP10P50P90": [
+            68,
+            71,
+            73
+          ]
+        }
+      },
+      {
+        "seed": 20260422,
+        "season": "winter",
+        "weather": "rain",
+        "nearWater": {
+          "samples": 168,
+          "airP10P50P90": [
+            87,
+            92,
+            97
+          ],
+          "soilP10P50P90": [
+            69,
+            73,
+            76
+          ]
+        },
+        "inland": {
+          "samples": 6016,
+          "airP10P50P90": [
+            83,
+            87,
+            92
+          ],
+          "soilP10P50P90": [
+            66,
+            69,
+            71
+          ]
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "scenario": "wet",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 151,
+      "weatherDays": {
+        "clear": 2,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 13,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 42,
+      "regrowth": {
+        "food": {
+          "count": 12,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 296,
+      "localServingsPerAgent": 0.41,
+      "localFoodEmptyPct": 81.42,
+      "travelCells": 288014.45,
+      "meanTemperatureC": 15.83,
+      "meanNightVisionCells": 9.76,
+      "tickP95Ms": 42.23,
+      "peakRssBytes": 216313856,
+      "snapshotBytes": 122373,
+      "maxSnapshotBytes": 122373,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            36,
+            48
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            46,
+            60
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.31,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 1.63,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            42,
+            58
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            50,
+            60
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            59,
+            67
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.63,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            63,
+            72
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            61,
+            70
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            58,
+            65
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            63,
+            72
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 13,
+          "births": 5,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            66,
+            74
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            60,
+            72
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.58,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            54,
+            65
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            47,
+            60
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 1.08,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            54,
+            66
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            61,
+            67
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 13,
+          "births": 7,
+          "deaths": 6,
+          "servingsPerAgent": 0.31,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            65,
+            72
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 13,
+          "births": 7,
+          "deaths": 6,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            70,
+            76
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 151,
+      "weatherDays": {
+        "clear": 2,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 12,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "food": {
+          "count": 10,
+          "min": 476,
+          "max": 488,
+          "mean": 481.7
+        }
+      },
+      "localFoodSamples": 293,
+      "localServingsPerAgent": 0.35,
+      "localFoodEmptyPct": 83.96,
+      "travelCells": 295893.68,
+      "meanTemperatureC": 15.86,
+      "meanNightVisionCells": 9.66,
+      "tickP95Ms": 43.94,
+      "peakRssBytes": 234917888,
+      "snapshotBytes": 118659,
+      "maxSnapshotBytes": 161788,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            36,
+            48
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            46,
+            60
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.31,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 1.63,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            42,
+            58
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            50,
+            60
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            59,
+            67
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.63,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            63,
+            72
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            61,
+            70
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            58,
+            65
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            64,
+            74
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 13,
+          "births": 5,
+          "deaths": 4,
+          "servingsPerAgent": 0.08,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            66,
+            73
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.09,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            61,
+            72
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.42,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            55,
+            64
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            46,
+            59
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            54,
+            64
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            61,
+            70
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            66,
+            71
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.42,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            70,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 71,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 5,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 6,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 12
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 24,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 4,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 1,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 260,
+      "localServingsPerAgent": 0.37,
+      "localFoodEmptyPct": 86.15,
+      "travelCells": 307611.01,
+      "meanTemperatureC": 24.56,
+      "meanNightVisionCells": 9.09,
+      "tickP95Ms": 46.03,
+      "peakRssBytes": 226947072,
+      "snapshotBytes": 56619,
+      "maxSnapshotBytes": 56619,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            25,
+            38
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            23,
+            35
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            33,
+            40
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            43,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            48
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            35,
+            49
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            44,
+            53
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            52,
+            60
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.76,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            48,
+            55
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            41,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            49,
+            60
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            57,
+            66
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            51,
+            59
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            44,
+            54
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            53,
+            61
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            62,
+            66
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            52,
+            55
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            44,
+            54
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            52,
+            58
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            59,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 71,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 5,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 6,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 12
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 24,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 4,
+          "min": 478,
+          "max": 484,
+          "mean": 481
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 487,
+          "max": 487,
+          "mean": 487
+        },
+        "food": {
+          "count": 1,
+          "min": 492,
+          "max": 492,
+          "mean": 492
+        }
+      },
+      "localFoodSamples": 260,
+      "localServingsPerAgent": 0.37,
+      "localFoodEmptyPct": 86.15,
+      "travelCells": 307611.01,
+      "meanTemperatureC": 24.56,
+      "meanNightVisionCells": 9.09,
+      "tickP95Ms": 45.82,
+      "peakRssBytes": 236130304,
+      "snapshotBytes": 56619,
+      "maxSnapshotBytes": 178922,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            25,
+            38
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            23,
+            35
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            33,
+            40
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            43,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            48
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            35,
+            49
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            44,
+            53
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            52,
+            60
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.76,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            48,
+            55
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            41,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            49,
+            60
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            57,
+            66
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            51,
+            59
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            44,
+            54
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            53,
+            61
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            62,
+            66
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            52,
+            55
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            44,
+            54
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            52,
+            58
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 6,
+          "births": 6,
+          "deaths": 12,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            59,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 146,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 11,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 8
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 35,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 2,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 4,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "blueberry_bush": {
+          "count": 4,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 292,
+      "localServingsPerAgent": 0.42,
+      "localFoodEmptyPct": 81.85,
+      "travelCells": 298917.32,
+      "meanTemperatureC": 15.92,
+      "meanNightVisionCells": 9.33,
+      "tickP95Ms": 44.48,
+      "peakRssBytes": 232779776,
+      "snapshotBytes": 114988,
+      "maxSnapshotBytes": 114988,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            32,
+            51
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            33,
+            52
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            34,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            36,
+            50
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            56
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            52,
+            62
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            57,
+            69
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            64,
+            72
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            72,
+            78
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            66,
+            74
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            62,
+            69
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            66,
+            74
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            71,
+            78
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.36,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            62,
+            72
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.36,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            54,
+            66
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            60,
+            66
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            65,
+            72
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.73,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            69,
+            76
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            74,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 146,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 12,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 8
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 2,
+          "min": 446,
+          "max": 462,
+          "mean": 454
+        },
+        "food": {
+          "count": 4,
+          "min": 480,
+          "max": 481,
+          "mean": 480.25
+        },
+        "blueberry_bush": {
+          "count": 3,
+          "min": 477,
+          "max": 482,
+          "mean": 479.67
+        }
+      },
+      "localFoodSamples": 289,
+      "localServingsPerAgent": 0.37,
+      "localFoodEmptyPct": 83.74,
+      "travelCells": 294132.65,
+      "meanTemperatureC": 16.17,
+      "meanNightVisionCells": 9.4,
+      "tickP95Ms": 44.1,
+      "peakRssBytes": 233517056,
+      "snapshotBytes": 111712,
+      "maxSnapshotBytes": 181049,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            32,
+            51
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            33,
+            52
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            34,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            36,
+            50
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            56
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            52,
+            62
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            57,
+            69
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            64,
+            72
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            68,
+            75
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            72,
+            78
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            66,
+            74
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            62,
+            69
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0.08,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            67,
+            72
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            70,
+            77
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            62,
+            68
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0.7,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            53,
+            62
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            60,
+            67
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.45,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            67,
+            72
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 11,
+          "births": 7,
+          "deaths": 8,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            69,
+            74
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 12,
+          "births": 8,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            73,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 172,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 2
+      },
+      "ticksRun": 3600,
+      "alive": 12,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 38,
+      "regrowth": {
+        "food": {
+          "count": 8,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 293,
+      "localServingsPerAgent": 0.38,
+      "localFoodEmptyPct": 82.94,
+      "travelCells": 300690.06,
+      "meanTemperatureC": 16.62,
+      "meanNightVisionCells": 10.05,
+      "tickP95Ms": 42.39,
+      "peakRssBytes": 212848640,
+      "snapshotBytes": 115088,
+      "maxSnapshotBytes": 115088,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.19,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            68,
+            73
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            57,
+            69
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            56,
+            65
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.06,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            52,
+            63
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.94,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            45,
+            58
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.18,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            41,
+            54
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            36,
+            53
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            33,
+            44
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            37,
+            48
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            34,
+            47
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            37,
+            55
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            38,
+            55
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            36,
+            50
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            39,
+            53
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            43,
+            55
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.36,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            41,
+            61
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            38,
+            57
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            33,
+            50
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            34,
+            45
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.42,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            35,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 172,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 2
+      },
+      "ticksRun": 3600,
+      "alive": 11,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "food": {
+          "count": 8,
+          "min": 493,
+          "max": 511,
+          "mean": 500.5
+        }
+      },
+      "localFoodSamples": 289,
+      "localServingsPerAgent": 0.36,
+      "localFoodEmptyPct": 83.39,
+      "travelCells": 299465.75,
+      "meanTemperatureC": 16.76,
+      "meanNightVisionCells": 10.03,
+      "tickP95Ms": 43.23,
+      "peakRssBytes": 230264832,
+      "snapshotBytes": 110627,
+      "maxSnapshotBytes": 175725,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.19,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            68,
+            73
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            57,
+            69
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            56,
+            65
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.06,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            52,
+            63
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.94,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            45,
+            58
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.18,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            41,
+            54
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            36,
+            53
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            33,
+            44
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            37,
+            48
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            34,
+            47
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            37,
+            55
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            38,
+            55
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            36,
+            50
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            39,
+            53
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            43,
+            55
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.45,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            35,
+            50
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            34,
+            47
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            32,
+            49
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            37,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 171,
+      "weatherDays": {
+        "clear": 5,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 13,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 42,
+      "regrowth": {
+        "food": {
+          "count": 4,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "forest_mushroom": {
+          "count": 6,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 318,
+      "localServingsPerAgent": 0.42,
+      "localFoodEmptyPct": 81.45,
+      "travelCells": 316290.24,
+      "meanTemperatureC": 16.71,
+      "meanNightVisionCells": 10.66,
+      "tickP95Ms": 39.67,
+      "peakRssBytes": 228585472,
+      "snapshotBytes": 128265,
+      "maxSnapshotBytes": 128265,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.88,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            45,
+            56
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            39,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.65,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            31,
+            46
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            31,
+            49
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            33,
+            55
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            32,
+            53
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            35,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            38,
+            52
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 16,
+          "births": 5,
+          "deaths": 1,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            37,
+            60
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0.58,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            35,
+            53
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 15,
+          "births": 8,
+          "deaths": 5,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            41,
+            53
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 15,
+          "births": 8,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            38,
+            52
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 15,
+          "births": 8,
+          "deaths": 5,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            32,
+            53
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 14,
+          "births": 8,
+          "deaths": 6,
+          "servingsPerAgent": 0.43,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            30,
+            47
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 14,
+          "births": 8,
+          "deaths": 6,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            26,
+            46
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 13,
+          "births": 8,
+          "deaths": 7,
+          "servingsPerAgent": 0.46,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            26,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 171,
+      "weatherDays": {
+        "clear": 5,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 14,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 46,
+      "regrowth": {
+        "food": {
+          "count": 5,
+          "min": 496,
+          "max": 509,
+          "mean": 500.6
+        },
+        "forest_mushroom": {
+          "count": 7,
+          "min": 492,
+          "max": 518,
+          "mean": 505.71
+        }
+      },
+      "localFoodSamples": 326,
+      "localServingsPerAgent": 0.36,
+      "localFoodEmptyPct": 84.05,
+      "travelCells": 320840.41,
+      "meanTemperatureC": 16.66,
+      "meanNightVisionCells": 10.63,
+      "tickP95Ms": 43.2,
+      "peakRssBytes": 244092928,
+      "snapshotBytes": 133860,
+      "maxSnapshotBytes": 176851,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.88,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            45,
+            56
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            39,
+            55
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.65,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            31,
+            46
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            31,
+            49
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            33,
+            55
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            32,
+            53
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            35,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            36,
+            54
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.06,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 14,
+          "births": 5,
+          "deaths": 3,
+          "servingsPerAgent": 0.57,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            34,
+            56
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 15,
+          "births": 7,
+          "deaths": 4,
+          "servingsPerAgent": 0.13,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            38,
+            51
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 15,
+          "births": 7,
+          "deaths": 4,
+          "servingsPerAgent": 0.07,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            36,
+            55
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 15,
+          "births": 7,
+          "deaths": 4,
+          "servingsPerAgent": 0.13,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            33,
+            54
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 16,
+          "births": 8,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            33,
+            46
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 16,
+          "births": 8,
+          "deaths": 4,
+          "servingsPerAgent": 0.56,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            28,
+            41
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 14,
+          "births": 8,
+          "deaths": 6,
+          "servingsPerAgent": 0.36,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            26,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 76,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 3,
+        "cold_front": 3
+      },
+      "ticksRun": 3600,
+      "alive": 9,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 32,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 3,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 5,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 275,
+      "localServingsPerAgent": 0.33,
+      "localFoodEmptyPct": 86.91,
+      "travelCells": 308691.13,
+      "meanTemperatureC": 25.05,
+      "meanNightVisionCells": 10.34,
+      "tickP95Ms": 44.33,
+      "peakRssBytes": 229552128,
+      "snapshotBytes": 87391,
+      "maxSnapshotBytes": 87391,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            53
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            35,
+            46
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            31,
+            38
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            29,
+            38
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            24,
+            38
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            24,
+            36
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            19,
+            31
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            22,
+            35
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            21,
+            35
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            20,
+            36
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            24,
+            40
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            22,
+            35
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            25,
+            37
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            23,
+            37
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 1.38,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            25,
+            41
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 0.63,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            19,
+            35
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 1.38,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            20,
+            28
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            17,
+            30
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            20,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 76,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 3,
+        "cold_front": 3
+      },
+      "ticksRun": 3600,
+      "alive": 10,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 30,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 3,
+          "min": 513,
+          "max": 519,
+          "mean": 515.67
+        },
+        "food": {
+          "count": 5,
+          "min": 516,
+          "max": 527,
+          "mean": 522.4
+        }
+      },
+      "localFoodSamples": 285,
+      "localServingsPerAgent": 0.24,
+      "localFoodEmptyPct": 90.18,
+      "travelCells": 323178.32,
+      "meanTemperatureC": 24.93,
+      "meanNightVisionCells": 10.35,
+      "tickP95Ms": 44.4,
+      "peakRssBytes": 250347520,
+      "snapshotBytes": 92193,
+      "maxSnapshotBytes": 179718,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            53
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            35,
+            46
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            31,
+            38
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            29,
+            38
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            24,
+            38
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            24,
+            36
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            19,
+            31
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            22,
+            35
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            21,
+            35
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            20,
+            36
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            24,
+            40
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 5,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            23,
+            37
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            21,
+            37
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            23,
+            37
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            29,
+            38
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            25,
+            32
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            19,
+            30
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            19,
+            33
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            18,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 0,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 10,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 31,
+      "regrowth": {
+        "food": {
+          "count": 9,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 283,
+      "localServingsPerAgent": 0.4,
+      "localFoodEmptyPct": 82.69,
+      "travelCells": 305395.34,
+      "meanTemperatureC": 16.12,
+      "meanNightVisionCells": 10.37,
+      "tickP95Ms": 44.26,
+      "peakRssBytes": 229978112,
+      "snapshotBytes": 92998,
+      "maxSnapshotBytes": 92998,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.19,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            37,
+            48
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            30,
+            52
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            34,
+            51
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.06,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            33,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            32,
+            51
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            34,
+            52
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.88,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            36,
+            51
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            34,
+            55
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            35,
+            55
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            34,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            39,
+            57
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 14,
+          "births": 5,
+          "deaths": 3,
+          "servingsPerAgent": 0.14,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            36,
+            53
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            32,
+            46
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            33,
+            47
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 1.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            34,
+            52
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            35,
+            47
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.1,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            35,
+            47
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            38,
+            48
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            37,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 0,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 10,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 32,
+      "regrowth": {
+        "food": {
+          "count": 9,
+          "min": 491,
+          "max": 512,
+          "mean": 501.33
+        }
+      },
+      "localFoodSamples": 283,
+      "localServingsPerAgent": 0.39,
+      "localFoodEmptyPct": 82.69,
+      "travelCells": 302788.78,
+      "meanTemperatureC": 16.07,
+      "meanNightVisionCells": 10.4,
+      "tickP95Ms": 45.79,
+      "peakRssBytes": 238649344,
+      "snapshotBytes": 90855,
+      "maxSnapshotBytes": 170117,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.19,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            37,
+            48
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            30,
+            52
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            34,
+            51
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 1.06,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            33,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            32,
+            51
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            34,
+            52
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.88,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            36,
+            51
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            34,
+            55
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            35,
+            55
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            34,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            39,
+            57
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 14,
+          "births": 5,
+          "deaths": 3,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            35,
+            53
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0.1,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            31,
+            48
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 9,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            31,
+            47
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            34,
+            48
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            35,
+            47
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            34,
+            52
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            38,
+            52
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 6,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 11,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 5,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 2,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "blueberry_bush": {
+          "count": 3,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 299,
+      "localServingsPerAgent": 0.38,
+      "localFoodEmptyPct": 83.28,
+      "travelCells": 316471.59,
+      "meanTemperatureC": 15.18,
+      "meanNightVisionCells": 10.36,
+      "tickP95Ms": 40.86,
+      "peakRssBytes": 232292352,
+      "snapshotBytes": 111679,
+      "maxSnapshotBytes": 111679,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            25,
+            43
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            24,
+            43
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            31,
+            50
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            31,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            58
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.82,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            49,
+            65
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            47,
+            64
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            45,
+            64
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            47,
+            59
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            45,
+            60
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            57
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            42,
+            60
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 14,
+          "births": 5,
+          "deaths": 3,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.45,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            44,
+            53
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.64,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            39,
+            49
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.75,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.42,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            40,
+            53
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            38,
+            50
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            33,
+            55
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.64,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            36,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 6,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 12,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 40,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 5,
+          "min": 478,
+          "max": 498,
+          "mean": 488.8
+        },
+        "food": {
+          "count": 3,
+          "min": 493,
+          "max": 498,
+          "mean": 496.33
+        },
+        "blueberry_bush": {
+          "count": 3,
+          "min": 493,
+          "max": 500,
+          "mean": 495.33
+        }
+      },
+      "localFoodSamples": 300,
+      "localServingsPerAgent": 0.37,
+      "localFoodEmptyPct": 83.67,
+      "travelCells": 313581.84,
+      "meanTemperatureC": 15.31,
+      "meanNightVisionCells": 10.39,
+      "tickP95Ms": 39.72,
+      "peakRssBytes": 210026496,
+      "snapshotBytes": 113085,
+      "maxSnapshotBytes": 180774,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            25,
+            43
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            24,
+            43
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            31,
+            50
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            31,
+            51
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            58
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.82,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            49,
+            65
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            47,
+            64
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            45,
+            64
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            47,
+            59
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            45,
+            60
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            44,
+            57
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            42,
+            60
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 14,
+          "births": 5,
+          "deaths": 3,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.45,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            44,
+            53
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 11,
+          "births": 5,
+          "deaths": 6,
+          "servingsPerAgent": 0.64,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            39,
+            49
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            32,
+            49
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.42,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            34,
+            56
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.75,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            34,
+            49
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            35,
+            54
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            37,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "control",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 2,
+        "heatwave": 0,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 10,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 34,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 3,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 5,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 291,
+      "localServingsPerAgent": 0.35,
+      "localFoodEmptyPct": 84.88,
+      "travelCells": 311793.65,
+      "meanTemperatureC": 15.79,
+      "meanNightVisionCells": 10.43,
+      "tickP95Ms": 40.35,
+      "peakRssBytes": 231866368,
+      "snapshotBytes": 91662,
+      "maxSnapshotBytes": 91662,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            42,
+            59
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            45,
+            60
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            45,
+            64
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            42,
+            60
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            38,
+            51
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.44,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            38,
+            54
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            38,
+            54
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.28,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            39,
+            50
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            35,
+            55
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            40,
+            55
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.09,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            50,
+            61
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            54,
+            65
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            61,
+            69
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            65,
+            72
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.7,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            61,
+            73
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            57,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 2,
+        "heatwave": 0,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 8,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 10
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 31,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 3,
+          "min": 462,
+          "max": 500,
+          "mean": 485.33
+        },
+        "food": {
+          "count": 5,
+          "min": 483,
+          "max": 504,
+          "mean": 497.8
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 493,
+          "max": 493,
+          "mean": 493
+        }
+      },
+      "localFoodSamples": 282,
+      "localServingsPerAgent": 0.45,
+      "localFoodEmptyPct": 82.98,
+      "travelCells": 301124.32,
+      "meanTemperatureC": 15.84,
+      "meanNightVisionCells": 10.45,
+      "tickP95Ms": 42.33,
+      "peakRssBytes": 231182336,
+      "snapshotBytes": 79505,
+      "maxSnapshotBytes": 158112,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            42,
+            59
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            45,
+            60
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            45,
+            64
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            42,
+            60
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.24,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.41,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.65,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            38,
+            51
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.44,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            38,
+            54
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            39,
+            53
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.83,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            41,
+            52
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.11,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            39,
+            55
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 11,
+          "births": 6,
+          "deaths": 7,
+          "servingsPerAgent": 0.55,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            40,
+            50
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 6,
+          "deaths": 8,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            36,
+            48
+          ]
+        },
+        {
+          "day": 7.5,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.22,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            48,
+            64
+          ]
+        },
+        {
+          "day": 8,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            56,
+            65
+          ]
+        },
+        {
+          "day": 8.5,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.89,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            61,
+            69
+          ]
+        },
+        {
+          "day": 9,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.22,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            66,
+            73
+          ]
+        },
+        {
+          "day": 9.5,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            63,
+            70
+          ]
+        },
+        {
+          "day": 10,
+          "alive": 8,
+          "births": 6,
+          "deaths": 10,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            57,
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "spring",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 61,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 31,
+        "rain": 17,
+        "heatwave": 8,
+        "cold_front": 5
+      },
+      "ticksRun": 21960,
+      "alive": 15,
+      "births": 12,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 221,
+      "regrowth": {
+        "food": {
+          "count": 62,
+          "min": 482,
+          "max": 523,
+          "mean": 500.95
+        },
+        "forest_mushroom": {
+          "count": 7,
+          "min": 472,
+          "max": 522,
+          "mean": 495.14
+        }
+      },
+      "localFoodSamples": 1201,
+      "localServingsPerAgent": 0.34,
+      "localFoodEmptyPct": 83.1,
+      "travelCells": 1000871.08,
+      "meanTemperatureC": 24.04,
+      "meanNightVisionCells": 10.47,
+      "tickP95Ms": 44.22,
+      "peakRssBytes": 241127424,
+      "snapshotBytes": 128096,
+      "maxSnapshotBytes": 133861,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 7,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0.14,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            58,
+            71
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 15,
+          "births": 11,
+          "deaths": 8,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            47,
+            55
+          ]
+        },
+        {
+          "day": 61,
+          "alive": 15,
+          "births": 12,
+          "deaths": 9,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            35,
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "spring",
+      "seed": 20260421,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 61,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 34,
+        "rain": 13,
+        "heatwave": 9,
+        "cold_front": 5
+      },
+      "ticksRun": 21960,
+      "alive": 11,
+      "births": 11,
+      "deathsByCause": {
+        "hunger": 12
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 238,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 36,
+          "min": 462,
+          "max": 544,
+          "mean": 513.94
+        },
+        "food": {
+          "count": 15,
+          "min": 486,
+          "max": 525,
+          "mean": 506.47
+        },
+        "blueberry_bush": {
+          "count": 25,
+          "min": 483,
+          "max": 519,
+          "mean": 505.32
+        }
+      },
+      "localFoodSamples": 1219,
+      "localServingsPerAgent": 0.35,
+      "localFoodEmptyPct": 82.94,
+      "travelCells": 1020617.72,
+      "meanTemperatureC": 23.36,
+      "meanNightVisionCells": 11.38,
+      "tickP95Ms": 40.7,
+      "peakRssBytes": 238129152,
+      "snapshotBytes": 106144,
+      "maxSnapshotBytes": 122816,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 9,
+          "births": 1,
+          "deaths": 4,
+          "servingsPerAgent": 0.22,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            28,
+            41
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 9,
+          "births": 9,
+          "deaths": 12,
+          "servingsPerAgent": 0.22,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            23,
+            36
+          ]
+        },
+        {
+          "day": 61,
+          "alive": 11,
+          "births": 11,
+          "deaths": 12,
+          "servingsPerAgent": 0.09,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            46,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "spring",
+      "seed": 20260422,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 61,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 31,
+        "rain": 17,
+        "heatwave": 6,
+        "cold_front": 7
+      },
+      "ticksRun": 21960,
+      "alive": 8,
+      "births": 5,
+      "deathsByCause": {
+        "hunger": 9
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 139,
+      "regrowth": {
+        "food": {
+          "count": 16,
+          "min": 484,
+          "max": 525,
+          "mean": 502.06
+        },
+        "blueberry_bush": {
+          "count": 13,
+          "min": 479,
+          "max": 528,
+          "mean": 499.62
+        },
+        "forest_mushroom": {
+          "count": 12,
+          "min": 452,
+          "max": 528,
+          "mean": 498.5
+        }
+      },
+      "localFoodSamples": 767,
+      "localServingsPerAgent": 0.31,
+      "localFoodEmptyPct": 85.14,
+      "travelCells": 680608.4,
+      "meanTemperatureC": 23.43,
+      "meanNightVisionCells": 10.68,
+      "tickP95Ms": 31.6,
+      "peakRssBytes": 233193472,
+      "snapshotBytes": 71074,
+      "maxSnapshotBytes": 128558,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 5,
+          "births": 1,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            41,
+            49
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 7,
+          "births": 4,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            57,
+            63
+          ]
+        },
+        {
+          "day": 61,
+          "alive": 8,
+          "births": 5,
+          "deaths": 9,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            41,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260420,
+      "band": "equator",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 236,
+        "rain": 122,
+        "heatwave": 65,
+        "cold_front": 57
+      },
+      "ticksRun": 35769,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 35769,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "food": {
+          "count": 11,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 263,
+      "localServingsPerAgent": 0.25,
+      "localFoodEmptyPct": 88.59,
+      "travelCells": 260031.26,
+      "meanTemperatureC": 23.78,
+      "meanNightVisionCells": 9.88,
+      "tickP95Ms": 7.02,
+      "peakRssBytes": 214519808,
+      "snapshotBytes": 1491,
+      "maxSnapshotBytes": 12483,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            64,
+            64
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            54,
+            54
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            26,
+            26
+          ]
+        },
+        {
+          "day": 99.36,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260420,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 236,
+        "rain": 122,
+        "heatwave": 65,
+        "cold_front": 57
+      },
+      "ticksRun": 35769,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 35769,
+      "servingsConsumed": 37,
+      "regrowth": {
+        "food": {
+          "count": 11,
+          "min": 486,
+          "max": 516,
+          "mean": 500.09
+        }
+      },
+      "localFoodSamples": 263,
+      "localServingsPerAgent": 0.25,
+      "localFoodEmptyPct": 88.59,
+      "travelCells": 260031.26,
+      "meanTemperatureC": 23.78,
+      "meanNightVisionCells": 9.88,
+      "tickP95Ms": 3.08,
+      "peakRssBytes": 216666112,
+      "snapshotBytes": 1491,
+      "maxSnapshotBytes": 12483,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            64,
+            64
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            54,
+            54
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            26,
+            26
+          ]
+        },
+        {
+          "day": 99.36,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260420,
+      "band": "polar",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 236,
+        "rain": 122,
+        "heatwave": 65,
+        "cold_front": 57
+      },
+      "ticksRun": 64894,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 64894,
+      "servingsConsumed": 85,
+      "regrowth": {
+        "food": {
+          "count": 17,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "forest_mushroom": {
+          "count": 10,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 440,
+      "localServingsPerAgent": 0.28,
+      "localFoodEmptyPct": 85.45,
+      "travelCells": 390715.47,
+      "meanTemperatureC": 21.64,
+      "meanNightVisionCells": 10.16,
+      "tickP95Ms": 4.92,
+      "peakRssBytes": 216907776,
+      "snapshotBytes": 1520,
+      "maxSnapshotBytes": 20350,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            62,
+            62
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            24,
+            24
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            52,
+            52
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 180.26,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260420,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 236,
+        "rain": 122,
+        "heatwave": 65,
+        "cold_front": 57
+      },
+      "ticksRun": 172800,
+      "alive": 1,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 5
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 309,
+      "regrowth": {
+        "food": {
+          "count": 23,
+          "min": 477,
+          "max": 521,
+          "mean": 499.48
+        },
+        "forest_mushroom": {
+          "count": 79,
+          "min": 440,
+          "max": 544,
+          "mean": 488.18
+        }
+      },
+      "localFoodSamples": 1172,
+      "localServingsPerAgent": 0.28,
+      "localFoodEmptyPct": 85.67,
+      "travelCells": 959292.26,
+      "meanTemperatureC": 20.57,
+      "meanNightVisionCells": 10.34,
+      "tickP95Ms": 2.49,
+      "peakRssBytes": 239632384,
+      "snapshotBytes": 9983,
+      "maxSnapshotBytes": 61573,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            58,
+            64
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            53,
+            53
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            28,
+            28
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            45,
+            45
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": null
+        },
+        {
+          "day": 210,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            40,
+            40
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            56,
+            56
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            29,
+            29
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            19,
+            19
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            43,
+            43
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            60,
+            60
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            38,
+            38
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            58,
+            58
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            35,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "equator",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 259,
+        "rain": 106,
+        "heatwave": 52,
+        "cold_front": 63
+      },
+      "ticksRun": 8863,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 8863,
+      "servingsConsumed": 14,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 4,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 152,
+      "localServingsPerAgent": 0.16,
+      "localFoodEmptyPct": 91.45,
+      "travelCells": 173464.72,
+      "meanTemperatureC": 23.09,
+      "meanNightVisionCells": 10.49,
+      "tickP95Ms": 9.62,
+      "peakRssBytes": 184946688,
+      "snapshotBytes": 1471,
+      "maxSnapshotBytes": 23605,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 24.62,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 259,
+        "rain": 106,
+        "heatwave": 52,
+        "cold_front": 63
+      },
+      "ticksRun": 20439,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 20439,
+      "servingsConsumed": 25,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 7,
+          "min": 492,
+          "max": 523,
+          "mean": 505
+        },
+        "food": {
+          "count": 1,
+          "min": 524,
+          "max": 524,
+          "mean": 524
+        }
+      },
+      "localFoodSamples": 205,
+      "localServingsPerAgent": 0.15,
+      "localFoodEmptyPct": 91.71,
+      "travelCells": 219813.75,
+      "meanTemperatureC": 23.32,
+      "meanNightVisionCells": 12.13,
+      "tickP95Ms": 4.25,
+      "peakRssBytes": 214540288,
+      "snapshotBytes": 1490,
+      "maxSnapshotBytes": 64448,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            31,
+            31
+          ]
+        },
+        {
+          "day": 56.77,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "polar",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 259,
+        "rain": 106,
+        "heatwave": 52,
+        "cold_front": 63
+      },
+      "ticksRun": 61328,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 61328,
+      "servingsConsumed": 71,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 18,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 5,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 430,
+      "localServingsPerAgent": 0.26,
+      "localFoodEmptyPct": 88.84,
+      "travelCells": 382935.57,
+      "meanTemperatureC": 21.8,
+      "meanNightVisionCells": 10.3,
+      "tickP95Ms": 5.01,
+      "peakRssBytes": 181547008,
+      "snapshotBytes": 1489,
+      "maxSnapshotBytes": 20744,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            27,
+            27
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            28,
+            28
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            49,
+            49
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            48,
+            48
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            57,
+            57
+          ]
+        },
+        {
+          "day": 170.36,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 259,
+        "rain": 106,
+        "heatwave": 52,
+        "cold_front": 63
+      },
+      "ticksRun": 16099,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 16099,
+      "servingsConsumed": 28,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 4,
+          "min": 490,
+          "max": 513,
+          "mean": 502
+        },
+        "food": {
+          "count": 5,
+          "min": 494,
+          "max": 519,
+          "mean": 508.4
+        }
+      },
+      "localFoodSamples": 220,
+      "localServingsPerAgent": 0.16,
+      "localFoodEmptyPct": 91.82,
+      "travelCells": 224388.36,
+      "meanTemperatureC": 22.74,
+      "meanNightVisionCells": 11.51,
+      "tickP95Ms": 7.73,
+      "peakRssBytes": 216506368,
+      "snapshotBytes": 1477,
+      "maxSnapshotBytes": 60302,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            29,
+            29
+          ]
+        },
+        {
+          "day": 44.72,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "equator",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 237,
+        "rain": 127,
+        "heatwave": 60,
+        "cold_front": 56
+      },
+      "ticksRun": 172800,
+      "alive": 1,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 5
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 217,
+      "regrowth": {
+        "food": {
+          "count": 55,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "forest_mushroom": {
+          "count": 16,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 1042,
+      "localServingsPerAgent": 0.15,
+      "localFoodEmptyPct": 91.07,
+      "travelCells": 855925.79,
+      "meanTemperatureC": 20.5,
+      "meanNightVisionCells": 10.37,
+      "tickP95Ms": 2.01,
+      "peakRssBytes": 234209280,
+      "snapshotBytes": 10037,
+      "maxSnapshotBytes": 20346,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            56,
+            56
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            44,
+            44
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            41,
+            41
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            65,
+            65
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            53,
+            53
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            67,
+            67
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            48,
+            48
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            33,
+            33
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            23,
+            23
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            49,
+            49
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            39,
+            39
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            40,
+            40
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            75,
+            75
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            59,
+            59
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            46,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 237,
+        "rain": 127,
+        "heatwave": 60,
+        "cold_front": 56
+      },
+      "ticksRun": 172800,
+      "alive": 1,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 5
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 223,
+      "regrowth": {
+        "food": {
+          "count": 52,
+          "min": 476,
+          "max": 523,
+          "mean": 497.1
+        },
+        "forest_mushroom": {
+          "count": 22,
+          "min": 464,
+          "max": 544,
+          "mean": 505.45
+        }
+      },
+      "localFoodSamples": 1042,
+      "localServingsPerAgent": 0.16,
+      "localFoodEmptyPct": 90.6,
+      "travelCells": 853140.63,
+      "meanTemperatureC": 20.7,
+      "meanNightVisionCells": 10.37,
+      "tickP95Ms": 2.84,
+      "peakRssBytes": 239292416,
+      "snapshotBytes": 11353,
+      "maxSnapshotBytes": 67254,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            56,
+            56
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            44,
+            44
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            41,
+            41
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            68,
+            68
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            51,
+            51
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            61,
+            61
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            26,
+            26
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            31,
+            31
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            42,
+            42
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            37,
+            37
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            67,
+            67
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            53,
+            53
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "control",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 237,
+        "rain": 127,
+        "heatwave": 60,
+        "cold_front": 56
+      },
+      "ticksRun": 87290,
+      "alive": 0,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 6
+      },
+      "extinctionTick": 87290,
+      "servingsConsumed": 144,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 24,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        },
+        "food": {
+          "count": 24,
+          "min": 500,
+          "max": 500,
+          "mean": 500
+        }
+      },
+      "localFoodSamples": 664,
+      "localServingsPerAgent": 0.18,
+      "localFoodEmptyPct": 90.21,
+      "travelCells": 569626.51,
+      "meanTemperatureC": 21.18,
+      "meanNightVisionCells": 10.24,
+      "tickP95Ms": 2.85,
+      "peakRssBytes": 236302336,
+      "snapshotBytes": 1490,
+      "maxSnapshotBytes": 20659,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            43,
+            45
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            57,
+            58
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            46,
+            46
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            44,
+            44
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            67,
+            67
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            65,
+            65
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            47,
+            47
+          ]
+        },
+        {
+          "day": 242.47,
+          "alive": 0,
+          "births": 0,
+          "deaths": 6,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ]
+    },
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 480,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 237,
+        "rain": 127,
+        "heatwave": 60,
+        "cold_front": 56
+      },
+      "ticksRun": 172800,
+      "alive": 1,
+      "births": 0,
+      "deathsByCause": {
+        "hunger": 5
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 410,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 82,
+          "min": 444,
+          "max": 546,
+          "mean": 498.41
+        },
+        "food": {
+          "count": 54,
+          "min": 479,
+          "max": 531,
+          "mean": 499.96
+        }
+      },
+      "localFoodSamples": 1648,
+      "localServingsPerAgent": 0.19,
+      "localFoodEmptyPct": 88.65,
+      "travelCells": 1309503.48,
+      "meanTemperatureC": 21.03,
+      "meanNightVisionCells": 10.4,
+      "tickP95Ms": 3.31,
+      "peakRssBytes": 243740672,
+      "snapshotBytes": 10845,
+      "maxSnapshotBytes": 63806,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 30,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            43,
+            45
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            59,
+            60
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            46,
+            47
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            36,
+            46
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            65,
+            68
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            51,
+            58
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            62,
+            66
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 1.5,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            44,
+            48
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            29,
+            36
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            28,
+            34
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            44,
+            44
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": null
+        },
+        {
+          "day": 390,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            42,
+            42
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            71,
+            71
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            56,
+            56
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 1,
+          "births": 0,
+          "deaths": 5,
+          "servingsPerAgent": 2,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": [
+            50,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "production",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 5120,
+      "agents": 50,
+      "days": 7,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 2520,
+      "alive": 50,
+      "births": 0,
+      "deathsByCause": {},
+      "extinctionTick": null,
+      "servingsConsumed": 149,
+      "regrowth": {},
+      "localFoodSamples": 700,
+      "localServingsPerAgent": 10.81,
+      "localFoodEmptyPct": 21.57,
+      "travelCells": 582172.86,
+      "meanTemperatureC": 22.27,
+      "meanNightVisionCells": 11.59,
+      "tickP95Ms": 198.39,
+      "peakRssBytes": 363143168,
+      "snapshotBytes": 1517644,
+      "maxSnapshotBytes": 1517644,
+      "replayTicks": 0,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 9.9,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 1,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.28,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            38,
+            54
+          ]
+        },
+        {
+          "day": 1.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.78,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            36,
+            53
+          ]
+        },
+        {
+          "day": 2,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 9.8,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            34,
+            54
+          ]
+        },
+        {
+          "day": 2.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 10.22,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            33,
+            51
+          ]
+        },
+        {
+          "day": 3,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.54,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            32,
+            54
+          ]
+        },
+        {
+          "day": 3.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.8,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            27,
+            42
+          ]
+        },
+        {
+          "day": 4,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 12.98,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            23,
+            46
+          ]
+        },
+        {
+          "day": 4.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.56,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            20,
+            43
+          ]
+        },
+        {
+          "day": 5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 10.14,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            18,
+            43
+          ]
+        },
+        {
+          "day": 5.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 11.56,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            20,
+            43
+          ]
+        },
+        {
+          "day": 6,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 10.32,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            20,
+            46
+          ]
+        },
+        {
+          "day": 6.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 8,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            31,
+            47
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 10.5,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            41,
+            62
+          ]
+        }
+      ]
+    }
+  ]
+}

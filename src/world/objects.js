@@ -11,6 +11,7 @@ const { splitmix32 } = require('../utils/prng');
 const { createPerlin4D } = require('./perlin');
 const { wrappedDistance } = require('../utils/wrap');
 const { loadObjectCatalog } = require('./objectCatalog');
+const { foodRegrowDelay } = require('./foodRegrowth');
 
 // Candidate counts per 128x128 chunk. We sample more candidates than Phase 2a
 // because each one also has to pass a low-frequency density field (forest /
@@ -127,7 +128,7 @@ function hashId(id) {
   return h;
 }
 
-function createObjectStore(config, terrain, chunkIndex, objectCatalog = loadObjectCatalog()) {
+function createObjectStore(config, terrain, chunkIndex, objectCatalog = loadObjectCatalog(), { moistureRegrowth = true } = {}) {
   const { seed, chunkSize, width, height } = config;
   const survival = config.survival;
   const altitude = config.altitude;
@@ -474,8 +475,9 @@ function createObjectStore(config, terrain, chunkIndex, objectCatalog = loadObje
     if (current <= 0) return false;
     const next = current - 1;
     if (next <= 0) {
+      const delay = moistureRegrowth ? foodRegrowDelay(config, terrain, obj, tick) : survival.foodRegrowTicks;
       foodStock.set(id, 0);
-      regrowsAt.set(id, tick + survival.foodRegrowTicks);
+      regrowsAt.set(id, tick + delay);
     } else {
       foodStock.set(id, next);
     }

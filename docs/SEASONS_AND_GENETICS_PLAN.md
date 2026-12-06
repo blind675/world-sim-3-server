@@ -1,6 +1,6 @@
 # Seasons, latitude, plants, and genetics
 
-**Status:** Phase 1 has seasonal climate and the first humidity model on `staging`. Step 2 adds local air humidity and soil moisture readings. Step 3 will use those readings to tune food growth. The [61-day seasonal comparison](baselines/season-step1-61d.md) shows increased hunger deaths, so longer balance work remains before a production release. The [roadmap](SIMULATION_ROADMAP.md) tracks releases.
+**Status:** Phase 1 has seasonal climate, local humidity, and moisture-driven regrowth for the first three food definitions on `staging`. The [seasonal ecology report](baselines/seasonal-ecology.md) records the measurements and release gate. The [roadmap](SIMULATION_ROADMAP.md) tracks releases.
 
 ## Starting point and world shape
 
@@ -24,15 +24,15 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 
 - **Implemented.** Local air humidity responds to weather, temperature, and nearby water. Soil moisture rises during rain and gradually dries in heat. It reconstructs the previous 14 days of seeded weather at the current location, so the saved clock is sufficient to recover the same readings after a restart.
 - The [climate model](CLIMATE_MODEL.md#humidity) describes the sampling rules and read-only agent and tile fields. Web shows both inspectors. Mobile shows the readings in the agent inspector.
-- Evaluate moisture ranges at coastal and inland locations across seasons before selecting plant thresholds. A soil moisture layer can help compare regions later. Add plant uptake only if rainfall and drying alone leave a gap in measured behavior.
+- The [moisture survey](baselines/seasonal-ecology.md#moisture-survey) measures near-water and inland readings in all four seasons. A soil moisture layer can help compare regions later. Add plant uptake if rainfall and drying alone leave a gap in measured behavior.
 
 ### Step 3. Seasonal plants and food
 
-- Add an optional biological `lifeForm` such as `plant`, `fungus`, or `none` alongside the existing use category (`food`, `material`, etc.). A berry bush is plant+food, a tree or reed plant+material, a mushroom fungus+food, and fallen wood nonliving material. Do not recast mushrooms as plants or treat every material as living.
-- Give living definitions bounded climate/season rules for fruiting, yield, and regrowth. Start with berry bushes and mushrooms. Keep some winter food available while measuring scarcity, rather than shutting all food off. Seeded static positions and IDs remain stable across seasons; viewing a chunk must not advance growth.
-- Apply a modest soil moisture effect when scheduling regrowth for those first definitions. Compare fixed seed runs with and without that effect during wet spells, droughts, and winter before widening it to more species.
+- **Implemented.** Red berry bushes, blueberry bushes, and forest mushroom patches use soil moisture at depletion to set their next refill date. The [climate model](CLIMATE_MODEL.md#humidity) documents the caps. Refill still restores full stock, including in winter. Positions, IDs, and previously saved due dates carry forward.
+- After checking survival, consider an optional `lifeForm` field alongside use category. Berry bushes are plants used as food, mushrooms are fungi used as food, and fallen wood is nonliving material. Use it when adding climate rules to more definitions.
+- Consider separate bounded seasonal rules for fruiting or yield once the first regrowth effects are measured. Keep winter food available and preserve seeded positions and IDs.
 - Regrowth and dynamic offspring must advance from simulation ticks and saved sparse timers/overrides. Avoid scanning every cell or serializing the whole world. Pin the changed object-catalogue schema and migrate the exact deployed catalogue without resetting live stock or timers.
-- Expose current availability in read-only object details. Visual changes such as leaf colour or snow are optional and must not hide resource state.
+- The existing read-only object details show current stock and time remaining on the adjusted refill timer.
 
 ### Step 4. Agent thermal response
 
@@ -42,6 +42,7 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 
 ### Step 5. Balance and release gate
 
+- The [seasonal ecology report](baselines/seasonal-ecology.md) compares matched wet, drought, and winter runs and records the two-year food scarcity trials. Some populations still fail to recover from hunger deaths. Diagnose food discovery and access before extending the food rules or adding cold travel penalties.
 - Compare the existing fixed seeds with milestone 11 for near-term behavior. Run at least two 240-day years across several seeds and both equatorial and polar starting locations. Track food stock, births, death causes, travel, night vision, temperature exposure, extinction, tick p95, RSS, snapshot size, and replay.
 - Check the 512 MiB single-instance target and persistent-volume growth. Back up the Railway snapshot volume before a `main` release. Release backend before dependent web/mobile viewers; ordinary work stays on `staging`.
 

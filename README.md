@@ -71,7 +71,7 @@ All configuration via environment variables. See `.env.example` for complete lis
 - A completed fruit meal also reduces thirst by 0.2 by default; this does not count as drinking in the survival baseline. Tune with `FRUIT_HYDRATION` only after comparing fixed seeds.
 - Agents can carry one fruit from a berry bush, then eat it after moving. Pickup changes source stock once; carried fruit is saved with the agent. [Inventory model](docs/INVENTORY_MODEL.md) defines the action, capacity, and death rules.
 - Local air temperature follows simulated time and elevation. Daily seeded weather can cool or warm it; cold slightly increases hunger, heat slightly increases thirst, and rain shortens sight. See [Temperature and Weather](docs/CLIMATE_MODEL.md).
-- A 240-day calendar now varies daylight and equatorial temperature by season. The connected top/bottom map edge is up to 6°C cooler than the centre. Agent temperature uses its actual latitude; the status API exposes season, year, and equatorial sea-level air. Seasonal plant growth and cold walking penalties are planned next.
+- A 240-day calendar varies daylight and equatorial temperature by season. The joined top/bottom map edges are up to 6°C cooler than the centre. Soil moisture now adjusts how quickly depleted berry bushes and forest mushrooms refill. The [climate model](docs/CLIMATE_MODEL.md#humidity) describes the bounds.
 
 ## Docker Deployment
 
@@ -140,6 +140,7 @@ Object instances expose a `definitionId` for names, colours, sprites, vision blo
 - `npm run bench` - Small terrain chunk benchmark
 - `npm run baseline -- --output /tmp/survival.json` - Offline, fixed-seed survival benchmark (defaults to three seeds, 2,500 ticks, and the configured agent count). Use `--seeds 7,8`, `--ticks 500`, `--agents 10`, `--checkpoint-every 100`, and `--output path.json` to adjust a run. It does not start the server, tick timer, or write to the production snapshot volume. See [the baseline report](docs/baselines/README.md) for metric definitions and results.
 - `npm run baseline:births -- --output /tmp/births.json` - Offline, three-seed mature-population capacity run. It advances the clock to adulthood without simulating the preceding days, then measures births, resource demand, and snapshot growth without touching the production volume.
+- `node scripts/ecology-baseline.js survey` - Sample air humidity and soil moisture near water and inland on the default map. Run `node scripts/ecology-baseline.js wet 20260420 natural moisture 512 12 10` for a 10-day scenario. Use `control` for the old fixed refill timer. See the [seasonal report](docs/baselines/seasonal-ecology.md) for reproduction commands and interpretation.
 
 ### Testing
 ```bash

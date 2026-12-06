@@ -19,7 +19,7 @@ let singleton = null;
 
 function createWorld({ config = buildConfig(), legacyConfig, snapshotDir = process.env.SNAPSHOT_DIR,
   objectCatalogPath, behaviorCatalogPath, agentTemplatePath, reproductionPolicyPath,
-  autoStart = true, resetSnapshot = false } = {}) {
+  autoStart = true, resetSnapshot = false, moistureRegrowth = true } = {}) {
   if (process.env.NODE_ENV === 'production' && !snapshotDir) throw new Error('SNAPSHOT_DIR is required in production');
   const interval = Number(process.env.SNAPSHOT_INTERVAL_TICKS || 6);
   if (!Number.isSafeInteger(interval) || interval < 1) throw new Error('SNAPSHOT_INTERVAL_TICKS must be a positive integer');
@@ -45,7 +45,8 @@ function createWorld({ config = buildConfig(), legacyConfig, snapshotDir = proce
   const terrain = createTerrain(config);
 
   const chunkIndex = createChunkIndex(config);
-  const objects = createObjectStore(config, terrain, chunkIndex, objectCatalog);
+  // Offline ecology comparisons can use the original fixed regrowth delay.
+  const objects = createObjectStore(config, terrain, chunkIndex, objectCatalog, { moistureRegrowth });
   const agents = createAgentStore(config, terrain, chunkIndex, agentTemplate);
   const deaths = createDeathStore();
   // Perception needs references to the other stores; build it eagerly so the
