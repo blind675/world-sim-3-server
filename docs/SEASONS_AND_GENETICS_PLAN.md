@@ -4,7 +4,7 @@
 
 ## Starting point and world shape
 
-The world already has a 360-tick day, a day/night cycle, shorter night vision, daytime temperature variation, altitude cooling, daily seeded weather, and bounded cold-hunger and heat-thirst costs. Web terrain dims at night. Food sources have stock, regrowth, and sparse perishable mushroom offspring. There were no seasons, latitude temperature, or mobile map dimming before step 1.
+The world already has a 360-tick day, a day/night cycle, shorter night vision, daytime temperature variation, elevation warming, daily seeded weather, and bounded cold-hunger and heat-thirst costs. Web terrain dims at night. Food sources have stock, regrowth, and sparse perishable mushroom offspring. There were no seasons, latitude temperature, or mobile map dimming before step 1.
 
 The map wraps vertically and horizontally. The two vertical edges touch, so they cannot be distinct geographic poles. Keep the existing toroidal world: the middle is an equatorial warm belt and the joined top/bottom edges form one cold polar belt. Temperature must be continuous across that seam. Separate north and south poles with opposing seasons would require a later world-topology project, not a climate parameter.
 
@@ -13,26 +13,33 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 ### Step 1. Calendar, light, and latitude climate
 
 - Use four 60-day seasons and a 240-day year, derived from the durable tick. Spring begins at day 1. At the default 20-second production tick, a simulated day lasts two real hours and each season about five real days. Tick pacing can change without altering simulated time.
-- Shift mean air temperature smoothly by ±5°C over a year. Retain the existing daily ±5°C swing, elevation lapse, and seeded daily weather. Apply a smooth 0–6°C cooling from the equatorial centre to the joined polar edges. No full temperature grid, weather timer, or new climate PRNG state is needed.
+- Shift mean air temperature smoothly by ±5°C over a year. Retain the existing daily ±5°C swing and seeded daily weather. Higher terrain warms by 0.08°C per metre above sea level as a deliberate world rule. Apply a smooth 0–6°C cooling from the equatorial centre to the joined polar edges. No full temperature grid, weather timer, or new climate PRNG state is needed.
 - Vary daylight smoothly from about ten hours in winter to fourteen in summer. Use the same light value for agent vision and viewer dimming. Keep the night tint below objects, routes, agents, and controls, with a capped opacity so the map remains usable.
 - Expose year, season, day of season, and day of year through the read-only status endpoint. Show season in both viewers; add mobile map dimming. Report the status temperature as equatorial sea-level air and agent temperature at each agent's actual latitude and elevation.
-- Accept exact climate-model version 1 snapshots under version 2 because this change adds no mutable climate state. Continue saving version 2; reject unknown versions. Test seam continuity, boundaries, day length, API values, snapshot replay, and older-snapshot restoration.
+- Accept exact climate-model versions 1 and 2 snapshots under version 3 because these derived climate changes add no mutable state. Continue saving version 3; reject unknown versions. Test seam continuity, boundaries, day length, API values, snapshot replay, and older-snapshot restoration.
 
 **Scope boundary:** This step does not change food stock/regrowth rules, cold walking speed, thirst in cold weather, object placement, or genetics. Climate already affects hunger below 15°C and thirst above 28°C, so survival must still be measured before a production release.
 
-### Step 2. Seasonal plants and food
+### Step 2. Air humidity and soil moisture
+
+- Start with air relative humidity (0–100%) derived from seeded daily weather, local temperature, latitude, and proximity to water. Make the field smooth across chunk and world seams. Report it as a local percentage in agent/tile details and the read-only API. Avoid a new full-world mutable air grid.
+- Soil moisture is different: rain should wet soil, while sunny heat and plant uptake gradually dry it. Track a coarse, bounded, persistent moisture value for active land patches or resource locations; avoid one saved value per world cell. Derive inactive patch moisture from deterministic weather history or a stable baseline, so visiting a chunk does not change it. Specify update cadence and snapshot migration before implementation.
+- First use soil moisture to change fruiting and regrowth for a small set of plants. Protect a minimum food supply and measure winter/drought survival before letting humidity change agent metabolism. Air humidity could later reduce heat-driven thirst in damp weather and increase it in dry heat, within the existing bounded survival budget.
+- Optionally tint damp soil or add light dry-ground cues. Keep snow/frost temperature-driven and water/agents/paths readable. Test drought and rain recovery, wrapping continuity, exact replay after restore, snapshot size, and tick cost.
+
+### Step 3. Seasonal plants and food
 
 - Add an optional biological `lifeForm` such as `plant`, `fungus`, or `none` alongside the existing use category (`food`, `material`, etc.). A berry bush is plant+food, a tree or reed plant+material, a mushroom fungus+food, and fallen wood nonliving material. Do not recast mushrooms as plants or treat every material as living.
 - Give living definitions bounded climate/season rules for fruiting, yield, and regrowth. Start with berry bushes and mushrooms. Keep some winter food available while measuring scarcity, rather than shutting all food off. Seeded static positions and IDs remain stable across seasons; viewing a chunk must not advance growth.
 - Regrowth and dynamic offspring must advance from simulation ticks and saved sparse timers/overrides. Avoid scanning every cell or serializing the whole world. Pin the changed object-catalogue schema and migrate the exact deployed catalogue without resetting live stock or timers.
 - Expose current availability in read-only object details. Visual changes such as leaf colour or snow are optional and must not hide resource state.
 
-### Step 3. Agent thermal response
+### Step 4. Agent thermal response
 
 - Add a bounded cold walking penalty, initially no more than about 10–15%, and make path timing/interpolation match the server. Keep cold's existing hunger cost and heat's existing thirst cost. Consider a separate small cold-related thirst cost only after measuring the combined effects.
 - Add genetic cold/heat tolerance only in Phase 2. Until then all agents use the same thermal rules. Prevent stacked winter darkness, slow travel, food scarcity, and metabolism from making extinction automatic.
 
-### Step 4. Balance and release gate
+### Step 5. Balance and release gate
 
 - Compare the existing fixed seeds with milestone 11 for near-term behavior. Run at least two 240-day years across several seeds and both equatorial and polar starting locations. Track food stock, births, death causes, travel, night vision, temperature exposure, extinction, tick p95, RSS, snapshot size, and replay.
 - Check the 512 MiB single-instance target and persistent-volume growth. Back up the Railway snapshot volume before a `main` release. Release backend before dependent web/mobile viewers; ordinary work stays on `staging`.

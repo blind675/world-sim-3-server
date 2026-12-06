@@ -18,7 +18,7 @@ test('temperature follows the saved clock and local elevation', () => {
   assert.equal(temperatureAt(config, sea, 0), 17);
   assert.ok(Math.abs(temperatureAt(config, sea, 180) - 27 - 5 * seasonalWave(180)) < 1e-9);
   assert.ok(temperatureAt(config, sea, 360) > 17);
-  assert.ok(Math.abs(temperatureAt(config, sea + 50, 180) - 23 - 5 * seasonalWave(180)) < 1e-9);
+  assert.ok(Math.abs(temperatureAt(config, sea + 50, 180) - 31 - 5 * seasonalWave(180)) < 1e-9);
 });
 
 test('only cold raises hunger and only heat raises thirst, with bounded effects', () => {
@@ -102,10 +102,14 @@ test('weather transition replays exactly after restore and old snapshots upgrade
     fs.writeFileSync(primary, JSON.stringify(document));
     assert.equal(createWorld({ config, snapshotDir: dir, autoStart: false })
       .simulation.getStatus().tickCount, document.state.simulation.tickCount);
-    document.climateModelVersion = 3;
+    document.climateModelVersion = 2;
+    fs.writeFileSync(primary, JSON.stringify(document));
+    assert.equal(createWorld({ config, snapshotDir: dir, autoStart: false })
+      .simulation.getStatus().tickCount, document.state.simulation.tickCount);
+    document.climateModelVersion = 4;
     fs.writeFileSync(primary, JSON.stringify(document));
     assert.throws(() => createWorld({ config, snapshotDir: dir, autoStart: false }),
-      /climate model version 3 is incompatible/);
+      /climate model version 4 is incompatible/);
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 

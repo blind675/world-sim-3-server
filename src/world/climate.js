@@ -5,8 +5,13 @@ const { seasonalWave } = require('./seasons');
 
 // Weather is global for one simulated day. Its seed/day hash consumes no
 // simulation PRNG draws and requires no mutable state in the snapshot.
-const CLIMATE_MODEL_VERSION = 2;
-const TEMPERATURE_MODEL = Object.freeze({ polarCoolingC: 6, elevationCoolingCPerMetre: 0.08 });
+const CLIMATE_MODEL_VERSION = 3;
+const TEMPERATURE_MODEL = Object.freeze({
+  polarCoolingC: 6,
+  elevationWarmingCPerMetre: 0.08,
+  // Keep old viewers in sync until they read elevationWarmingCPerMetre.
+  elevationCoolingCPerMetre: -0.08,
+});
 function weatherAt(config, tickCount) {
   const ticksPerDay = config.simulation.ticksPerDay || TICKS_PER_DAY;
   const day = Math.floor(tickCount / ticksPerDay);
@@ -38,7 +43,7 @@ function temperatureAt(config, height, tickCount, y = config.height / 2) {
   const altitude = Math.max(0, height - config.terrain.seaLevel);
   const seasonalOffset = 5 * seasonalWave(tickCount, ticksPerDay);
   return 22 + dailySwing + seasonalOffset - polarCoolingAt(y, config.height)
-    - altitude * TEMPERATURE_MODEL.elevationCoolingCPerMetre + weatherAt(config, tickCount).temperatureOffsetC;
+    + altitude * TEMPERATURE_MODEL.elevationWarmingCPerMetre + weatherAt(config, tickCount).temperatureOffsetC;
 }
 
 function thermalMultipliers(temperatureC) {
