@@ -19,7 +19,7 @@ let singleton = null;
 
 function createWorld({ config = buildConfig(), legacyConfig, snapshotDir = process.env.SNAPSHOT_DIR,
   objectCatalogPath, behaviorCatalogPath, agentTemplatePath, reproductionPolicyPath,
-  autoStart = true, resetSnapshot = false, moistureRegrowth = true } = {}) {
+  autoStart = true, resetSnapshot = false, moistureRegrowth = true, onFoodEvent = null } = {}) {
   if (process.env.NODE_ENV === 'production' && !snapshotDir) throw new Error('SNAPSHOT_DIR is required in production');
   const interval = Number(process.env.SNAPSHOT_INTERVAL_TICKS || 6);
   if (!Number.isSafeInteger(interval) || interval < 1) throw new Error('SNAPSHOT_INTERVAL_TICKS must be a positive integer');
@@ -58,7 +58,7 @@ function createWorld({ config = buildConfig(), legacyConfig, snapshotDir = proce
   const simulation = createSimulation({ config, terrain, chunkIndex, objects, agents,
     perception, deaths, behaviorCatalog, agentTemplate, reproductionPolicy, wrap }, tick => {
     if (tick % interval === 0) world.saveSnapshot();
-  });
+  }, onFoodEvent);
   world = {
     config, terrain, chunkIndex, objects, agents, perception, simulation, deaths,
     objectCatalog, behaviorCatalog, agentTemplate, reproductionPolicy, wrap,

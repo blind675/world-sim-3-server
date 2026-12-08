@@ -141,6 +141,7 @@ Object instances expose a `definitionId` for names, colours, sprites, vision blo
 - `npm run baseline -- --output /tmp/survival.json` - Offline, fixed-seed survival benchmark (defaults to three seeds, 2,500 ticks, and the configured agent count). Use `--seeds 7,8`, `--ticks 500`, `--agents 10`, `--checkpoint-every 100`, and `--output path.json` to adjust a run. It does not start the server, tick timer, or write to the production snapshot volume. See [the baseline report](docs/baselines/README.md) for metric definitions and results.
 - `npm run baseline:births -- --output /tmp/births.json` - Offline, three-seed mature-population capacity run. It advances the clock to adulthood without simulating the preceding days, then measures births, resource demand, and snapshot growth without touching the production volume.
 - `node scripts/ecology-baseline.js survey` - Sample air humidity and soil moisture near water and inland on the default map. Run `node scripts/ecology-baseline.js wet 20260420 natural moisture 512 12 10` for a 10-day scenario. Use `control` for the old fixed refill timer. See the [seasonal report](docs/baselines/seasonal-ecology.md) for reproduction commands and interpretation.
+- Add `--food-diagnostics` to an ecology benchmark run to count food availability, discovery, targeting, routes, and meals by season. See the [food diagnostics report](docs/baselines/food-diagnostics.md).
 
 ### Testing
 ```bash

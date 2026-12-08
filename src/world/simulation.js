@@ -24,7 +24,7 @@ const {
   GOAL_TO_ACTION,
 } = require('./needs');
 
-function createSimulation(world, onTick = () => {}) {
+function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
 
   const { config, agents, objects, perception, deaths } = world;
   const { simulation: simConfig } = config;
@@ -112,6 +112,7 @@ function createSimulation(world, onTick = () => {}) {
 
         // Record death
         deaths.addDeath(id, tickCount, cause);
+        onFoodEvent?.('agent_death', agent, tickCount, cause);
       }
       objects.removeAgentFromResources(id);
       agents.removeById(id);
@@ -220,10 +221,31 @@ function createSimulation(world, onTick = () => {}) {
     return path;
   }
 
+  function tryStartAction(agent, currentTick, completedRoute = false) {
+    const goal = agent.currentGoal;
+    const started = beginActionIfArrived(agent, objects, config, currentTick, world.terrain);
+    if (!onFoodEvent || goal?.type !== 'seek_food') return started;
+    if (started) {
+      onFoodEvent(agent.state === 'waiting' ? 'queued_occupied' : 'food_action_started', agent, currentTick);
+    } else if (goal.memoryId) {
+      const distance = wrappedDistance(agent.x, agent.y, goal.targetX, goal.targetY, config.width, config.height);
+      if (distance <= 1.5) {
+        const target = objects.getById(goal.memoryId);
+        const event = target?.type !== 'food' ? 'target_missing_at_arrival'
+          : objects.isAvailable(target.id, currentTick) ? 'target_unusable_at_arrival' : 'target_depleted_at_arrival';
+        onFoodEvent(event, agent, currentTick);
+      } else if (completedRoute) {
+        onFoodEvent('route_ended_short', agent, currentTick);
+      }
+    }
+    return started;
+  }
+
   function updateAgent(agent, world, currentTick) {
     // 1. Perception + memory always run first so behaviour uses fresh info.
+    let visible;
     if (agent.state !== 'resting') {
-      const visible = perception.perceiveAgent(agent, currentTick);
+      visible = perception.perceiveAgent(agent, currentTick);
       updateAgentMemory(agent, visible, currentTick, world.config);
     }
 
@@ -235,6 +257,10 @@ function createSimulation(world, onTick = () => {}) {
     if (agent.dead) return;
 
     const urgent = pickUrgentNeed(agent, config, currentTick, temperatureC);
+    // Sample across both phases of the two-tick movement cadence.
+    if (onFoodEvent && currentTick % 13 === 0 && agent.hunger >= config.survival.hungerThreshold) {
+      onFoodEvent('hungry_sample', agent, currentTick, { visible, need: urgent?.need });
+    }
     const active = agent.behaviorState && world.behaviorCatalog.get(agent.behaviorState.id);
     // Once a carried meal starts, finish its short action so a partial meal
     // cannot restore hunger while leaving the same fruit available to eat again.
@@ -244,6 +270,7 @@ function createSimulation(world, onTick = () => {}) {
           || (active.interrupt === 'fatal_need' && urgent.need !== 'tiredness')))
       || behaviors.timedOut(agent, currentTick));
     if (preempt || (!active && urgent && agent.currentGoal?.type === 'wander')) {
+      if (active?.id === 'seek_food') onFoodEvent?.('food_goal_interrupted', agent, currentTick);
       behaviors.finish(agent, currentTick);
       objects.removeAgentFromResources(agent.id);
       agent.actionTargetId = null;
@@ -271,7 +298,7 @@ function createSimulation(world, onTick = () => {}) {
         agent.currentGoal = null;
         agent.actionTicksRemaining = 0;
       } else {
-        tickAction(agent, objects, config, currentTick, world.terrain);
+        tickAction(agent, objects, config, currentTick, world.terrain, onFoodEvent);
         return;
       }
     }
@@ -293,6 +320,11 @@ function createSimulation(world, onTick = () => {}) {
         && wrappedDistance(agent.x, agent.y, target.x, target.y, config.width, config.height) <= 1.5
         && (target.type !== 'food' || objects.isAvailable(target.id, currentTick));
       if (!valid) {
+        if (onFoodEvent && agent.currentGoal?.type === 'seek_food') {
+          const event = target?.type === 'food' && !objects.isAvailable(target.id, currentTick)
+            ? 'depleted_while_queued' : 'queue_target_lost';
+          onFoodEvent(event, agent, currentTick);
+        }
         objects.removeAgentFromResources(agent.id);
         agent.state = 'idle';
         agent.currentAction = null;
@@ -304,6 +336,7 @@ function createSimulation(world, onTick = () => {}) {
         agent.state = actualAction;
         agent.currentAction = actualAction;
         agent.actionTicksRemaining = actualAction === 'collecting_food' ? 1 : config.survival.actionTicks;
+        if (actionState === 'collecting_food') onFoodEvent?.('food_action_started', agent, currentTick);
       }
       return;
     }
@@ -314,7 +347,7 @@ function createSimulation(world, onTick = () => {}) {
       agents.stepAgent(agent, currentTick);
       const arrived = agent.pathIndex >= agent.path.length;
       if (arrived) {
-        if (beginActionIfArrived(agent, objects, config, currentTick, world.terrain)) {
+        if (tryStartAction(agent, currentTick, true)) {
           return; // Action started; ready to tick next turn.
         }
         // Arrived but no matching object (e.g. memory was stale or food
@@ -345,6 +378,9 @@ function createSimulation(world, onTick = () => {}) {
         return;
       }
       goal = pickSurvivalGoal(agent, urgent);
+      if (onFoodEvent && urgent.need === 'hunger') {
+        onFoodEvent('food_goal_selected', agent, currentTick, { goal });
+      }
     } else {
       const def = behaviors.selectLeisure(agent, currentTick);
       behaviors.start(agent, def.id, currentTick);
@@ -359,7 +395,7 @@ function createSimulation(world, onTick = () => {}) {
       || (goal.type === 'seek_water'
         && canDrinkAt(world.terrain, config, agent.x, agent.y))) {
       agent.currentGoal = goal;
-      if (beginActionIfArrived(agent, objects, config, currentTick, world.terrain)) return;
+      if (tryStartAction(agent, currentTick)) return;
     }
 
     const path = goal.explore || goal.guided ? planExplorePath(agent, goal.type === 'seek_water',
@@ -379,6 +415,10 @@ function createSimulation(world, onTick = () => {}) {
       agents.setPath(agent, path);
     } else {
       // Pathfinding failed — stay idle, don't latch a goal we can't reach.
+      if (onFoodEvent && goal.type === 'seek_food') {
+        if (goal.explore || goal.guided) onFoodEvent('exploration_blocked', agent, currentTick);
+        else if (path === null) onFoodEvent('target_path_failed', agent, currentTick);
+      }
       if (goal.memoryId) agent.memory = agent.memory.filter(m => m.id !== goal.memoryId);
       agent.currentGoal = null;
       agent.currentAction = null;

@@ -117,7 +117,7 @@ function pickMemoryTargetForType(agent, memoryType) {
 // Decrements the matching need by actionRestoreRate. Ends the action when
 // the duration elapses OR the need hits 0 OR the target becomes invalid.
 // Returns true if the action ended this tick.
-function tickAction(agent, objects, config, currentTick, terrain = null) {
+function tickAction(agent, objects, config, currentTick, terrain = null, onFoodEvent = null) {
   if (agent.state === 'collecting_food') {
     const target = agent.actionTargetId && objects.getById(agent.actionTargetId);
     const canTake = target?.type === 'food' && (agent.inventory?.length || 0) === 0
@@ -127,6 +127,9 @@ function tickAction(agent, objects, config, currentTick, terrain = null) {
       agent.inventory ??= [];
       agent.inventory.push({ kind: 'fruit', sourceId: target.id,
         definitionId: target.definitionId ?? null, pickedTick: currentTick });
+      onFoodEvent?.('fruit_picked', agent, currentTick);
+    } else {
+      onFoodEvent?.('food_action_failed', agent, currentTick);
     }
     endAction(agent, objects, false, currentTick, config.survival);
     return true;
@@ -149,6 +152,7 @@ function tickAction(agent, objects, config, currentTick, terrain = null) {
     // stock) — treat that as an interrupt.
     && (target.type !== 'food' || objects.isAvailable(target.id, currentTick));
   if (!targetOk) {
+    if (need === 'hunger') onFoodEvent?.('food_action_failed', agent, currentTick);
     endAction(agent, objects, false, currentTick, s);
     return true;
   }
@@ -162,6 +166,9 @@ function tickAction(agent, objects, config, currentTick, terrain = null) {
 
   // Completion: either duration elapsed or need fully restored.
   if (agent.actionTicksRemaining <= 0 || agent[need] <= 0) {
+    if (need === 'hunger') {
+      onFoodEvent?.(agent.state === 'eating_carried' ? 'carried_meal' : 'direct_meal', agent, currentTick);
+    }
     endAction(agent, objects, true, currentTick, s);
     return true;
   }

@@ -16,6 +16,7 @@ const { humidityAt } = require('../src/world/humidity');
 const { effectiveVisionRange } = require('../src/world/rhythm');
 const { createSnapshotStore } = require('../src/world/snapshot');
 const { wrap, wrappedDistance } = require('../src/utils/wrap');
+const { createFoodDiagnostics } = require('./food-diagnostics');
 
 const SEEDS = [20260420, 20260421, 20260422];
 const FOOD = new Set(['food']);
@@ -113,14 +114,17 @@ function placeFounders(world, band) {
   agents.restore(founders);
 }
 
-function run({ scenario, seed, band, mode, size, agents, days }) {
+function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }) {
   const base = buildConfig();
   const config = { ...base, seed, width: size, height: size, agents: { ...base.agents, count: agents } };
   const tpd = config.simulation.ticksPerDay;
   const { startDay, weatherDays } = weatherWindow(config, scenario, days);
   const startTick = startDay * tpd;
   const options = { config, autoStart: false, moistureRegrowth: mode === 'moisture' };
-  const world = createWorld({ ...options, snapshotDir: null });
+  let diagnostics;
+  const world = createWorld({ ...options, snapshotDir: null,
+    onFoodEvent: foodDiagnostics ? (...args) => diagnostics.observe(...args) : null });
+  if (foodDiagnostics) diagnostics = createFoodDiagnostics(world);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ecology-baseline-'));
   try {
     const store = createSnapshotStore(dir, config, world.objectCatalog, world);
@@ -253,7 +257,8 @@ function run({ scenario, seed, band, mode, size, agents, days }) {
       travelCells: round(travel), meanTemperatureC: average(temperature, populationSamples),
       meanNightVisionCells: average(nightVision, nightSamples),
       tickP95Ms: percentiles(timings, [.95])[0], peakRssBytes: rss,
-      snapshotBytes, maxSnapshotBytes, replayTicks, daily };
+      snapshotBytes, maxSnapshotBytes, replayTicks, daily,
+      ...(diagnostics && { foodDiagnostics: diagnostics.results() }) };
   } finally {
     world.stop();
     fs.rmSync(dir, { recursive: true, force: true });
@@ -261,7 +266,7 @@ function run({ scenario, seed, band, mode, size, agents, days }) {
 }
 
 function main() {
-  const [scenario, seed, band, mode, size, agents, days] = process.argv.slice(2);
+  const [scenario, seed, band, mode, size, agents, days, flag, ...rest] = process.argv.slice(2);
   if (scenario === 'survey') {
     process.stdout.write(JSON.stringify(survey(), null, 2) + '\n');
     return;
@@ -269,13 +274,16 @@ function main() {
   assert.ok(['wet', 'drought', 'winter', 'long', 'spring', 'production'].includes(scenario));
   assert.ok(['natural', 'equator', 'polar'].includes(band));
   assert.ok(['control', 'moisture'].includes(mode));
+  assert.ok((flag === undefined || flag === '--food-diagnostics') && rest.length === 0);
   for (const value of [seed, size, agents, days]) assert.ok(/^\d+$/.test(value));
   assert.ok(+seed <= 0xffffffff && +size >= 64 && +size <= 5120 && +size % 64 === 0
     && +agents >= 1 && +agents <= 60 && +days >= 1 && +days <= 480);
   assert.ok(!['wet', 'drought'].includes(scenario) || +days <= 226);
   const log = console.log;
   console.log = (...args) => { if (!String(args[0]).startsWith('[simulation]')) log(...args); };
-  process.stdout.write(JSON.stringify(run({ scenario, seed: +seed, band, mode, size: +size, agents: +agents, days: +days })) + '\n');
+  const result = run({ scenario, seed: +seed, band, mode, size: +size, agents: +agents,
+    days: +days, foodDiagnostics: flag === '--food-diagnostics' });
+  process.stdout.write(JSON.stringify(result) + '\n');
 }
 
 main();

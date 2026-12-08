@@ -42,7 +42,8 @@ The map wraps vertically and horizontally. The two vertical edges touch, so they
 
 ### Step 5. Balance and release gate
 
-- The [seasonal ecology report](baselines/seasonal-ecology.md) compares matched wet, drought, and winter runs and records the two-year food scarcity trials. Some populations still fail to recover from hunger deaths. Diagnose food discovery and access before extending the food rules or adding cold travel penalties.
+- The [seasonal ecology report](baselines/seasonal-ecology.md) compares matched wet, drought, and winter runs and records the two-year food scarcity trials. Some populations still fail to recover from hunger deaths.
+- The [food diagnostics](baselines/food-diagnostics.md) identify two problems in these runs. Hungry agents often have no source nearby, and agents that do know a source can repeatedly choose it while it is empty. Test a delay on retrying known depleted sources, then use the same diagnostics to decide whether to improve food placement or search range. Repeat the balance checks before extending the food rules or adding cold travel penalties.
 - Compare the existing fixed seeds with milestone 11 for near-term behavior. Run at least two 240-day years across several seeds and both equatorial and polar starting locations. Track food stock, births, death causes, travel, night vision, temperature exposure, extinction, tick p95, RSS, snapshot size, and replay.
 - Check the 512 MiB single-instance target and persistent-volume growth. Back up the Railway snapshot volume before a `main` release. Release backend before dependent web/mobile viewers; ordinary work stays on `staging`.
 
