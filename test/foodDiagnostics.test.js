@@ -1,10 +1,14 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 const test = require('node:test');
 const { buildConfig } = require('../src/config/worldConfig');
 const { createWorld } = require('../src/world/world');
 const { isCellPathable } = require('../src/world/agents');
+const { canRetryFood, rememberVisibleFood } = require('../src/world/foodMemory');
 const { createFoodDiagnostics } = require('../scripts/food-diagnostics');
 const { wrap } = require('../src/utils/wrap');
 
@@ -69,14 +73,15 @@ test('the live tick reports a queued agent losing the last serving to another ag
   assert.ok(events.some(([event, id]) => event === 'carried_meal' && id === founders[0].id));
 });
 
-test('a single empty bush can cause repeat food selections without a new trip', () => {
+test('a starving bird leaves an empty bush and keeps its retry delay across a restart', (t) => {
   const config = configFor(1);
   const goals = [];
-  let emptyContacts = 0;
-  const world = createWorld({ config, snapshotDir: null, autoStart: false,
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'world-food-retry-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const options = { config, snapshotDir: dir, autoStart: false };
+  const world = createWorld({ ...options,
     onFoodEvent: (event, _agent, _tick, details) => {
       if (event === 'food_goal_selected') goals.push(details.goal.memoryId);
-      if (event === 'target_depleted_at_arrival') emptyContacts++;
     } });
   const berries = world.objects.queryRect(0, 0, config.width, config.height, FOOD)
     .filter(food => world.objects.isFruitSource(food.id));
@@ -85,11 +90,36 @@ test('a single empty bush can cause repeat food selections without a new trip', 
   assert.ok(world.objects.consumeFood(bush.id, 0));
   const [founder] = world.agents.listAll();
   world.agents.removeById(founder.id);
-  world.agents.restore([{ ...founder, x: bush.x, y: bush.y, hunger: 0.4 }]);
-  for (let tick = 0; tick < 8; tick++) world.simulation.tick();
-  assert.ok(goals.length >= 2);
-  assert.ok(goals.every(id => id === bush.id));
-  assert.equal(emptyContacts, goals.length);
+  world.agents.restore([{ ...founder, x: bush.x, y: bush.y, hunger: 0.9 }]);
+  // Snapshots from before the first observation load without retry data.
+  world.saveSnapshot();
+  assert.equal(createWorld(options).agents.getById(founder.id).foodRetries, undefined);
+  world.simulation.tick();
   const agent = world.agents.getById(founder.id);
-  assert.deepEqual([agent.x, agent.y], [bush.x, bush.y]);
+  assert.equal(agent.currentGoal.explore, true);
+  assert.deepEqual(agent.foodRetries, [[bush.id, 1 + config.simulation.ticksPerDay / 2]]);
+  world.saveSnapshot();
+  const restored = createWorld(options);
+  assert.deepEqual(restored.snapshotState(), world.snapshotState());
+  for (let tick = 0; tick < 8; tick++) {
+    world.simulation.tick();
+    restored.simulation.tick();
+  }
+  assert.notDeepEqual([agent.x, agent.y], [bush.x, bush.y]);
+  assert.ok(goals.length > 0 && goals.every(id => id !== bush.id));
+  assert.deepEqual(restored.snapshotState(), world.snapshotState());
+});
+
+test('food sightings are local to the observer and fresh stock clears a retry early', () => {
+  const config = configFor(0);
+  const agent = {};
+  const food = { type: 'food', id: 'f-1-2-3' };
+  rememberVisibleFood(agent, [food], { isAvailable: () => false }, config, 1);
+  const [[, due]] = agent.foodRetries;
+  assert.equal(canRetryFood(agent, food.id, due - 1), false);
+  assert.equal(canRetryFood(agent, food.id, due), true);
+  assert.equal(canRetryFood({}, food.id, due - 1), true);
+  rememberVisibleFood(agent, [food], { isAvailable: () => true }, config, 2);
+  assert.equal(canRetryFood(agent, food.id, 2), true);
+  assert.equal(agent.foodRetries, undefined);
 });

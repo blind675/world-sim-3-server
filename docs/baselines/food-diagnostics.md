@@ -44,6 +44,8 @@ Suppress repeat selection of a source after an agent observes it is empty, then 
 
 ## Reproduce the measurements
 
+These measurements used commit `4f24c8b`. The [food retry comparison](food-retry.md) reruns these scenarios after changing how agents remember empty sources.
+
 The ten-day wet, drought, and winter runs use the same three seeds, 512 × 512 worlds, and 12 founders as the seasonal comparison. The default-size run uses a 5,120 × 5,120 map and 50 founders for seven days. It only covers one seed and the first week. Every completed run matched the prior baseline in births, deaths, travel, servings, and daily stock observations. The offline diagnostics add no API endpoints or saved state.
 
 ```bash

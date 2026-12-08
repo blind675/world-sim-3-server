@@ -7,6 +7,7 @@ const { loadBehaviorCatalog } = require('./behaviorCatalog');
 const { loadAgentTemplate } = require('./agentTemplate');
 const { loadReproductionPolicy } = require('./reproductionPolicy');
 const { CLIMATE_MODEL_VERSION } = require('./climate');
+const { MAX_FOOD_RETRIES } = require('./foodMemory');
 const LEGACY_COMPATIBLE_BEHAVIOR_HASH = 'b769d2a92b8f9854cf88037741afd5d194b0979de6f8e989bf33a78c450bcfdc';
 const LEGACY_COMPATIBLE_AGENT_HASH = 'f850f2fd2f25b9b00322bfa8971c1d1d7dc5e06e99462540f8698d745b9de9ef';
 const LEGACY_COMPATIBLE_REPRODUCTION_HASH = '75f62d8df4a6243f9e274356f5ccbc5c675f6fe470094913f2e141858f419d6b';
@@ -47,6 +48,12 @@ function assertState(state) {
     if (!a || typeof a.id !== 'string' || ids.has(a.id) || !integer(a.x) || !integer(a.y)
       || !Array.isArray(a.path) || !Array.isArray(a.memory) || !a.traits) throw new Error('Invalid snapshot agent');
     ids.add(a.id);
+    if (a.foodRetries !== undefined && (!Array.isArray(a.foodRetries) || a.foodRetries.length > MAX_FOOD_RETRIES
+      || a.foodRetries.some(entry => !Array.isArray(entry) || entry.length !== 2
+        || typeof entry[0] !== 'string' || entry[0].length === 0 || entry[0].length > 160 || !integer(entry[1]))
+      || new Set(a.foodRetries.map(entry => entry[0])).size !== a.foodRetries.length)) {
+      throw new Error(`Invalid snapshot food retries: ${a.id}`);
+    }
     // Undefined is accepted for snapshots predating inventory. New worlds
     // always save an array, and carrying is deliberately limited to one fruit.
     if (a.inventory !== undefined && (!Array.isArray(a.inventory) || a.inventory.length > 1

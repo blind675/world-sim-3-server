@@ -14,6 +14,7 @@ const { isCellPathable } = require('./agents');
 const { wrap } = require('../utils/wrap');
 const { createBehaviorScheduler } = require('./behaviorScheduler');
 const { createReproduction } = require('./reproduction');
+const { rememberEmptyFood, rememberVisibleFood, canRetryFood } = require('./foodMemory');
 const {
   decayNeeds,
   tickAction,
@@ -62,11 +63,11 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
   }
 
   // Helper function to find alternative memory target of same type
-  function pickAlternativeMemoryTarget(agent, memType, excludeId) {
+  function pickAlternativeMemoryTarget(agent, memType, excludeId, canTarget) {
     const memories = agent.memory || [];
     const candidates = memories
       .filter(mem => mem.type === memType && mem.id !== excludeId)
-      .filter(mem => mem.confidence > 0.3) // Only consider reasonably fresh memories
+      .filter(mem => mem.confidence > 0.3 && (!canTarget || canTarget(mem)))
       .sort((a, b) => b.confidence - a.confidence); // Sort by confidence
 
     // Return the highest confidence alternative, if any
@@ -134,12 +135,15 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
 
   // The named survival algorithms reuse established memory, water-guide and
   // pathfinding rules. Leisure choice is handled by the bounded scheduler.
-  function pickSurvivalGoal(agent, urgent) {
+  function pickSurvivalGoal(agent, urgent, currentTick, observedEmpty) {
     if (urgent.need === 'tiredness') {
       return { type: 'seek_rest', targetX: agent.x, targetY: agent.y };
     }
     const memType = NEED_TO_MEMORY_TYPE[urgent.need];
-    const mem = pickMemoryTargetForType(agent, memType);
+    const mayVisit = id => canRetryFood(agent, id, currentTick, observedEmpty);
+    const canTarget = urgent.need === 'hunger' ? memory =>
+      (memory.kind === 'cluster' ? memory.memberIds.some(mayVisit) : mayVisit(memory.id)) : null;
+    const mem = pickMemoryTargetForType(agent, memType, canTarget);
     if (mem) {
       // Check agent density around target location
       const densityRadius = 10; // 10-cell radius for density check
@@ -148,7 +152,7 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
       // If area is too crowded (>5 agents), look for alternative or wander
       if (urgent.need === 'hunger' && nearbyAgents > 5) {
         // Try to find alternative memory of same type
-        const altMem = pickAlternativeMemoryTarget(agent, memType, mem.id);
+        const altMem = pickAlternativeMemoryTarget(agent, memType, mem.id, canTarget);
         if (altMem) {
           return {
             type: urgent.goal,
@@ -244,8 +248,10 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
   function updateAgent(agent, world, currentTick) {
     // 1. Perception + memory always run first so behaviour uses fresh info.
     let visible;
+    let observedEmpty;
     if (agent.state !== 'resting') {
       visible = perception.perceiveAgent(agent, currentTick);
+      observedEmpty = rememberVisibleFood(agent, visible, objects, config, currentTick);
       updateAgentMemory(agent, visible, currentTick, world.config);
     }
 
@@ -269,7 +275,11 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
         && (active.interrupt === 'more_urgent'
           || (active.interrupt === 'fatal_need' && urgent.need !== 'tiredness')))
       || behaviors.timedOut(agent, currentTick));
-    if (preempt || (!active && urgent && agent.currentGoal?.type === 'wander')) {
+    const foodGoal = agent.currentGoal;
+    const abandonEmptyRoute = foodGoal?.type === 'seek_food' && foodGoal.memoryId
+      && agent.pathIndex < agent.path.length && observedEmpty?.has(foodGoal.memoryId);
+    if (preempt || abandonEmptyRoute || (!active && urgent && foodGoal?.type === 'wander')) {
+      if (abandonEmptyRoute) onFoodEvent?.('depleted_route_abandoned', agent, currentTick);
       if (active?.id === 'seek_food') onFoodEvent?.('food_goal_interrupted', agent, currentTick);
       behaviors.finish(agent, currentTick);
       objects.removeAgentFromResources(agent.id);
@@ -320,9 +330,10 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
         && wrappedDistance(agent.x, agent.y, target.x, target.y, config.width, config.height) <= 1.5
         && (target.type !== 'food' || objects.isAvailable(target.id, currentTick));
       if (!valid) {
+        const depleted = target?.type === 'food' && !objects.isAvailable(target.id, currentTick);
+        if (depleted) rememberEmptyFood(agent, target.id, config, currentTick);
         if (onFoodEvent && agent.currentGoal?.type === 'seek_food') {
-          const event = target?.type === 'food' && !objects.isAvailable(target.id, currentTick)
-            ? 'depleted_while_queued' : 'queue_target_lost';
+          const event = depleted ? 'depleted_while_queued' : 'queue_target_lost';
           onFoodEvent(event, agent, currentTick);
         }
         objects.removeAgentFromResources(agent.id);
@@ -377,7 +388,7 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
         agent.actionTicksRemaining = config.survival.actionTicks;
         return;
       }
-      goal = pickSurvivalGoal(agent, urgent);
+      goal = pickSurvivalGoal(agent, urgent, currentTick, observedEmpty);
       if (onFoodEvent && urgent.need === 'hunger') {
         onFoodEvent('food_goal_selected', agent, currentTick, { goal });
       }

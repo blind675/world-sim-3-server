@@ -11,6 +11,7 @@ const { wrappedDistance } = require('../utils/wrap');
 const { canDrinkAt } = require('./water');
 const { isPreferredSleepTime } = require('./rhythm');
 const { thermalMultipliers } = require('./climate');
+const { rememberEmptyFood } = require('./foodMemory');
 
 // Maps the goal/action types to the need they satisfy so tickAction can
 // stay data-driven.
@@ -101,9 +102,9 @@ function pickUrgentNeed(agent, config, currentTick, temperatureC = 22) {
 // Pick the highest-confidence memory entry for the given memory type.
 // Mirrors the existing pickMemoryTarget logic in simulation.js but is
 // kept here so callers don't need to duplicate the filter.
-function pickMemoryTargetForType(agent, memoryType) {
+function pickMemoryTargetForType(agent, memoryType, canTarget) {
   const candidates = agent.memory.filter(
-    (m) => m.kind !== 'cluster' && m.type === memoryType,
+    (m) => m.kind !== 'cluster' && m.type === memoryType && (!canTarget || canTarget(m)),
   );
   if (candidates.length === 0) return null;
   candidates.sort((a, b) => {
@@ -229,7 +230,10 @@ function beginActionIfArrived(agent, objects, config, currentTick, terrain = nul
   let best = null;
   let bestDist = Infinity;
   for (const o of nearby) {
-    if (o.type === 'food' && !objects.isAvailable(o.id, currentTick)) continue;
+    if (o.type === 'food' && !objects.isAvailable(o.id, currentTick)) {
+      rememberEmptyFood(agent, o.id, config, currentTick);
+      continue;
+    }
     const d = wrappedDistance(agent.x, agent.y, o.x, o.y, width, height);
     if (d < bestDist) { bestDist = d; best = o; }
   }
