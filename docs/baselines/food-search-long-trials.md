@@ -45,7 +45,7 @@ All ten trials matched their live simulation for 16 ticks after restoring a save
 
 ## What remains
 
-The matched weather windows and annual scarcity run support keeping the foraging rule. The small-map annual run sustained births through winter and still lost many birds to hunger. The default map kept its founders for two weeks within the measured memory target. Run multi-year trials across several seeds and both latitude bands on representative maps to check population replacement and longer storage and memory growth before the next release or genetics decision.
+The matched weather windows and annual scarcity run support keeping the foraging rule. The small-map annual run sustained births through winter and still lost many birds to hunger. The default map kept its founders for two weeks within the measured memory target. The [two-year follow-up](food-search-multi-year.md) extends the population check to six cohorts and the default-size capacity run to 35 days.
 
 ## Reproduce the trials
 

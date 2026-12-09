@@ -1,0 +1,59 @@
+--- a/src/world/terrain.js
++++ b/src/world/terrain.js
+@@ -26,0 +27,6 @@
++  // The reduced-world offline runner retains the same samples in a dense
++  // cache to avoid repeated Map churn and terrain calculations.
++  const dense = width <= 512 && height <= 512;
++  const denseCells = dense ? new Array(width * height) : null;
++  const denseWater = dense ? new Float64Array(width * height).fill(-1) : null;
++
+@@ -167 +173 @@
+-        const cached = waterDepthCache.get(key);
++        const cached = denseWater ? (denseWater[key] < 0 ? undefined : denseWater[key]) : waterDepthCache.get(key);
+@@ -174 +180,2 @@
+-    if (key !== undefined) {
++    if (denseWater && key !== undefined) denseWater[key] = depth;
++    else if (key !== undefined) {
+@@ -186 +193,2 @@
+-      const cached = cellCache.get(key);
++      const cached = denseCells ? denseCells[key] : cellCache.get(key);
++      if (cached && denseCells) return cached;
+@@ -198,2 +206,5 @@
+-      cellCache.set(key, cell);
+-      if (cellCache.size > cellCacheLimit) cellCache.delete(cellCache.keys().next().value);
++      if (denseCells) denseCells[key] = cell;
++      else {
++        cellCache.set(key, cell);
++        if (cellCache.size > cellCacheLimit) cellCache.delete(cellCache.keys().next().value);
++      }
+--- a/src/world/pathfinding.js
++++ b/src/world/pathfinding.js
+@@ -88,12 +87,0 @@
+-// Helper function to check if an agent is at a specific location
+-function isAgentAt(x, y, agents, chunkIndex, excludeAgentId = null) {
+-  // Use chunk index for efficient lookup
+-  const chunk = chunkIndex.getChunkFromWorld(x, y);
+-  for (const id of chunk.agentIds) {
+-    if (excludeAgentId && id === excludeAgentId) continue;
+-    const agent = agents.getById(id);
+-    if (agent && agent.x === x && agent.y === y) return true;
+-  }
+-  return false;
+-}
+-
+@@ -102 +90 @@
+-  const { config, terrain, agents, chunkIndex } = world;
++  const { config, terrain, agents } = world;
+@@ -116,0 +105,6 @@
++  const occupiedCells = new Set();
++  for (const agent of agents.listAll()) {
++    if (agent.id !== opts.excludeAgentId) occupiedCells.add(cellKey(agent.x, agent.y, W));
++  }
++
++
+@@ -119 +113 @@
+-  const goalOccupied = isAgentAt(gx, gy, agents, chunkIndex, opts.excludeAgentId);
++  const goalOccupied = occupiedCells.has(cellKey(gx, gy, W));
+@@ -165 +159 @@
+-      const occupied = isAgentAt(nx, ny, agents, chunkIndex, opts.excludeAgentId);
++      const occupied = occupiedCells.has(nk);
