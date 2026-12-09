@@ -71,6 +71,7 @@ All configuration via environment variables. See `.env.example` for complete lis
 - A completed fruit meal also reduces thirst by 0.2 by default; this does not count as drinking in the survival baseline. Tune with `FRUIT_HYDRATION` only after comparing fixed seeds.
 - Agents can carry one fruit from a berry bush, then eat it after moving. Pickup changes source stock once; carried fruit is saved with the agent. [Inventory model](docs/INVENTORY_MODEL.md) defines the action, capacity, and death rules.
 - Agents remember food sources they find empty and look elsewhere for up to half a simulated day. Seeing a source stocked again makes it eligible immediately. See the [matched food retry runs](docs/baselines/food-retry.md).
+- Hungry agents without a usable remembered location can search toward a coarse cue from a patch within 96 cells. They walk through that area and can divert when they see stocked food. See the [food search comparison](docs/baselines/food-search.md).
 - Local air temperature follows simulated time and elevation. Daily seeded weather can cool or warm it; cold slightly increases hunger, heat slightly increases thirst, and rain shortens sight. See [Temperature and Weather](docs/CLIMATE_MODEL.md).
 - A 240-day calendar varies daylight and equatorial temperature by season. The joined top/bottom map edges are up to 6°C cooler than the centre. Soil moisture now adjusts how quickly depleted berry bushes and forest mushrooms refill. The [climate model](docs/CLIMATE_MODEL.md#humidity) describes the bounds.
 

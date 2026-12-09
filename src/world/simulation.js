@@ -15,6 +15,7 @@ const { wrap } = require('../utils/wrap');
 const { createBehaviorScheduler } = require('./behaviorScheduler');
 const { createReproduction } = require('./reproduction');
 const { rememberEmptyFood, rememberVisibleFood, canRetryFood } = require('./foodMemory');
+const { foodSearchHint } = require('./foodGuide');
 const {
   decayNeeds,
   tickAction,
@@ -165,7 +166,7 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
           };
         }
         // No alternative found - wander away from crowded area
-        return { type: urgent.goal, explore: true };
+        return { type: urgent.goal, explore: true, avoidCrowd: true };
       }
 
       return {
@@ -182,12 +183,19 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
       const hint = waterGuide.hintAt(agent.x, agent.y);
       if (hint) return { type: urgent.goal, targetX: hint.x, targetY: hint.y, guided: true };
     }
+    if (urgent.need === 'hunger') {
+      const hint = foodSearchHint(agent, currentTick, world);
+      if (hint) {
+        onFoodEvent?.('food_search_hint', agent, currentTick);
+        return { type: urgent.goal, targetX: hint.x, targetY: hint.y, explore: true, guided: true };
+      }
+    }
     // No memory of a suitable resource — wander far to explore and
     // hopefully stumble into one. Pick a wider random hop.
     return { type: urgent.goal, explore: true };
   }
 
-  function planExplorePath(agent, seekingWater, target = null) {
+  function planExplorePath(agent, seekingWater, target = null, throughDistance = 0) {
     const path = [];
     const recent = new Set([`${agent.x}:${agent.y}`]);
     let x = agent.x;
@@ -221,6 +229,11 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
       recent.add(chosen.key);
       if (recent.size > 64) recent.delete(recent.values().next().value);
       if (seekingWater && canDrinkAt(world.terrain, config, x, y)) break;
+      // Pass through a forage region, then keep looking along the route.
+      if (throughDistance && target
+        && wrappedDistance(x, y, target.x, target.y, config.width, config.height) <= throughDistance) {
+        target = null;
+      }
     }
     return path;
   }
@@ -243,6 +256,22 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
       }
     }
     return started;
+  }
+
+  function divertToVisibleFood(agent, visible, currentTick) {
+    const source = visible?.find(item => item.type === 'food' && objects.isAvailable(item.id, currentTick));
+    if (!source) return false;
+    if (source.distance <= 1.5) {
+      agents.setPath(agent, []);
+      if (!tryStartAction(agent, currentTick)) return false;
+    } else {
+      const path = findPath(world, agent, source, { excludeAgentId: agent.id, maxNodes: 500 });
+      if (!path?.length) return false;
+      agent.currentGoal = { type: 'seek_food', targetX: source.x, targetY: source.y, memoryId: source.id };
+      agents.setPath(agent, path);
+    }
+    onFoodEvent?.('food_spotted_on_search', agent, currentTick);
+    return true;
   }
 
   function updateAgent(agent, world, currentTick) {
@@ -355,6 +384,8 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
     // 4. If a path is in progress, advance one step. On arrival, see if
     //    the goal was a seek_* and try to begin the matching action.
     if (agent.path && agent.path.length > 0 && agent.pathIndex < agent.path.length) {
+      if (urgent?.need === 'hunger' && foodGoal?.type === 'seek_food' && foodGoal.explore && !foodGoal.avoidCrowd
+        && !agent.movementStartPos && !agent.inventory?.length && divertToVisibleFood(agent, visible, currentTick)) return;
       agents.stepAgent(agent, currentTick);
       const arrived = agent.pathIndex >= agent.path.length;
       if (arrived) {
@@ -410,7 +441,7 @@ function createSimulation(world, onTick = () => {}, onFoodEvent = null) {
     }
 
     const path = goal.explore || goal.guided ? planExplorePath(agent, goal.type === 'seek_water',
-      goal.guided ? { x: goal.targetX, y: goal.targetY } : null)
+      goal.guided ? { x: goal.targetX, y: goal.targetY } : null, goal.explore && goal.guided ? 8 : 0)
       : findPath(
         world,
         { x: agent.x, y: agent.y },

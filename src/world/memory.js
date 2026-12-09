@@ -31,16 +31,6 @@ const { wrappedDistance, shortestDelta, wrap } = require('../utils/wrap');
 // deep water or on an inaccessible bank.
 const CLUSTER_TYPES = new Set(['tree', 'rock', 'food']);
 
-// Each agent needs cluster IDs that are unique at least within its own
-// memory; a module-level counter is sufficient because cluster IDs only
-// need to be distinct per agent's memory array, and they never leave the
-// process.
-let clusterCounter = 0;
-function nextClusterId(agentId, type) {
-  clusterCounter++;
-  return `cluster:${type}:${agentId}:${clusterCounter}`;
-}
-
 // Compute centroid + enclosing radius of a set of member points on a torus.
 // Members are unwrapped relative to the first element to handle the wrap
 // seam correctly, then the centroid is re-wrapped into [0, size).
@@ -164,6 +154,7 @@ function formNewClusters(
   memory,
   memberToCluster,
   agentId,
+  tick,
   clusterRadius,
   clusterMinCount,
   width,
@@ -224,7 +215,9 @@ function formNewClusters(
       }
       const cluster = {
         kind: 'cluster',
-        id: nextClusterId(agentId, type),
+        // Groups formed for this agent on this tick have disjoint members.
+        // Derive the ID so independent simulations and restarts agree.
+        id: `cluster:${type}:${agentId}:${tick}:${members[0].id}`,
         type,
         x: geom.x,
         y: geom.y,
@@ -307,7 +300,7 @@ function updateAgentMemory(agent, visible, tick, config) {
   absorbIntoExistingClusters(memory, memberToCluster, clusterRadius, width, height);
 
   formNewClusters(
-    memory, memberToCluster, agent.id,
+    memory, memberToCluster, agent.id, tick,
     clusterRadius, clusterMinCount, width, height,
   );
 

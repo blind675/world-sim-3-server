@@ -1,0 +1,1364 @@
+{
+  "reportVersion": 1,
+  "controlCommit": "87bbce1",
+  "stopNearCue": [
+    {
+      "scenario": "wet",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 151,
+      "weatherDays": {
+        "clear": 2,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 8,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 10
+      },
+      "servingsConsumed": 27,
+      "replayTicks": 16,
+      "tickP95Ms": 25.02,
+      "peakRssBytes": 228126720,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_goal_selected": 4518,
+            "food_search_hint": 4341,
+            "food_action_started": 27,
+            "food_spotted_on_search": 6,
+            "route_ended_short": 27,
+            "fruit_picked": 27,
+            "food_goal_interrupted": 136,
+            "carried_meal": 26,
+            "depleted_route_abandoned": 7,
+            "target_depleted_at_arrival": 8,
+            "target_path_failed": 13,
+            "hunger_death": 10
+          },
+          "access": {
+            "no_local_source": 580,
+            "stocked_out_of_sight": 1323,
+            "stocked_in_sight": 4,
+            "carrying_fruit": 492,
+            "all_local_sources_empty": 155
+          },
+          "needs": {
+            "hunger": 2005,
+            "tiredness": 94,
+            "none": 375,
+            "thirst": 80
+          },
+          "context": {
+            "explore_without_food_memory": 3972,
+            "explore_despite_food_memory": 462,
+            "selected_depleted_source": 22,
+            "other_stocked_source_visible_while_traveling": 1
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 71,
+            "stocked_out_of_sight": 202,
+            "all_local_sources_empty": 3
+          }
+        }
+      }
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 71,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 5,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 13,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "servingsConsumed": 47,
+      "replayTicks": 16,
+      "tickP95Ms": 32.87,
+      "peakRssBytes": 249462784,
+      "foodDiagnostics": {
+        "summer": {
+          "events": {
+            "food_search_hint": 2366,
+            "food_goal_selected": 2634,
+            "food_action_started": 62,
+            "fruit_picked": 23,
+            "food_goal_interrupted": 117,
+            "route_ended_short": 61,
+            "food_spotted_on_search": 4,
+            "direct_meal": 24,
+            "carried_meal": 21,
+            "depleted_route_abandoned": 7,
+            "target_depleted_at_arrival": 8,
+            "target_path_failed": 1,
+            "hunger_death": 7
+          },
+          "access": {
+            "stocked_out_of_sight": 756,
+            "carrying_fruit": 417,
+            "no_local_source": 706,
+            "stocked_in_sight": 10,
+            "all_local_sources_empty": 129,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 1556,
+            "tiredness": 77,
+            "none": 315,
+            "thirst": 71
+          },
+          "context": {
+            "explore_without_food_memory": 2237,
+            "selected_depleted_source": 22,
+            "explore_despite_food_memory": 262
+          },
+          "beforeHungerDeath": {
+            "all_local_sources_empty": 25,
+            "no_local_source": 58,
+            "stocked_out_of_sight": 112
+          }
+        }
+      }
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 146,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 17,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 3
+      },
+      "servingsConsumed": 58,
+      "replayTicks": 16,
+      "tickP95Ms": 38.19,
+      "peakRssBytes": 225628160,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 1768,
+            "food_goal_selected": 2136,
+            "food_goal_interrupted": 162,
+            "food_action_started": 64,
+            "fruit_picked": 50,
+            "food_spotted_on_search": 7,
+            "target_path_failed": 5,
+            "carried_meal": 47,
+            "depleted_route_abandoned": 21,
+            "target_depleted_at_arrival": 14,
+            "route_ended_short": 54,
+            "direct_meal": 8,
+            "hunger_death": 3
+          },
+          "access": {
+            "stocked_out_of_sight": 816,
+            "no_local_source": 373,
+            "stocked_in_sight": 17,
+            "carrying_fruit": 908,
+            "all_local_sources_empty": 95
+          },
+          "needs": {
+            "hunger": 1238,
+            "thirst": 119,
+            "tiredness": 205,
+            "none": 647
+          },
+          "context": {
+            "explore_without_food_memory": 1213,
+            "other_stocked_source_visible_while_traveling": 1,
+            "explore_despite_food_memory": 757,
+            "selected_depleted_source": 56
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 72,
+            "no_local_source": 4,
+            "all_local_sources_empty": 7
+          }
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 172,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 2
+      },
+      "ticksRun": 3600,
+      "alive": 8,
+      "births": 6,
+      "deathsByCause": {
+        "hunger": 10
+      },
+      "servingsConsumed": 28,
+      "replayTicks": 16,
+      "tickP95Ms": 22.2,
+      "peakRssBytes": 228065280,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 3787,
+            "food_goal_selected": 4030,
+            "food_goal_interrupted": 131,
+            "food_spotted_on_search": 5,
+            "food_action_started": 21,
+            "fruit_picked": 21,
+            "target_path_failed": 9,
+            "carried_meal": 21,
+            "route_ended_short": 27,
+            "target_depleted_at_arrival": 14,
+            "depleted_route_abandoned": 13,
+            "hunger_death": 8
+          },
+          "access": {
+            "stocked_out_of_sight": 1264,
+            "no_local_source": 769,
+            "carrying_fruit": 218,
+            "stocked_without_scan": 1,
+            "stocked_in_sight": 3,
+            "all_local_sources_empty": 103
+          },
+          "needs": {
+            "hunger": 2075,
+            "thirst": 78,
+            "tiredness": 59,
+            "none": 146
+          },
+          "context": {
+            "explore_without_food_memory": 3227,
+            "explore_despite_food_memory": 720,
+            "selected_depleted_source": 46
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 146,
+            "no_local_source": 71,
+            "all_local_sources_empty": 5
+          }
+        },
+        "winter": {
+          "events": {
+            "food_search_hint": 217,
+            "food_goal_selected": 255,
+            "hunger_death": 2,
+            "food_goal_interrupted": 15,
+            "food_spotted_on_search": 1,
+            "food_action_started": 7,
+            "fruit_picked": 6,
+            "route_ended_short": 11,
+            "target_depleted_at_arrival": 2,
+            "depleted_route_abandoned": 2,
+            "carried_meal": 5,
+            "direct_meal": 1
+          },
+          "access": {
+            "all_local_sources_empty": 23,
+            "stocked_out_of_sight": 85,
+            "no_local_source": 61,
+            "stocked_in_sight": 3,
+            "carrying_fruit": 104
+          },
+          "needs": {
+            "hunger": 170,
+            "thirst": 13,
+            "tiredness": 27,
+            "none": 66
+          },
+          "context": {
+            "explore_without_food_memory": 102,
+            "explore_despite_food_memory": 128,
+            "selected_depleted_source": 10
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 36,
+            "no_local_source": 18,
+            "all_local_sources_empty": 1
+          }
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 171,
+      "weatherDays": {
+        "clear": 5,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 16,
+      "births": 8,
+      "deathsByCause": {
+        "hunger": 4
+      },
+      "servingsConsumed": 55,
+      "replayTicks": 16,
+      "tickP95Ms": 33.35,
+      "peakRssBytes": 236023808,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 2787,
+            "food_goal_selected": 3102,
+            "food_action_started": 81,
+            "food_goal_interrupted": 150,
+            "route_ended_short": 84,
+            "direct_meal": 27,
+            "queued_occupied": 1,
+            "food_spotted_on_search": 6,
+            "fruit_picked": 21,
+            "carried_meal": 21,
+            "depleted_route_abandoned": 16,
+            "target_depleted_at_arrival": 12,
+            "target_path_failed": 8,
+            "hunger_death": 4
+          },
+          "access": {
+            "stocked_out_of_sight": 914,
+            "no_local_source": 338,
+            "stocked_in_sight": 18,
+            "carrying_fruit": 333,
+            "all_local_sources_empty": 108,
+            "stocked_without_scan": 3
+          },
+          "needs": {
+            "hunger": 1317,
+            "thirst": 85,
+            "none": 252,
+            "tiredness": 60
+          },
+          "context": {
+            "explore_without_food_memory": 2225,
+            "other_stocked_source_visible_while_traveling": 1,
+            "explore_despite_food_memory": 677,
+            "selected_depleted_source": 57
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 105,
+            "all_local_sources_empty": 6
+          }
+        },
+        "winter": {
+          "events": {
+            "food_search_hint": 255,
+            "food_goal_selected": 315,
+            "food_action_started": 13,
+            "food_goal_interrupted": 19,
+            "route_ended_short": 15,
+            "depleted_route_abandoned": 1,
+            "target_depleted_at_arrival": 1,
+            "direct_meal": 4,
+            "fruit_picked": 3,
+            "target_path_failed": 22,
+            "carried_meal": 1
+          },
+          "access": {
+            "stocked_out_of_sight": 73,
+            "stocked_in_sight": 7,
+            "no_local_source": 32,
+            "all_local_sources_empty": 21,
+            "carrying_fruit": 48,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 126,
+            "thirst": 11,
+            "tiredness": 10,
+            "none": 35
+          },
+          "context": {
+            "explore_despite_food_memory": 58,
+            "explore_without_food_memory": 206,
+            "selected_depleted_source": 5
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 76,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 3,
+        "cold_front": 3
+      },
+      "ticksRun": 3600,
+      "alive": 19,
+      "births": 10,
+      "deathsByCause": {
+        "hunger": 3
+      },
+      "servingsConsumed": 64,
+      "replayTicks": 16,
+      "tickP95Ms": 40.87,
+      "peakRssBytes": 254304256,
+      "foodDiagnostics": {
+        "summer": {
+          "events": {
+            "food_search_hint": 1678,
+            "food_goal_selected": 2201,
+            "food_goal_interrupted": 145,
+            "food_action_started": 70,
+            "food_spotted_on_search": 14,
+            "fruit_picked": 57,
+            "queued_occupied": 1,
+            "route_ended_short": 62,
+            "depleted_route_abandoned": 15,
+            "carried_meal": 54,
+            "target_depleted_at_arrival": 20,
+            "direct_meal": 7,
+            "target_path_failed": 54,
+            "hunger_death": 3
+          },
+          "access": {
+            "no_local_source": 358,
+            "stocked_out_of_sight": 691,
+            "carrying_fruit": 1114,
+            "all_local_sources_empty": 198,
+            "stocked_in_sight": 19,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 1223,
+            "tiredness": 236,
+            "thirst": 118,
+            "none": 804
+          },
+          "context": {
+            "explore_without_food_memory": 1275,
+            "explore_despite_food_memory": 719,
+            "selected_depleted_source": 65
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 69,
+            "all_local_sources_empty": 4,
+            "no_local_source": 9
+          }
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 0,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 11,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 8
+      },
+      "servingsConsumed": 35,
+      "replayTicks": 16,
+      "tickP95Ms": 26.68,
+      "peakRssBytes": 202305536,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 4299,
+            "food_goal_selected": 4563,
+            "food_goal_interrupted": 144,
+            "food_spotted_on_search": 7,
+            "food_action_started": 35,
+            "fruit_picked": 35,
+            "target_path_failed": 13,
+            "carried_meal": 32,
+            "depleted_route_abandoned": 9,
+            "route_ended_short": 45,
+            "target_depleted_at_arrival": 12,
+            "queued_occupied": 1,
+            "depleted_while_queued": 1,
+            "hunger_death": 8
+          },
+          "access": {
+            "no_local_source": 659,
+            "stocked_out_of_sight": 1238,
+            "stocked_in_sight": 12,
+            "carrying_fruit": 391,
+            "all_local_sources_empty": 233
+          },
+          "needs": {
+            "hunger": 2075,
+            "thirst": 96,
+            "tiredness": 74,
+            "none": 288
+          },
+          "context": {
+            "explore_without_food_memory": 3809,
+            "explore_despite_food_memory": 636,
+            "selected_depleted_source": 34,
+            "other_stocked_source_visible_while_traveling": 1
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 141,
+            "no_local_source": 54,
+            "all_local_sources_empty": 24
+          }
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 6,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 13,
+      "births": 9,
+      "deathsByCause": {
+        "hunger": 8
+      },
+      "servingsConsumed": 43,
+      "replayTicks": 16,
+      "tickP95Ms": 29.91,
+      "peakRssBytes": 214437888,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_goal_selected": 4165,
+            "food_search_hint": 3918,
+            "food_action_started": 68,
+            "fruit_picked": 18,
+            "food_goal_interrupted": 121,
+            "route_ended_short": 58,
+            "food_spotted_on_search": 5,
+            "direct_meal": 25,
+            "carried_meal": 17,
+            "target_depleted_at_arrival": 8,
+            "target_path_failed": 1,
+            "hunger_death": 8,
+            "depleted_route_abandoned": 5
+          },
+          "access": {
+            "no_local_source": 423,
+            "stocked_out_of_sight": 1177,
+            "carrying_fruit": 298,
+            "stocked_in_sight": 8,
+            "stocked_without_scan": 4,
+            "all_local_sources_empty": 89
+          },
+          "needs": {
+            "hunger": 1633,
+            "thirst": 86,
+            "tiredness": 64,
+            "none": 216
+          },
+          "context": {
+            "explore_without_food_memory": 3637,
+            "selected_depleted_source": 28,
+            "explore_despite_food_memory": 387
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 32,
+            "all_local_sources_empty": 2,
+            "stocked_out_of_sight": 188
+          }
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 2,
+        "heatwave": 0,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 22,
+      "births": 10,
+      "deathsByCause": {},
+      "servingsConsumed": 74,
+      "replayTicks": 16,
+      "tickP95Ms": 48.26,
+      "peakRssBytes": 246771712,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 688,
+            "food_goal_selected": 1077,
+            "food_goal_interrupted": 133,
+            "food_action_started": 79,
+            "fruit_picked": 71,
+            "food_spotted_on_search": 6,
+            "target_path_failed": 3,
+            "carried_meal": 64,
+            "depleted_route_abandoned": 12,
+            "route_ended_short": 74,
+            "queued_occupied": 2,
+            "target_depleted_at_arrival": 13,
+            "direct_meal": 3
+          },
+          "access": {
+            "no_local_source": 255,
+            "stocked_out_of_sight": 320,
+            "carrying_fruit": 1390,
+            "stocked_in_sight": 19,
+            "all_local_sources_empty": 78
+          },
+          "needs": {
+            "hunger": 620,
+            "thirst": 123,
+            "tiredness": 255,
+            "none": 1064
+          },
+          "context": {
+            "explore_without_food_memory": 347,
+            "other_stocked_source_visible_while_traveling": 2,
+            "explore_despite_food_memory": 534,
+            "selected_depleted_source": 48
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    }
+  ],
+  "searchThroughCue": [
+    {
+      "scenario": "wet",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 151,
+      "weatherDays": {
+        "clear": 2,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 21,
+      "births": 9,
+      "deathsByCause": {},
+      "servingsConsumed": 71,
+      "replayTicks": 16,
+      "tickP95Ms": 47.82,
+      "peakRssBytes": 253435904,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_goal_selected": 699,
+            "food_search_hint": 447,
+            "route_ended_short": 65,
+            "food_action_started": 75,
+            "fruit_picked": 65,
+            "food_spotted_on_search": 24,
+            "food_goal_interrupted": 110,
+            "target_path_failed": 1,
+            "carried_meal": 63,
+            "direct_meal": 6,
+            "depleted_route_abandoned": 7,
+            "target_depleted_at_arrival": 9
+          },
+          "access": {
+            "no_local_source": 324,
+            "stocked_out_of_sight": 223,
+            "carrying_fruit": 1285,
+            "stocked_in_sight": 11,
+            "all_local_sources_empty": 32
+          },
+          "needs": {
+            "hunger": 554,
+            "tiredness": 195,
+            "none": 1009,
+            "thirst": 117
+          },
+          "context": {
+            "explore_without_food_memory": 346,
+            "other_stocked_source_visible_while_traveling": 3,
+            "explore_despite_food_memory": 193,
+            "selected_depleted_source": 29
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 71,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 5,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 20,
+      "births": 10,
+      "deathsByCause": {
+        "hunger": 2
+      },
+      "servingsConsumed": 68,
+      "replayTicks": 16,
+      "tickP95Ms": 45.14,
+      "peakRssBytes": 240742400,
+      "foodDiagnostics": {
+        "summer": {
+          "events": {
+            "food_search_hint": 1093,
+            "food_goal_selected": 1394,
+            "route_ended_short": 97,
+            "food_action_started": 104,
+            "food_goal_interrupted": 132,
+            "food_spotted_on_search": 19,
+            "fruit_picked": 37,
+            "direct_meal": 31,
+            "queued_occupied": 3,
+            "carried_meal": 34,
+            "depleted_route_abandoned": 10,
+            "target_depleted_at_arrival": 13,
+            "target_path_failed": 5,
+            "hunger_death": 2
+          },
+          "access": {
+            "stocked_out_of_sight": 502,
+            "no_local_source": 562,
+            "stocked_in_sight": 23,
+            "carrying_fruit": 622,
+            "all_local_sources_empty": 107,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 1161,
+            "tiredness": 125,
+            "thirst": 70,
+            "none": 461
+          },
+          "context": {
+            "explore_without_food_memory": 802,
+            "other_stocked_source_visible_while_traveling": 1,
+            "selected_depleted_source": 55,
+            "explore_despite_food_memory": 379
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 28,
+            "no_local_source": 28
+          }
+        }
+      }
+    },
+    {
+      "scenario": "wet",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 146,
+      "weatherDays": {
+        "clear": 3,
+        "rain": 6,
+        "heatwave": 1,
+        "cold_front": 0
+      },
+      "ticksRun": 3600,
+      "alive": 21,
+      "births": 9,
+      "deathsByCause": {},
+      "servingsConsumed": 78,
+      "replayTicks": 16,
+      "tickP95Ms": 50.59,
+      "peakRssBytes": 242466816,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 524,
+            "food_goal_selected": 793,
+            "food_goal_interrupted": 137,
+            "food_action_started": 90,
+            "fruit_picked": 68,
+            "food_spotted_on_search": 22,
+            "queued_occupied": 1,
+            "direct_meal": 10,
+            "route_ended_short": 96,
+            "carried_meal": 59,
+            "target_depleted_at_arrival": 9,
+            "depleted_route_abandoned": 11,
+            "target_path_failed": 2
+          },
+          "access": {
+            "stocked_out_of_sight": 282,
+            "no_local_source": 325,
+            "stocked_in_sight": 20,
+            "carrying_fruit": 1373,
+            "stocked_without_scan": 3,
+            "all_local_sources_empty": 58
+          },
+          "needs": {
+            "hunger": 642,
+            "thirst": 126,
+            "none": 1057,
+            "tiredness": 236
+          },
+          "context": {
+            "explore_without_food_memory": 306,
+            "selected_depleted_source": 55,
+            "explore_despite_food_memory": 267,
+            "other_stocked_source_visible_while_traveling": 1
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 172,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 2
+      },
+      "ticksRun": 3600,
+      "alive": 22,
+      "births": 10,
+      "deathsByCause": {},
+      "servingsConsumed": 75,
+      "replayTicks": 16,
+      "tickP95Ms": 51.75,
+      "peakRssBytes": 245997568,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 431,
+            "food_goal_selected": 679,
+            "food_action_started": 59,
+            "food_spotted_on_search": 20,
+            "fruit_picked": 51,
+            "food_goal_interrupted": 104,
+            "direct_meal": 5,
+            "carried_meal": 47,
+            "route_ended_short": 73,
+            "depleted_route_abandoned": 11,
+            "target_depleted_at_arrival": 10,
+            "target_path_failed": 3
+          },
+          "access": {
+            "stocked_out_of_sight": 187,
+            "no_local_source": 320,
+            "carrying_fruit": 877,
+            "stocked_in_sight": 9,
+            "all_local_sources_empty": 76
+          },
+          "needs": {
+            "hunger": 554,
+            "tiredness": 173,
+            "none": 662,
+            "thirst": 80
+          },
+          "context": {
+            "explore_without_food_memory": 323,
+            "other_stocked_source_visible_while_traveling": 1,
+            "explore_despite_food_memory": 202,
+            "selected_depleted_source": 43
+          },
+          "beforeHungerDeath": {}
+        },
+        "winter": {
+          "events": {
+            "route_ended_short": 30,
+            "food_goal_selected": 188,
+            "food_action_started": 20,
+            "fruit_picked": 18,
+            "food_goal_interrupted": 31,
+            "target_depleted_at_arrival": 3,
+            "food_search_hint": 117,
+            "target_path_failed": 1,
+            "carried_meal": 15,
+            "food_spotted_on_search": 2,
+            "direct_meal": 1,
+            "depleted_route_abandoned": 1
+          },
+          "access": {
+            "carrying_fruit": 352,
+            "no_local_source": 76,
+            "stocked_out_of_sight": 62,
+            "stocked_in_sight": 6,
+            "all_local_sources_empty": 19
+          },
+          "needs": {
+            "none": 272,
+            "hunger": 150,
+            "thirst": 30,
+            "tiredness": 63
+          },
+          "context": {
+            "selected_depleted_source": 8,
+            "explore_despite_food_memory": 46,
+            "explore_without_food_memory": 80
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 171,
+      "weatherDays": {
+        "clear": 5,
+        "rain": 0,
+        "heatwave": 4,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 15,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 4
+      },
+      "servingsConsumed": 55,
+      "replayTicks": 16,
+      "tickP95Ms": 33.24,
+      "peakRssBytes": 246853632,
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 1386,
+            "food_goal_selected": 1583,
+            "food_action_started": 80,
+            "food_goal_interrupted": 135,
+            "route_ended_short": 66,
+            "food_spotted_on_search": 15,
+            "direct_meal": 23,
+            "queued_occupied": 2,
+            "fruit_picked": 25,
+            "carried_meal": 22,
+            "depleted_route_abandoned": 8,
+            "target_depleted_at_arrival": 8,
+            "hunger_death": 4,
+            "target_path_failed": 1
+          },
+          "access": {
+            "stocked_out_of_sight": 728,
+            "no_local_source": 575,
+            "stocked_in_sight": 18,
+            "carrying_fruit": 406,
+            "all_local_sources_empty": 27
+          },
+          "needs": {
+            "hunger": 1306,
+            "thirst": 63,
+            "none": 313,
+            "tiredness": 72
+          },
+          "context": {
+            "explore_without_food_memory": 1168,
+            "other_stocked_source_visible_while_traveling": 2,
+            "selected_depleted_source": 41,
+            "explore_despite_food_memory": 245
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 55,
+            "stocked_out_of_sight": 56
+          }
+        },
+        "winter": {
+          "events": {
+            "route_ended_short": 16,
+            "carried_meal": 4,
+            "food_goal_selected": 66,
+            "food_action_started": 9,
+            "fruit_picked": 6,
+            "food_goal_interrupted": 8,
+            "food_search_hint": 35,
+            "direct_meal": 1,
+            "target_depleted_at_arrival": 1
+          },
+          "access": {
+            "carrying_fruit": 147,
+            "no_local_source": 31,
+            "stocked_out_of_sight": 23,
+            "stocked_in_sight": 1,
+            "all_local_sources_empty": 1
+          },
+          "needs": {
+            "none": 117,
+            "hunger": 54,
+            "thirst": 15,
+            "tiredness": 17
+          },
+          "context": {
+            "explore_without_food_memory": 28,
+            "selected_depleted_source": 5,
+            "explore_despite_food_memory": 11
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "drought",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 76,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 0,
+        "heatwave": 3,
+        "cold_front": 3
+      },
+      "ticksRun": 3600,
+      "alive": 23,
+      "births": 11,
+      "deathsByCause": {},
+      "servingsConsumed": 75,
+      "replayTicks": 16,
+      "tickP95Ms": 47.66,
+      "peakRssBytes": 240222208,
+      "foodDiagnostics": {
+        "summer": {
+          "events": {
+            "food_search_hint": 990,
+            "food_goal_selected": 1276,
+            "food_goal_interrupted": 146,
+            "food_action_started": 88,
+            "food_spotted_on_search": 25,
+            "direct_meal": 11,
+            "fruit_picked": 64,
+            "route_ended_short": 84,
+            "queued_occupied": 3,
+            "carried_meal": 57,
+            "depleted_route_abandoned": 18,
+            "target_depleted_at_arrival": 25,
+            "target_path_failed": 7
+          },
+          "access": {
+            "no_local_source": 485,
+            "stocked_out_of_sight": 394,
+            "carrying_fruit": 1143,
+            "stocked_without_scan": 3,
+            "stocked_in_sight": 17,
+            "all_local_sources_empty": 179
+          },
+          "needs": {
+            "hunger": 1034,
+            "tiredness": 205,
+            "thirst": 106,
+            "none": 876
+          },
+          "context": {
+            "explore_without_food_memory": 664,
+            "selected_depleted_source": 89,
+            "explore_despite_food_memory": 409,
+            "other_stocked_source_visible_while_traveling": 1
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260420,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 0,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 22,
+      "births": 10,
+      "deathsByCause": {},
+      "servingsConsumed": 71,
+      "replayTicks": 16,
+      "tickP95Ms": 48.33,
+      "peakRssBytes": 244076544,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 814,
+            "food_goal_selected": 1115,
+            "food_action_started": 75,
+            "food_spotted_on_search": 22,
+            "fruit_picked": 65,
+            "food_goal_interrupted": 138,
+            "direct_meal": 6,
+            "carried_meal": 59,
+            "route_ended_short": 83,
+            "depleted_route_abandoned": 8,
+            "target_path_failed": 11,
+            "target_depleted_at_arrival": 14
+          },
+          "access": {
+            "no_local_source": 465,
+            "stocked_out_of_sight": 315,
+            "carrying_fruit": 1158,
+            "stocked_in_sight": 15,
+            "all_local_sources_empty": 150,
+            "stocked_without_scan": 2
+          },
+          "needs": {
+            "hunger": 905,
+            "tiredness": 209,
+            "none": 892,
+            "thirst": 99
+          },
+          "context": {
+            "explore_without_food_memory": 612,
+            "selected_depleted_source": 69,
+            "explore_despite_food_memory": 310,
+            "other_stocked_source_visible_while_traveling": 2
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260421,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 6,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 22,
+      "births": 10,
+      "deathsByCause": {},
+      "servingsConsumed": 73,
+      "replayTicks": 16,
+      "tickP95Ms": 40.89,
+      "peakRssBytes": 247775232,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_goal_selected": 1567,
+            "food_search_hint": 1143,
+            "food_action_started": 111,
+            "food_spotted_on_search": 20,
+            "fruit_picked": 42,
+            "route_ended_short": 101,
+            "food_goal_interrupted": 186,
+            "direct_meal": 31,
+            "carried_meal": 38,
+            "target_depleted_at_arrival": 24,
+            "depleted_route_abandoned": 19,
+            "target_path_failed": 107
+          },
+          "access": {
+            "no_local_source": 576,
+            "stocked_out_of_sight": 470,
+            "carrying_fruit": 650,
+            "stocked_in_sight": 33,
+            "stocked_without_scan": 4,
+            "all_local_sources_empty": 188
+          },
+          "needs": {
+            "hunger": 1202,
+            "thirst": 102,
+            "none": 489,
+            "tiredness": 128
+          },
+          "context": {
+            "explore_without_food_memory": 663,
+            "selected_depleted_source": 77,
+            "explore_despite_food_memory": 540,
+            "other_stocked_source_visible_while_traveling": 2
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "winter",
+      "seed": 20260422,
+      "size": 512,
+      "agents": 12,
+      "days": 10,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 7,
+        "rain": 2,
+        "heatwave": 0,
+        "cold_front": 1
+      },
+      "ticksRun": 3600,
+      "alive": 22,
+      "births": 10,
+      "deathsByCause": {},
+      "servingsConsumed": 77,
+      "replayTicks": 16,
+      "tickP95Ms": 50.01,
+      "peakRssBytes": 244068352,
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 798,
+            "food_goal_selected": 1060,
+            "food_goal_interrupted": 166,
+            "food_action_started": 82,
+            "food_spotted_on_search": 21,
+            "fruit_picked": 72,
+            "carried_meal": 65,
+            "route_ended_short": 82,
+            "depleted_route_abandoned": 11,
+            "target_depleted_at_arrival": 12,
+            "direct_meal": 5,
+            "target_path_failed": 38
+          },
+          "access": {
+            "no_local_source": 424,
+            "stocked_out_of_sight": 387,
+            "stocked_in_sight": 16,
+            "carrying_fruit": 1263,
+            "all_local_sources_empty": 73
+          },
+          "needs": {
+            "hunger": 840,
+            "thirst": 139,
+            "tiredness": 278,
+            "none": 906
+          },
+          "context": {
+            "explore_without_food_memory": 498,
+            "other_stocked_source_visible_while_traveling": 2,
+            "selected_depleted_source": 56,
+            "explore_despite_food_memory": 327
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    {
+      "scenario": "production",
+      "seed": 20260420,
+      "size": 5120,
+      "agents": 50,
+      "days": 7,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 4,
+        "rain": 1,
+        "heatwave": 2,
+        "cold_front": 0
+      },
+      "ticksRun": 2520,
+      "alive": 50,
+      "births": 0,
+      "deathsByCause": {},
+      "servingsConsumed": 149,
+      "replayTicks": 16,
+      "tickP95Ms": 220.58,
+      "peakRssBytes": 407998464,
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_goal_selected": 223,
+            "food_action_started": 162,
+            "fruit_picked": 119,
+            "direct_meal": 30,
+            "food_goal_interrupted": 50,
+            "route_ended_short": 39,
+            "target_path_failed": 3,
+            "food_search_hint": 8,
+            "carried_meal": 94,
+            "food_spotted_on_search": 7
+          },
+          "access": {
+            "stocked_in_sight": 82,
+            "stocked_out_of_sight": 81,
+            "no_local_source": 28,
+            "carrying_fruit": 3068,
+            "stocked_without_scan": 4
+          },
+          "needs": {
+            "hunger": 176,
+            "thirst": 300,
+            "none": 2596,
+            "tiredness": 191
+          },
+          "context": {
+            "other_stocked_source_visible_while_traveling": 25,
+            "explore_with_cluster_only": 8
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    }
+  ]
+}
