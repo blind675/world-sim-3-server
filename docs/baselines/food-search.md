@@ -30,7 +30,7 @@ Searching through the cue reduced hunger deaths in all nine cases. The prototype
 
 ## Default-size check
 
-The seven-day run on the 5,120 × 5,120 map with 50 founders finished with 50 living agents, 0 hunger deaths, and 124 completed meals. The control finished with 50 living agents and 125 meals. The instrumented candidate sampled 389 MiB peak RSS and 221 ms tick p95. This run covers one seed and the first week. It provides a short capacity and behavior check. A long run across multiple seasons on representative maps remains the next balance check.
+The seven-day run on the 5,120 × 5,120 map with 50 founders finished with 50 living agents, 0 hunger deaths, and 124 completed meals. The control finished with 50 living agents and 125 meals. The instrumented candidate sampled 389 MiB peak RSS and 221 ms tick p95. This run covers one seed and the first week. The [longer trials](food-search-long-trials.md) extend the default check to 14 days and measure survival in longer seasonal scenarios.
 
 ## Reproduce the comparison
 

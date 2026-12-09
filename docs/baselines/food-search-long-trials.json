@@ -1,0 +1,2519 @@
+{
+  "reportVersion": 1,
+  "ticksPerDay": 360,
+  "foragingCommit": "4ea20d9",
+  "controlCommit": "87bbce1",
+  "controlBackport": "src/world/memory.js from 4ea20d9",
+  "trials": {
+    "control-wet-20260420-equator-30": {
+      "scenario": "wet",
+      "seed": 20260420,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 130,
+      "weatherDays": {
+        "clear": 10,
+        "rain": 12,
+        "heatwave": 6,
+        "cold_front": 2
+      },
+      "ticksRun": 10800,
+      "alive": 12,
+      "births": 11,
+      "deathsByCause": {
+        "hunger": 11
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 119,
+      "regrowth": {
+        "food": {
+          "count": 35,
+          "min": 475,
+          "max": 517,
+          "mean": 489.17
+        },
+        "forest_mushroom": {
+          "count": 3,
+          "min": 490,
+          "max": 502,
+          "mean": 496
+        }
+      },
+      "localFoodSamples": 725,
+      "localServingsPerAgent": 0.35,
+      "localFoodEmptyPct": 83.72,
+      "travelCells": 685911.01,
+      "meanTemperatureC": 17.86,
+      "meanNightVisionCells": 10.15,
+      "tickP95Ms": 52.35,
+      "peakRssBytes": 248164352,
+      "snapshotBytes": 116528,
+      "maxSnapshotBytes": 175068,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 15,
+          "births": 3,
+          "deaths": 0,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            42,
+            54
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 10,
+          "births": 5,
+          "deaths": 7,
+          "servingsPerAgent": 0.6,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            79,
+            81
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 10,
+          "births": 7,
+          "deaths": 9,
+          "servingsPerAgent": 0.7,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            37,
+            53
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 12,
+          "births": 9,
+          "deaths": 9,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            26,
+            41
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 12,
+          "births": 11,
+          "deaths": 11,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            61,
+            70
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 12,
+          "births": 11,
+          "deaths": 11,
+          "servingsPerAgent": 0.92,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            61,
+            69
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_goal_selected": 3584,
+            "food_goal_interrupted": 257,
+            "route_ended_short": 171,
+            "food_action_started": 133,
+            "fruit_picked": 109,
+            "carried_meal": 105,
+            "target_path_failed": 4,
+            "hunger_death": 11,
+            "depleted_route_abandoned": 6,
+            "target_depleted_at_arrival": 13,
+            "direct_meal": 10
+          },
+          "access": {
+            "no_local_source": 2687,
+            "stocked_out_of_sight": 311,
+            "stocked_in_sight": 32,
+            "carrying_fruit": 2258,
+            "stocked_without_scan": 2,
+            "all_local_sources_empty": 52
+          },
+          "needs": {
+            "hunger": 2953,
+            "thirst": 260,
+            "none": 1770,
+            "tiredness": 359
+          },
+          "context": {
+            "explore_without_food_memory": 2898,
+            "other_stocked_source_visible_while_traveling": 7,
+            "explore_despite_food_memory": 312,
+            "selected_depleted_source": 48
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 269,
+            "stocked_out_of_sight": 29,
+            "all_local_sources_empty": 6
+          }
+        }
+      }
+    },
+    "foraging-wet-20260420-equator-30": {
+      "scenario": "wet",
+      "seed": 20260420,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 130,
+      "weatherDays": {
+        "clear": 10,
+        "rain": 12,
+        "heatwave": 6,
+        "cold_front": 2
+      },
+      "ticksRun": 10800,
+      "alive": 32,
+      "births": 20,
+      "deathsByCause": {},
+      "extinctionTick": null,
+      "servingsConsumed": 294,
+      "regrowth": {
+        "food": {
+          "count": 91,
+          "min": 475,
+          "max": 519,
+          "mean": 491.2
+        },
+        "forest_mushroom": {
+          "count": 5,
+          "min": 456,
+          "max": 490,
+          "mean": 474.4
+        }
+      },
+      "localFoodSamples": 1426,
+      "localServingsPerAgent": 0.33,
+      "localFoodEmptyPct": 83.45,
+      "travelCells": 1147361.92,
+      "meanTemperatureC": 17.34,
+      "meanNightVisionCells": 10.9,
+      "tickP95Ms": 80.48,
+      "peakRssBytes": 350384128,
+      "snapshotBytes": 295545,
+      "maxSnapshotBytes": 298182,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 15,
+          "births": 3,
+          "deaths": 0,
+          "servingsPerAgent": 0.4,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            42,
+            54
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 17,
+          "births": 5,
+          "deaths": 0,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            78,
+            83
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 22,
+          "births": 10,
+          "deaths": 0,
+          "servingsPerAgent": 0.32,
+          "agentsWithoutFood": 19,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 26,
+          "births": 14,
+          "deaths": 0,
+          "servingsPerAgent": 0.31,
+          "agentsWithoutFood": 23,
+          "localSoilMoisture": [
+            27,
+            44
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 31,
+          "births": 19,
+          "deaths": 0,
+          "servingsPerAgent": 0.03,
+          "agentsWithoutFood": 30,
+          "localSoilMoisture": [
+            61,
+            73
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 32,
+          "births": 20,
+          "deaths": 0,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 29,
+          "localSoilMoisture": [
+            61,
+            71
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_goal_selected": 2902,
+            "food_search_hint": 1725,
+            "food_goal_interrupted": 450,
+            "route_ended_short": 410,
+            "food_action_started": 305,
+            "fruit_picked": 277,
+            "food_spotted_on_search": 48,
+            "direct_meal": 17,
+            "carried_meal": 270,
+            "target_depleted_at_arrival": 58,
+            "depleted_route_abandoned": 38,
+            "target_path_failed": 94,
+            "queued_occupied": 1
+          },
+          "access": {
+            "no_local_source": 1321,
+            "stocked_out_of_sight": 666,
+            "carrying_fruit": 5763,
+            "stocked_in_sight": 78,
+            "all_local_sources_empty": 382,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 2297,
+            "thirst": 510,
+            "none": 4536,
+            "tiredness": 868
+          },
+          "context": {
+            "explore_without_food_memory": 897,
+            "other_stocked_source_visible_while_traveling": 6,
+            "selected_depleted_source": 247,
+            "explore_despite_food_memory": 1027
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    "control-drought-20260421-equator-30": {
+      "scenario": "drought",
+      "seed": 20260421,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 167,
+      "weatherDays": {
+        "clear": 20,
+        "rain": 1,
+        "heatwave": 5,
+        "cold_front": 4
+      },
+      "ticksRun": 10800,
+      "alive": 10,
+      "births": 12,
+      "deathsByCause": {
+        "hunger": 14
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 117,
+      "regrowth": {
+        "food": {
+          "count": 9,
+          "min": 493,
+          "max": 505,
+          "mean": 498.78
+        },
+        "forest_mushroom": {
+          "count": 19,
+          "min": 490,
+          "max": 530,
+          "mean": 506.42
+        },
+        "blueberry_bush": {
+          "count": 6,
+          "min": 497,
+          "max": 508,
+          "mean": 502.33
+        }
+      },
+      "localFoodSamples": 688,
+      "localServingsPerAgent": 0.41,
+      "localFoodEmptyPct": 81.54,
+      "travelCells": 674164.03,
+      "meanTemperatureC": 16.19,
+      "meanNightVisionCells": 10.45,
+      "tickP95Ms": 53.53,
+      "peakRssBytes": 249679872,
+      "snapshotBytes": 85351,
+      "maxSnapshotBytes": 162773,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            53,
+            65
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 7,
+          "births": 4,
+          "deaths": 9,
+          "servingsPerAgent": 0.43,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            34,
+            42
+          ]
+        },
+        {
+          "day": 13,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.44,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            31,
+            45
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 9,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0.11,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            26,
+            41
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 11,
+          "births": 8,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            32,
+            50
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 10,
+          "births": 10,
+          "deaths": 12,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            39,
+            54
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 10,
+          "births": 12,
+          "deaths": 14,
+          "servingsPerAgent": 0.1,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            36,
+            60
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_goal_selected": 2583,
+            "food_goal_interrupted": 151,
+            "food_action_started": 63,
+            "fruit_picked": 21,
+            "carried_meal": 20,
+            "direct_meal": 21,
+            "route_ended_short": 57,
+            "target_path_failed": 2,
+            "hunger_death": 9,
+            "target_depleted_at_arrival": 2
+          },
+          "access": {
+            "no_local_source": 2008,
+            "stocked_out_of_sight": 221,
+            "carrying_fruit": 328,
+            "stocked_in_sight": 20,
+            "all_local_sources_empty": 10
+          },
+          "needs": {
+            "hunger": 2173,
+            "thirst": 113,
+            "tiredness": 60,
+            "none": 241
+          },
+          "context": {
+            "explore_without_food_memory": 2406,
+            "explore_despite_food_memory": 38,
+            "selected_depleted_source": 7
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 224,
+            "stocked_out_of_sight": 19,
+            "all_local_sources_empty": 6
+          }
+        },
+        "winter": {
+          "events": {
+            "food_goal_selected": 1489,
+            "route_ended_short": 114,
+            "food_action_started": 116,
+            "direct_meal": 43,
+            "food_goal_interrupted": 144,
+            "fruit_picked": 32,
+            "carried_meal": 30,
+            "target_depleted_at_arrival": 6,
+            "depleted_route_abandoned": 4,
+            "target_path_failed": 1,
+            "hunger_death": 5
+          },
+          "access": {
+            "no_local_source": 1120,
+            "carrying_fruit": 725,
+            "stocked_out_of_sight": 138,
+            "all_local_sources_empty": 33,
+            "stocked_in_sight": 27,
+            "stocked_without_scan": 3
+          },
+          "needs": {
+            "hunger": 1244,
+            "none": 594,
+            "thirst": 115,
+            "tiredness": 93
+          },
+          "context": {
+            "explore_without_food_memory": 1035,
+            "selected_depleted_source": 32,
+            "explore_despite_food_memory": 174
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 114,
+            "stocked_out_of_sight": 16,
+            "all_local_sources_empty": 8
+          }
+        }
+      }
+    },
+    "foraging-drought-20260421-equator-30": {
+      "scenario": "drought",
+      "seed": 20260421,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 167,
+      "weatherDays": {
+        "clear": 20,
+        "rain": 1,
+        "heatwave": 5,
+        "cold_front": 4
+      },
+      "ticksRun": 10800,
+      "alive": 24,
+      "births": 19,
+      "deathsByCause": {
+        "hunger": 7
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 248,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 34,
+          "min": 472,
+          "max": 534,
+          "mean": 500.47
+        },
+        "blueberry_bush": {
+          "count": 19,
+          "min": 491,
+          "max": 517,
+          "mean": 500.63
+        },
+        "food": {
+          "count": 26,
+          "min": 489,
+          "max": 512,
+          "mean": 498.85
+        }
+      },
+      "localFoodSamples": 1289,
+      "localServingsPerAgent": 0.55,
+      "localFoodEmptyPct": 74.24,
+      "travelCells": 1009030.68,
+      "meanTemperatureC": 15.2,
+      "meanNightVisionCells": 11.22,
+      "tickP95Ms": 63.68,
+      "peakRssBytes": 345858048,
+      "snapshotBytes": 233042,
+      "maxSnapshotBytes": 233042,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            53,
+            65
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 16,
+          "births": 5,
+          "deaths": 1,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            29,
+            46
+          ]
+        },
+        {
+          "day": 13,
+          "alive": 21,
+          "births": 10,
+          "deaths": 1,
+          "servingsPerAgent": 0.52,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            29,
+            50
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 21,
+          "births": 10,
+          "deaths": 1,
+          "servingsPerAgent": 0.52,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            28,
+            46
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 24,
+          "births": 15,
+          "deaths": 3,
+          "servingsPerAgent": 0.58,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            33,
+            52
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 24,
+          "births": 19,
+          "deaths": 7,
+          "servingsPerAgent": 0.79,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            38,
+            55
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 24,
+          "births": 19,
+          "deaths": 7,
+          "servingsPerAgent": 0.21,
+          "agentsWithoutFood": 21,
+          "localSoilMoisture": [
+            40,
+            58
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "autumn": {
+          "events": {
+            "food_search_hint": 1698,
+            "food_goal_selected": 2349,
+            "food_action_started": 159,
+            "food_spotted_on_search": 37,
+            "food_goal_interrupted": 266,
+            "queued_occupied": 4,
+            "direct_meal": 46,
+            "route_ended_short": 128,
+            "target_path_failed": 146,
+            "fruit_picked": 44,
+            "carried_meal": 42,
+            "target_depleted_at_arrival": 34,
+            "depleted_route_abandoned": 22,
+            "hunger_death": 1
+          },
+          "access": {
+            "no_local_source": 920,
+            "stocked_out_of_sight": 732,
+            "stocked_in_sight": 45,
+            "stocked_without_scan": 4,
+            "carrying_fruit": 640,
+            "all_local_sources_empty": 194
+          },
+          "needs": {
+            "hunger": 1800,
+            "thirst": 134,
+            "tiredness": 122,
+            "none": 479
+          },
+          "context": {
+            "explore_without_food_memory": 1071,
+            "explore_despite_food_memory": 793,
+            "selected_depleted_source": 115,
+            "other_stocked_source_visible_while_traveling": 1
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 27
+          }
+        },
+        "winter": {
+          "events": {
+            "food_goal_selected": 3324,
+            "food_search_hint": 2406,
+            "food_action_started": 238,
+            "food_goal_interrupted": 404,
+            "direct_meal": 58,
+            "route_ended_short": 315,
+            "fruit_picked": 100,
+            "target_depleted_at_arrival": 50,
+            "carried_meal": 100,
+            "food_spotted_on_search": 27,
+            "target_path_failed": 72,
+            "depleted_route_abandoned": 37,
+            "hunger_death": 6
+          },
+          "access": {
+            "carrying_fruit": 1952,
+            "stocked_out_of_sight": 885,
+            "no_local_source": 1455,
+            "all_local_sources_empty": 424,
+            "stocked_in_sight": 55,
+            "stocked_without_scan": 5
+          },
+          "needs": {
+            "none": 1521,
+            "hunger": 2693,
+            "thirst": 234,
+            "tiredness": 328
+          },
+          "context": {
+            "explore_despite_food_memory": 854,
+            "explore_without_food_memory": 1702,
+            "selected_depleted_source": 220,
+            "other_stocked_source_visible_while_traveling": 3
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 28,
+            "all_local_sources_empty": 28,
+            "no_local_source": 111
+          }
+        }
+      }
+    },
+    "control-winter-20260422-polar-30": {
+      "scenario": "winter",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 15,
+        "rain": 7,
+        "heatwave": 5,
+        "cold_front": 3
+      },
+      "ticksRun": 10800,
+      "alive": 13,
+      "births": 11,
+      "deathsByCause": {
+        "hunger": 10
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 139,
+      "regrowth": {
+        "food": {
+          "count": 25,
+          "min": 487,
+          "max": 504,
+          "mean": 495.04
+        },
+        "blueberry_bush": {
+          "count": 11,
+          "min": 493,
+          "max": 509,
+          "mean": 498.82
+        },
+        "forest_mushroom": {
+          "count": 7,
+          "min": 478,
+          "max": 514,
+          "mean": 492.29
+        }
+      },
+      "localFoodSamples": 811,
+      "localServingsPerAgent": 0.35,
+      "localFoodEmptyPct": 83.85,
+      "travelCells": 747817.31,
+      "meanTemperatureC": 16,
+      "meanNightVisionCells": 11.11,
+      "tickP95Ms": 56.22,
+      "peakRssBytes": 243421184,
+      "snapshotBytes": 129443,
+      "maxSnapshotBytes": 169551,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.94,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            47,
+            59
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 12,
+          "births": 6,
+          "deaths": 6,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            38,
+            58
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 12,
+          "births": 7,
+          "deaths": 7,
+          "servingsPerAgent": 0.58,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            41,
+            54
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 13,
+          "births": 9,
+          "deaths": 8,
+          "servingsPerAgent": 0.15,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            42,
+            50
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 13,
+          "births": 11,
+          "deaths": 10,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            53,
+            68
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 13,
+          "births": 11,
+          "deaths": 10,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            62,
+            68
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_goal_selected": 3729,
+            "food_goal_interrupted": 315,
+            "food_action_started": 155,
+            "fruit_picked": 118,
+            "carried_meal": 116,
+            "route_ended_short": 212,
+            "target_depleted_at_arrival": 19,
+            "direct_meal": 21,
+            "depleted_route_abandoned": 15,
+            "hunger_death": 10,
+            "target_path_failed": 12,
+            "queued_occupied": 1
+          },
+          "access": {
+            "no_local_source": 2755,
+            "stocked_out_of_sight": 378,
+            "carrying_fruit": 2483,
+            "stocked_in_sight": 42,
+            "all_local_sources_empty": 64
+          },
+          "needs": {
+            "hunger": 3065,
+            "thirst": 331,
+            "tiredness": 376,
+            "none": 1950
+          },
+          "context": {
+            "explore_without_food_memory": 2735,
+            "selected_depleted_source": 83,
+            "explore_despite_food_memory": 518
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 257,
+            "stocked_out_of_sight": 19,
+            "all_local_sources_empty": 2
+          }
+        }
+      }
+    },
+    "foraging-winter-20260422-polar-30": {
+      "scenario": "winter",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 30,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 15,
+        "rain": 7,
+        "heatwave": 5,
+        "cold_front": 3
+      },
+      "ticksRun": 10800,
+      "alive": 34,
+      "births": 23,
+      "deathsByCause": {
+        "hunger": 1
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 306,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 8,
+          "min": 462,
+          "max": 504,
+          "mean": 490.5
+        },
+        "food": {
+          "count": 69,
+          "min": 478,
+          "max": 507,
+          "mean": 493.72
+        },
+        "blueberry_bush": {
+          "count": 22,
+          "min": 478,
+          "max": 507,
+          "mean": 491.05
+        }
+      },
+      "localFoodSamples": 1472,
+      "localServingsPerAgent": 0.33,
+      "localFoodEmptyPct": 82.88,
+      "travelCells": 1180504.82,
+      "meanTemperatureC": 15.89,
+      "meanNightVisionCells": 11.45,
+      "tickP95Ms": 61.86,
+      "peakRssBytes": 348856320,
+      "snapshotBytes": 316042,
+      "maxSnapshotBytes": 316042,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.94,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            47,
+            59
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            37,
+            57
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 24,
+          "births": 12,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 20,
+          "localSoilMoisture": [
+            39,
+            55
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 27,
+          "births": 16,
+          "deaths": 1,
+          "servingsPerAgent": 0.44,
+          "agentsWithoutFood": 24,
+          "localSoilMoisture": [
+            37,
+            52
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 32,
+          "births": 21,
+          "deaths": 1,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 29,
+          "localSoilMoisture": [
+            53,
+            65
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 34,
+          "births": 23,
+          "deaths": 1,
+          "servingsPerAgent": 0.12,
+          "agentsWithoutFood": 31,
+          "localSoilMoisture": [
+            61,
+            70
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 1771,
+            "food_goal_selected": 2999,
+            "food_goal_interrupted": 549,
+            "food_action_started": 323,
+            "fruit_picked": 282,
+            "food_spotted_on_search": 46,
+            "direct_meal": 24,
+            "carried_meal": 279,
+            "route_ended_short": 420,
+            "target_depleted_at_arrival": 62,
+            "target_path_failed": 85,
+            "depleted_route_abandoned": 65,
+            "queued_occupied": 1,
+            "hunger_death": 1
+          },
+          "access": {
+            "no_local_source": 1323,
+            "stocked_out_of_sight": 755,
+            "carrying_fruit": 5845,
+            "stocked_in_sight": 67,
+            "all_local_sources_empty": 410
+          },
+          "needs": {
+            "hunger": 2365,
+            "thirst": 545,
+            "tiredness": 913,
+            "none": 4577
+          },
+          "context": {
+            "explore_without_food_memory": 638,
+            "other_stocked_source_visible_while_traveling": 4,
+            "selected_depleted_source": 313,
+            "explore_despite_food_memory": 1290
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 23,
+            "stocked_out_of_sight": 1,
+            "all_local_sources_empty": 4
+          }
+        }
+      }
+    },
+    "foraging-winter-20260422-polar-61": {
+      "scenario": "winter",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 12,
+      "days": 61,
+      "startDay": 180,
+      "weatherDays": {
+        "clear": 31,
+        "rain": 17,
+        "heatwave": 6,
+        "cold_front": 7
+      },
+      "ticksRun": 21960,
+      "alive": 60,
+      "births": 49,
+      "deathsByCause": {
+        "hunger": 1
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 953,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 18,
+          "min": 450,
+          "max": 504,
+          "mean": 484.22
+        },
+        "food": {
+          "count": 237,
+          "min": 475,
+          "max": 508,
+          "mean": 490.83
+        },
+        "blueberry_bush": {
+          "count": 60,
+          "min": 477,
+          "max": 511,
+          "mean": 489.87
+        }
+      },
+      "localFoodSamples": 4686,
+      "localServingsPerAgent": 0.33,
+      "localFoodEmptyPct": 83.03,
+      "travelCells": 3824136.77,
+      "meanTemperatureC": 17.18,
+      "meanNightVisionCells": 11.38,
+      "tickP95Ms": 110.2,
+      "peakRssBytes": 361902080,
+      "snapshotBytes": 579036,
+      "maxSnapshotBytes": 579036,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 16,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.94,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            47,
+            59
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 18,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            37,
+            57
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 24,
+          "births": 12,
+          "deaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 20,
+          "localSoilMoisture": [
+            39,
+            55
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 27,
+          "births": 16,
+          "deaths": 1,
+          "servingsPerAgent": 0.44,
+          "agentsWithoutFood": 24,
+          "localSoilMoisture": [
+            37,
+            52
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 32,
+          "births": 21,
+          "deaths": 1,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 29,
+          "localSoilMoisture": [
+            53,
+            65
+          ]
+        },
+        {
+          "day": 35,
+          "alive": 40,
+          "births": 29,
+          "deaths": 1,
+          "servingsPerAgent": 0.75,
+          "agentsWithoutFood": 29,
+          "localSoilMoisture": [
+            72,
+            79
+          ]
+        },
+        {
+          "day": 42,
+          "alive": 49,
+          "births": 38,
+          "deaths": 1,
+          "servingsPerAgent": 0.49,
+          "agentsWithoutFood": 41,
+          "localSoilMoisture": [
+            68,
+            78
+          ]
+        },
+        {
+          "day": 49,
+          "alive": 60,
+          "births": 49,
+          "deaths": 1,
+          "servingsPerAgent": 0.28,
+          "agentsWithoutFood": 54,
+          "localSoilMoisture": [
+            33,
+            52
+          ]
+        },
+        {
+          "day": 56,
+          "alive": 60,
+          "births": 49,
+          "deaths": 1,
+          "servingsPerAgent": 0.22,
+          "agentsWithoutFood": 52,
+          "localSoilMoisture": [
+            46,
+            61
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 60,
+          "births": 49,
+          "deaths": 1,
+          "servingsPerAgent": 0.48,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 61,
+          "alive": 60,
+          "births": 49,
+          "deaths": 1,
+          "servingsPerAgent": 0.18,
+          "agentsWithoutFood": 53,
+          "localSoilMoisture": [
+            37,
+            56
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "winter": {
+          "events": {
+            "food_search_hint": 7112,
+            "food_goal_selected": 12821,
+            "food_goal_interrupted": 1999,
+            "food_action_started": 999,
+            "fruit_picked": 877,
+            "food_spotted_on_search": 136,
+            "direct_meal": 53,
+            "carried_meal": 860,
+            "route_ended_short": 1575,
+            "target_depleted_at_arrival": 355,
+            "target_path_failed": 442,
+            "depleted_route_abandoned": 368,
+            "queued_occupied": 4,
+            "hunger_death": 1
+          },
+          "access": {
+            "no_local_source": 5500,
+            "stocked_out_of_sight": 2631,
+            "carrying_fruit": 16763,
+            "stocked_in_sight": 233,
+            "all_local_sources_empty": 2424,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 10181,
+            "thirst": 1657,
+            "tiredness": 3003,
+            "none": 12711
+          },
+          "context": {
+            "explore_without_food_memory": 2084,
+            "other_stocked_source_visible_while_traveling": 18,
+            "selected_depleted_source": 1579,
+            "explore_despite_food_memory": 6709
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 23,
+            "stocked_out_of_sight": 1,
+            "all_local_sources_empty": 4
+          }
+        },
+        "spring": {
+          "events": {
+            "food_search_hint": 148,
+            "food_goal_selected": 351,
+            "food_goal_interrupted": 50,
+            "carried_meal": 23,
+            "route_ended_short": 45,
+            "target_path_failed": 2,
+            "depleted_route_abandoned": 11,
+            "food_action_started": 23,
+            "fruit_picked": 22,
+            "direct_meal": 1,
+            "target_depleted_at_arrival": 11,
+            "food_spotted_on_search": 2
+          },
+          "access": {
+            "no_local_source": 179,
+            "carrying_fruit": 388,
+            "stocked_out_of_sight": 54,
+            "all_local_sources_empty": 54,
+            "stocked_in_sight": 3
+          },
+          "needs": {
+            "hunger": 277,
+            "none": 286,
+            "tiredness": 76,
+            "thirst": 39
+          },
+          "context": {
+            "explore_despite_food_memory": 220,
+            "selected_depleted_source": 53,
+            "explore_without_food_memory": 29
+          },
+          "beforeHungerDeath": {}
+        }
+      }
+    },
+    "foraging-production-20260420-natural-14": {
+      "scenario": "production",
+      "seed": 20260420,
+      "band": "natural",
+      "mode": "moisture",
+      "size": 5120,
+      "agents": 50,
+      "days": 14,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 8,
+        "rain": 3,
+        "heatwave": 3,
+        "cold_front": 0
+      },
+      "ticksRun": 5040,
+      "alive": 50,
+      "births": 0,
+      "deathsByCause": {},
+      "extinctionTick": null,
+      "servingsConsumed": 302,
+      "regrowth": {
+        "food": {
+          "count": 6,
+          "min": 490,
+          "max": 521,
+          "mean": 508
+        },
+        "blueberry_bush": {
+          "count": 1,
+          "min": 507,
+          "max": 507,
+          "mean": 507
+        },
+        "forest_mushroom": {
+          "count": 1,
+          "min": 494,
+          "max": 494,
+          "mean": 494
+        }
+      },
+      "localFoodSamples": 1400,
+      "localServingsPerAgent": 10.57,
+      "localFoodEmptyPct": 20.93,
+      "travelCells": 1148080.52,
+      "meanTemperatureC": 22.4,
+      "meanNightVisionCells": 11.43,
+      "tickP95Ms": 255.66,
+      "peakRssBytes": 399831040,
+      "snapshotBytes": 1667838,
+      "maxSnapshotBytes": 1667838,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 9.9,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 10.46,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            42,
+            61
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 50,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 9.32,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            38,
+            59
+          ]
+        }
+      ]
+    },
+    "foraging-long-20260421-polar-240": {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 240,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 137,
+        "rain": 49,
+        "heatwave": 27,
+        "cold_front": 27
+      },
+      "ticksRun": 86400,
+      "alive": 17,
+      "births": 63,
+      "deathsByCause": {
+        "hunger": 52
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 1128,
+      "regrowth": {
+        "food": {
+          "count": 260,
+          "min": 477,
+          "max": 529,
+          "mean": 502.22
+        },
+        "blueberry_bush": {
+          "count": 114,
+          "min": 476,
+          "max": 521,
+          "mean": 498.08
+        }
+      },
+      "localFoodSamples": 6449,
+      "localServingsPerAgent": 0.14,
+      "localFoodEmptyPct": 91.38,
+      "travelCells": 6154495.39,
+      "meanTemperatureC": 19.35,
+      "meanNightVisionCells": 10.47,
+      "tickP95Ms": 24.1,
+      "peakRssBytes": 349782016,
+      "snapshotBytes": 152243,
+      "maxSnapshotBytes": 178668,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 4,
+          "localSoilMoisture": [
+            40,
+            43
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            30,
+            43
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            18,
+            25
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            54,
+            59
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            30,
+            42
+          ]
+        },
+        {
+          "day": 35,
+          "alive": 8,
+          "births": 2,
+          "deaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            42,
+            48
+          ]
+        },
+        {
+          "day": 42,
+          "alive": 10,
+          "births": 4,
+          "deaths": 0,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            39,
+            46
+          ]
+        },
+        {
+          "day": 49,
+          "alive": 12,
+          "births": 6,
+          "deaths": 0,
+          "servingsPerAgent": 0.17,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            20,
+            30
+          ]
+        },
+        {
+          "day": 56,
+          "alive": 13,
+          "births": 8,
+          "deaths": 1,
+          "servingsPerAgent": 0.23,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            17,
+            37
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 12,
+          "births": 8,
+          "deaths": 2,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            25,
+            39
+          ]
+        },
+        {
+          "day": 63,
+          "alive": 12,
+          "births": 9,
+          "deaths": 3,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            35,
+            49
+          ]
+        },
+        {
+          "day": 70,
+          "alive": 14,
+          "births": 12,
+          "deaths": 4,
+          "servingsPerAgent": 0.14,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            34,
+            43
+          ]
+        },
+        {
+          "day": 77,
+          "alive": 14,
+          "births": 14,
+          "deaths": 6,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            58,
+            65
+          ]
+        },
+        {
+          "day": 84,
+          "alive": 15,
+          "births": 15,
+          "deaths": 6,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            59,
+            65
+          ]
+        },
+        {
+          "day": 91,
+          "alive": 15,
+          "births": 16,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            61,
+            68
+          ]
+        },
+        {
+          "day": 98,
+          "alive": 16,
+          "births": 19,
+          "deaths": 9,
+          "servingsPerAgent": 0.13,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            27,
+            35
+          ]
+        },
+        {
+          "day": 105,
+          "alive": 14,
+          "births": 19,
+          "deaths": 11,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            38,
+            49
+          ]
+        },
+        {
+          "day": 112,
+          "alive": 16,
+          "births": 22,
+          "deaths": 12,
+          "servingsPerAgent": 0.19,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            44,
+            56
+          ]
+        },
+        {
+          "day": 119,
+          "alive": 17,
+          "births": 25,
+          "deaths": 14,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            49,
+            60
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 17,
+          "births": 25,
+          "deaths": 14,
+          "servingsPerAgent": 0.35,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 126,
+          "alive": 16,
+          "births": 27,
+          "deaths": 17,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            31,
+            44
+          ]
+        },
+        {
+          "day": 133,
+          "alive": 15,
+          "births": 29,
+          "deaths": 20,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            37,
+            52
+          ]
+        },
+        {
+          "day": 140,
+          "alive": 15,
+          "births": 31,
+          "deaths": 22,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            65,
+            74
+          ]
+        },
+        {
+          "day": 147,
+          "alive": 14,
+          "births": 31,
+          "deaths": 23,
+          "servingsPerAgent": 0.21,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            39,
+            51
+          ]
+        },
+        {
+          "day": 154,
+          "alive": 13,
+          "births": 32,
+          "deaths": 25,
+          "servingsPerAgent": 0.23,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            43,
+            53
+          ]
+        },
+        {
+          "day": 161,
+          "alive": 14,
+          "births": 34,
+          "deaths": 26,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            63,
+            72
+          ]
+        },
+        {
+          "day": 168,
+          "alive": 14,
+          "births": 36,
+          "deaths": 28,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            52,
+            63
+          ]
+        },
+        {
+          "day": 175,
+          "alive": 14,
+          "births": 38,
+          "deaths": 30,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            35,
+            42
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 15,
+          "births": 40,
+          "deaths": 31,
+          "servingsPerAgent": 0.13,
+          "agentsWithoutFood": 13,
+          "localSoilMoisture": [
+            33,
+            45
+          ]
+        },
+        {
+          "day": 182,
+          "alive": 14,
+          "births": 40,
+          "deaths": 32,
+          "servingsPerAgent": 0.29,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            31,
+            48
+          ]
+        },
+        {
+          "day": 189,
+          "alive": 15,
+          "births": 42,
+          "deaths": 33,
+          "servingsPerAgent": 0.2,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            32,
+            51
+          ]
+        },
+        {
+          "day": 196,
+          "alive": 17,
+          "births": 45,
+          "deaths": 34,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            37,
+            54
+          ]
+        },
+        {
+          "day": 203,
+          "alive": 16,
+          "births": 49,
+          "deaths": 39,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            46,
+            60
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 15,
+          "births": 52,
+          "deaths": 43,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 15,
+          "localSoilMoisture": [
+            67,
+            73
+          ]
+        },
+        {
+          "day": 217,
+          "alive": 16,
+          "births": 54,
+          "deaths": 44,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 224,
+          "alive": 16,
+          "births": 56,
+          "deaths": 46,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            54,
+            62
+          ]
+        },
+        {
+          "day": 231,
+          "alive": 16,
+          "births": 58,
+          "deaths": 48,
+          "servingsPerAgent": 0.13,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            48,
+            58
+          ]
+        },
+        {
+          "day": 238,
+          "alive": 16,
+          "births": 60,
+          "deaths": 50,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 16,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 17,
+          "births": 63,
+          "deaths": 52,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 11,
+          "localSoilMoisture": [
+            30,
+            47
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_search_hint": 2842,
+            "food_goal_selected": 4619,
+            "route_ended_short": 302,
+            "food_action_started": 192,
+            "fruit_picked": 189,
+            "food_spotted_on_search": 36,
+            "food_goal_interrupted": 531,
+            "carried_meal": 186,
+            "target_depleted_at_arrival": 122,
+            "depleted_route_abandoned": 69,
+            "target_path_failed": 88,
+            "queued_occupied": 4,
+            "hunger_death": 2
+          },
+          "access": {
+            "stocked_out_of_sight": 691,
+            "no_local_source": 2036,
+            "carrying_fruit": 3123,
+            "all_local_sources_empty": 1111,
+            "stocked_in_sight": 31
+          },
+          "needs": {
+            "hunger": 3752,
+            "none": 2298,
+            "tiredness": 663,
+            "thirst": 279
+          },
+          "context": {
+            "explore_without_food_memory": 1511,
+            "explore_despite_food_memory": 2351,
+            "selected_depleted_source": 356,
+            "other_stocked_source_visible_while_traveling": 2
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 28,
+            "all_local_sources_empty": 18,
+            "stocked_out_of_sight": 8
+          }
+        },
+        "summer": {
+          "events": {
+            "food_search_hint": 7655,
+            "food_goal_selected": 15152,
+            "food_goal_interrupted": 1553,
+            "route_ended_short": 1040,
+            "depleted_route_abandoned": 410,
+            "target_depleted_at_arrival": 463,
+            "carried_meal": 301,
+            "food_action_started": 302,
+            "fruit_picked": 300,
+            "target_path_failed": 223,
+            "food_spotted_on_search": 51,
+            "hunger_death": 12,
+            "queued_occupied": 6
+          },
+          "access": {
+            "all_local_sources_empty": 4421,
+            "no_local_source": 7607,
+            "carrying_fruit": 2794,
+            "stocked_in_sight": 72,
+            "stocked_out_of_sight": 993
+          },
+          "needs": {
+            "hunger": 12717,
+            "none": 1630,
+            "tiredness": 977,
+            "thirst": 563
+          },
+          "context": {
+            "explore_without_food_memory": 2467,
+            "explore_despite_food_memory": 10226,
+            "selected_depleted_source": 1730,
+            "other_stocked_source_visible_while_traveling": 5
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 195,
+            "all_local_sources_empty": 97,
+            "stocked_out_of_sight": 39
+          }
+        },
+        "autumn": {
+          "events": {
+            "food_goal_selected": 13750,
+            "route_ended_short": 1037,
+            "food_goal_interrupted": 1452,
+            "food_search_hint": 6626,
+            "food_action_started": 317,
+            "fruit_picked": 314,
+            "food_spotted_on_search": 50,
+            "depleted_route_abandoned": 421,
+            "carried_meal": 313,
+            "target_path_failed": 248,
+            "target_depleted_at_arrival": 442,
+            "hunger_death": 17,
+            "queued_occupied": 7,
+            "depleted_while_queued": 2
+          },
+          "access": {
+            "no_local_source": 7114,
+            "all_local_sources_empty": 4038,
+            "carrying_fruit": 3040,
+            "stocked_out_of_sight": 920,
+            "stocked_in_sight": 72,
+            "stocked_without_scan": 1
+          },
+          "needs": {
+            "hunger": 11786,
+            "tiredness": 903,
+            "thirst": 559,
+            "none": 1937
+          },
+          "context": {
+            "selected_depleted_source": 1802,
+            "explore_despite_food_memory": 9268,
+            "explore_without_food_memory": 1927,
+            "other_stocked_source_visible_while_traveling": 4
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 250,
+            "all_local_sources_empty": 175,
+            "stocked_out_of_sight": 42
+          }
+        },
+        "winter": {
+          "events": {
+            "food_search_hint": 7767,
+            "food_goal_selected": 15303,
+            "target_depleted_at_arrival": 496,
+            "depleted_route_abandoned": 442,
+            "food_goal_interrupted": 1569,
+            "route_ended_short": 1099,
+            "target_path_failed": 187,
+            "food_action_started": 327,
+            "fruit_picked": 325,
+            "carried_meal": 324,
+            "hunger_death": 21,
+            "food_spotted_on_search": 51,
+            "queued_occupied": 8,
+            "depleted_while_queued": 2
+          },
+          "access": {
+            "carrying_fruit": 3063,
+            "no_local_source": 7776,
+            "all_local_sources_empty": 4637,
+            "stocked_out_of_sight": 1160,
+            "stocked_in_sight": 85
+          },
+          "needs": {
+            "none": 1893,
+            "hunger": 13294,
+            "thirst": 557,
+            "tiredness": 977
+          },
+          "context": {
+            "explore_without_food_memory": 2606,
+            "explore_despite_food_memory": 10065,
+            "selected_depleted_source": 1936,
+            "other_stocked_source_visible_while_traveling": 3
+          },
+          "beforeHungerDeath": {
+            "all_local_sources_empty": 220,
+            "stocked_out_of_sight": 46,
+            "no_local_source": 310
+          }
+        }
+      }
+    },
+    "control-long-20260421-polar-240": {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 240,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 137,
+        "rain": 49,
+        "heatwave": 27,
+        "cold_front": 27
+      },
+      "ticksRun": 41938,
+      "alive": 0,
+      "births": 7,
+      "deathsByCause": {
+        "hunger": 13
+      },
+      "extinctionTick": 41938,
+      "servingsConsumed": 90,
+      "regrowth": {
+        "blueberry_bush": {
+          "count": 14,
+          "min": 488,
+          "max": 520,
+          "mean": 504.43
+        },
+        "food": {
+          "count": 16,
+          "min": 488,
+          "max": 525,
+          "mean": 505.5
+        }
+      },
+      "localFoodSamples": 609,
+      "localServingsPerAgent": 0.22,
+      "localFoodEmptyPct": 89,
+      "travelCells": 571605.5,
+      "meanTemperatureC": 23.6,
+      "meanNightVisionCells": 9.75,
+      "tickP95Ms": 5.85,
+      "peakRssBytes": 241061888,
+      "snapshotBytes": 2104,
+      "maxSnapshotBytes": 60302,
+      "replayTicks": 16,
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 4,
+          "localSoilMoisture": [
+            40,
+            43
+          ]
+        },
+        {
+          "day": 7,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            38,
+            38
+          ]
+        },
+        {
+          "day": 14,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            24,
+            26
+          ]
+        },
+        {
+          "day": 21,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            56,
+            58
+          ]
+        },
+        {
+          "day": 28,
+          "alive": 2,
+          "births": 0,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            33,
+            38
+          ]
+        },
+        {
+          "day": 35,
+          "alive": 3,
+          "births": 1,
+          "deaths": 4,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            42,
+            54
+          ]
+        },
+        {
+          "day": 42,
+          "alive": 3,
+          "births": 2,
+          "deaths": 5,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            42,
+            45
+          ]
+        },
+        {
+          "day": 49,
+          "alive": 2,
+          "births": 2,
+          "deaths": 6,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            23,
+            35
+          ]
+        },
+        {
+          "day": 56,
+          "alive": 3,
+          "births": 3,
+          "deaths": 6,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            22,
+            28
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 2,
+          "births": 3,
+          "deaths": 7,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            24,
+            29
+          ]
+        },
+        {
+          "day": 63,
+          "alive": 3,
+          "births": 4,
+          "deaths": 7,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            36,
+            46
+          ]
+        },
+        {
+          "day": 70,
+          "alive": 2,
+          "births": 4,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            35,
+            36
+          ]
+        },
+        {
+          "day": 77,
+          "alive": 3,
+          "births": 5,
+          "deaths": 8,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            57,
+            60
+          ]
+        },
+        {
+          "day": 84,
+          "alive": 3,
+          "births": 6,
+          "deaths": 9,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            59,
+            62
+          ]
+        },
+        {
+          "day": 91,
+          "alive": 3,
+          "births": 7,
+          "deaths": 10,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            61,
+            63
+          ]
+        },
+        {
+          "day": 98,
+          "alive": 2,
+          "births": 7,
+          "deaths": 11,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            23,
+            27
+          ]
+        },
+        {
+          "day": 105,
+          "alive": 2,
+          "births": 7,
+          "deaths": 11,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 2,
+          "localSoilMoisture": [
+            35,
+            39
+          ]
+        },
+        {
+          "day": 112,
+          "alive": 1,
+          "births": 7,
+          "deaths": 12,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 1,
+          "localSoilMoisture": [
+            56,
+            56
+          ]
+        },
+        {
+          "day": 116.49,
+          "alive": 0,
+          "births": 7,
+          "deaths": 13,
+          "servingsPerAgent": null,
+          "agentsWithoutFood": 0,
+          "localSoilMoisture": null
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_goal_selected": 1622,
+            "route_ended_short": 42,
+            "food_action_started": 50,
+            "fruit_picked": 50,
+            "food_goal_interrupted": 103,
+            "carried_meal": 48,
+            "depleted_route_abandoned": 3,
+            "target_depleted_at_arrival": 2,
+            "hunger_death": 7
+          },
+          "access": {
+            "no_local_source": 1281,
+            "stocked_out_of_sight": 99,
+            "carrying_fruit": 1182,
+            "all_local_sources_empty": 10,
+            "stocked_in_sight": 14
+          },
+          "needs": {
+            "hunger": 1379,
+            "none": 958,
+            "tiredness": 178,
+            "thirst": 71
+          },
+          "context": {
+            "explore_without_food_memory": 1429,
+            "selected_depleted_source": 12,
+            "explore_despite_food_memory": 94
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 178,
+            "stocked_out_of_sight": 16
+          }
+        },
+        "summer": {
+          "events": {
+            "carried_meal": 42,
+            "food_goal_selected": 1261,
+            "route_ended_short": 48,
+            "food_action_started": 40,
+            "fruit_picked": 40,
+            "food_goal_interrupted": 85,
+            "hunger_death": 6,
+            "target_depleted_at_arrival": 6,
+            "depleted_route_abandoned": 3
+          },
+          "access": {
+            "carrying_fruit": 1011,
+            "no_local_source": 1036,
+            "stocked_out_of_sight": 71,
+            "all_local_sources_empty": 17,
+            "stocked_in_sight": 4
+          },
+          "needs": {
+            "none": 797,
+            "thirst": 59,
+            "hunger": 1107,
+            "tiredness": 176
+          },
+          "context": {
+            "explore_without_food_memory": 1020,
+            "selected_depleted_source": 15,
+            "explore_despite_food_memory": 141
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 158,
+            "stocked_out_of_sight": 7
+          }
+        }
+      }
+    }
+  }
+}
