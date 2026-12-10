@@ -1,0 +1,3407 @@
+{
+  "engineCommit": "e4cfd86",
+  "ticksPerDay": 360,
+  "ageRuns": [
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 320,
+      "agents": 6,
+      "days": 780,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 379,
+        "rain": 205,
+        "heatwave": 108,
+        "cold_front": 88
+      },
+      "ticksRun": 280800,
+      "alive": 60,
+      "births": 230,
+      "deathsByCause": {
+        "hunger": 176
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 7988,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 270,
+          "min": 440,
+          "max": 556,
+          "mean": 501.49
+        },
+        "food": {
+          "count": 2387,
+          "min": 475,
+          "max": 535,
+          "mean": 500.56
+        }
+      },
+      "localFoodSamples": 44776,
+      "localServingsPerAgent": 2.66,
+      "localFoodEmptyPct": 75.75,
+      "travelCells": 40021809.68,
+      "meanTemperatureC": 21.12,
+      "meanNightVisionCells": 9.71,
+      "tickP95Ms": 3.74,
+      "peakRssBytes": 410357760,
+      "snapshotBytes": 635346,
+      "maxSnapshotBytes": 669244,
+      "replayTicks": 16,
+      "lateReplayTicks": 16,
+      "founders": [
+        {
+          "id": "a-1",
+          "lifespanDays": 600,
+          "death": {
+            "tick": 2640,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-2",
+          "lifespanDays": 684,
+          "death": {
+            "tick": 43001,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-3",
+          "lifespanDays": 540,
+          "death": {
+            "tick": 14993,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-4",
+          "lifespanDays": 619,
+          "death": {
+            "tick": 40709,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-5",
+          "lifespanDays": 700,
+          "death": {
+            "tick": 16581,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-6",
+          "lifespanDays": 519,
+          "death": {
+            "tick": 29597,
+            "cause": "hunger"
+          }
+        }
+      ],
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            40,
+            44
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 6,
+          "births": 1,
+          "deaths": 1,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            42,
+            47
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 6,
+          "births": 5,
+          "deaths": 5,
+          "foundersAlive": 3,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.5,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            56,
+            61
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 8,
+          "births": 10,
+          "deaths": 8,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            43,
+            52
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 9,
+          "births": 17,
+          "deaths": 14,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.33,
+          "agentsWithoutFood": 3,
+          "localSoilMoisture": [
+            35,
+            48
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 9,
+          "births": 23,
+          "deaths": 20,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            65,
+            69
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 8,
+          "births": 28,
+          "deaths": 26,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.25,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            46,
+            55
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 9,
+          "births": 35,
+          "deaths": 32,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.11,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            60,
+            67
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 10,
+          "births": 39,
+          "deaths": 35,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            40,
+            56
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 9,
+          "births": 45,
+          "deaths": 42,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 9,
+          "localSoilMoisture": [
+            26,
+            40
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 9,
+          "births": 53,
+          "deaths": 50,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            19,
+            28
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 10,
+          "births": 59,
+          "deaths": 55,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 10,
+          "localSoilMoisture": [
+            42,
+            54
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 8,
+          "births": 64,
+          "deaths": 62,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.38,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            29,
+            35
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 11,
+          "births": 71,
+          "deaths": 66,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.27,
+          "agentsWithoutFood": 8,
+          "localSoilMoisture": [
+            33,
+            48
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 20,
+          "births": 84,
+          "deaths": 70,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 20,
+          "localSoilMoisture": [
+            65,
+            75
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 26,
+          "births": 106,
+          "deaths": 86,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 26,
+          "localSoilMoisture": [
+            53,
+            66
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 28,
+          "births": 121,
+          "deaths": 99,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.64,
+          "agentsWithoutFood": 19,
+          "localSoilMoisture": [
+            47,
+            58
+          ]
+        },
+        {
+          "day": 500,
+          "alive": 38,
+          "births": 139,
+          "deaths": 107,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.92,
+          "agentsWithoutFood": 25,
+          "localSoilMoisture": [
+            41,
+            54
+          ]
+        },
+        {
+          "day": 510,
+          "alive": 43,
+          "births": 148,
+          "deaths": 111,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.19,
+          "agentsWithoutFood": 28,
+          "localSoilMoisture": [
+            37,
+            52
+          ]
+        },
+        {
+          "day": 540,
+          "alive": 60,
+          "births": 189,
+          "deaths": 135,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            23,
+            36
+          ]
+        },
+        {
+          "day": 570,
+          "alive": 60,
+          "births": 199,
+          "deaths": 145,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.73,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            18,
+            35
+          ]
+        },
+        {
+          "day": 600,
+          "alive": 60,
+          "births": 209,
+          "deaths": 155,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.85,
+          "agentsWithoutFood": 37,
+          "localSoilMoisture": [
+            24,
+            41
+          ]
+        },
+        {
+          "day": 630,
+          "alive": 60,
+          "births": 213,
+          "deaths": 159,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.3,
+          "agentsWithoutFood": 49,
+          "localSoilMoisture": [
+            31,
+            53
+          ]
+        },
+        {
+          "day": 660,
+          "alive": 60,
+          "births": 219,
+          "deaths": 165,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.97,
+          "agentsWithoutFood": 49,
+          "localSoilMoisture": [
+            40,
+            55
+          ]
+        },
+        {
+          "day": 690,
+          "alive": 60,
+          "births": 222,
+          "deaths": 168,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 5.28,
+          "agentsWithoutFood": 46,
+          "localSoilMoisture": [
+            37,
+            56
+          ]
+        },
+        {
+          "day": 700,
+          "alive": 60,
+          "births": 224,
+          "deaths": 170,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 6.3,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            45,
+            61
+          ]
+        },
+        {
+          "day": 720,
+          "alive": 60,
+          "births": 225,
+          "deaths": 171,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 7.6,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            52,
+            61
+          ]
+        },
+        {
+          "day": 750,
+          "alive": 60,
+          "births": 229,
+          "deaths": 175,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.7,
+          "agentsWithoutFood": 47,
+          "localSoilMoisture": [
+            36,
+            48
+          ]
+        },
+        {
+          "day": 780,
+          "alive": 60,
+          "births": 230,
+          "deaths": 176,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.28,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            37,
+            53
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_goal_selected": 78027,
+            "food_search_hint": 42230,
+            "food_goal_interrupted": 7899,
+            "food_action_started": 3283,
+            "direct_meal": 241,
+            "food_spotted_on_search": 1095,
+            "route_ended_short": 3213,
+            "target_path_failed": 556,
+            "queued_occupied": 145,
+            "target_depleted_at_arrival": 747,
+            "fruit_picked": 2273,
+            "carried_meal": 2274,
+            "depleted_route_abandoned": 810,
+            "depleted_while_queued": 15,
+            "hunger_death": 61,
+            "target_missing_at_arrival": 574
+          },
+          "access": {
+            "no_local_source": 38998,
+            "stocked_out_of_sight": 17768,
+            "stocked_in_sight": 718,
+            "all_local_sources_empty": 9871,
+            "carrying_fruit": 37332,
+            "stocked_without_scan": 31
+          },
+          "needs": {
+            "hunger": 65317,
+            "thirst": 3968,
+            "tiredness": 8847,
+            "none": 26586
+          },
+          "context": {
+            "explore_without_food_memory": 9861,
+            "other_stocked_source_visible_while_traveling": 197,
+            "selected_depleted_source": 3122,
+            "explore_despite_food_memory": 34889,
+            "explore_with_cluster_only": 25274
+          },
+          "beforeHungerDeath": {
+            "all_local_sources_empty": 339,
+            "no_local_source": 1081,
+            "stocked_out_of_sight": 267,
+            "stocked_in_sight": 2
+          }
+        },
+        "summer": {
+          "events": {
+            "food_search_hint": 29795,
+            "food_goal_selected": 56274,
+            "food_goal_interrupted": 5654,
+            "route_ended_short": 2387,
+            "food_action_started": 2210,
+            "fruit_picked": 1437,
+            "direct_meal": 187,
+            "target_depleted_at_arrival": 526,
+            "carried_meal": 1437,
+            "target_path_failed": 533,
+            "depleted_route_abandoned": 613,
+            "food_spotted_on_search": 735,
+            "queued_occupied": 104,
+            "depleted_while_queued": 17,
+            "hunger_death": 41,
+            "target_missing_at_arrival": 289
+          },
+          "access": {
+            "no_local_source": 28938,
+            "stocked_out_of_sight": 11653,
+            "carrying_fruit": 21735,
+            "stocked_in_sight": 555,
+            "all_local_sources_empty": 7533,
+            "stocked_without_scan": 24
+          },
+          "needs": {
+            "hunger": 47194,
+            "none": 14600,
+            "thirst": 2615,
+            "tiredness": 6029
+          },
+          "context": {
+            "explore_without_food_memory": 7605,
+            "selected_depleted_source": 2420,
+            "explore_despite_food_memory": 24869,
+            "other_stocked_source_visible_while_traveling": 127,
+            "explore_with_cluster_only": 18024
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 747,
+            "all_local_sources_empty": 229,
+            "stocked_out_of_sight": 157,
+            "stocked_in_sight": 1
+          }
+        },
+        "autumn": {
+          "events": {
+            "food_goal_selected": 52917,
+            "food_search_hint": 30861,
+            "food_goal_interrupted": 5631,
+            "route_ended_short": 1993,
+            "target_path_failed": 579,
+            "food_action_started": 2325,
+            "queued_occupied": 95,
+            "direct_meal": 201,
+            "food_spotted_on_search": 746,
+            "fruit_picked": 1610,
+            "carried_meal": 1597,
+            "target_depleted_at_arrival": 474,
+            "depleted_route_abandoned": 595,
+            "hunger_death": 30,
+            "depleted_while_queued": 19,
+            "target_missing_at_arrival": 204
+          },
+          "access": {
+            "no_local_source": 25943,
+            "stocked_out_of_sight": 11603,
+            "stocked_in_sight": 548,
+            "carrying_fruit": 25154,
+            "all_local_sources_empty": 8062,
+            "stocked_without_scan": 22
+          },
+          "needs": {
+            "hunger": 44556,
+            "thirst": 2910,
+            "tiredness": 6452,
+            "none": 17414
+          },
+          "context": {
+            "explore_despite_food_memory": 21060,
+            "explore_without_food_memory": 7171,
+            "selected_depleted_source": 2142,
+            "other_stocked_source_visible_while_traveling": 136,
+            "explore_with_cluster_only": 18987
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 166,
+            "no_local_source": 426,
+            "all_local_sources_empty": 235,
+            "stocked_in_sight": 2
+          }
+        },
+        "winter": {
+          "events": {
+            "food_goal_selected": 60375,
+            "food_goal_interrupted": 6609,
+            "food_action_started": 2552,
+            "fruit_picked": 1856,
+            "direct_meal": 183,
+            "depleted_route_abandoned": 1044,
+            "target_depleted_at_arrival": 1051,
+            "target_path_failed": 540,
+            "food_search_hint": 30365,
+            "route_ended_short": 2575,
+            "hunger_death": 44,
+            "food_spotted_on_search": 768,
+            "carried_meal": 1855,
+            "queued_occupied": 79,
+            "depleted_while_queued": 17,
+            "target_missing_at_arrival": 221
+          },
+          "access": {
+            "no_local_source": 29863,
+            "all_local_sources_empty": 8185,
+            "carrying_fruit": 29812,
+            "stocked_out_of_sight": 13026,
+            "stocked_in_sight": 579,
+            "stocked_without_scan": 26
+          },
+          "needs": {
+            "thirst": 3384,
+            "hunger": 49862,
+            "none": 21423,
+            "tiredness": 6822
+          },
+          "context": {
+            "selected_depleted_source": 3827,
+            "explore_despite_food_memory": 29937,
+            "explore_without_food_memory": 5961,
+            "other_stocked_source_visible_while_traveling": 140,
+            "explore_with_cluster_only": 16863
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 729,
+            "all_local_sources_empty": 270,
+            "stocked_out_of_sight": 216,
+            "stocked_in_sight": 4
+          }
+        }
+      },
+      "twoYearCheckpointsMatched": 45
+    },
+    {
+      "scenario": "long",
+      "seed": 20260420,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 6,
+      "days": 780,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 403,
+        "rain": 185,
+        "heatwave": 96,
+        "cold_front": 96
+      },
+      "ticksRun": 280800,
+      "alive": 60,
+      "births": 111,
+      "deathsByCause": {
+        "old_age": 57
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 16985,
+      "regrowth": {
+        "food": {
+          "count": 3670,
+          "min": 475,
+          "max": 539,
+          "mean": 498.83
+        },
+        "forest_mushroom": {
+          "count": 190,
+          "min": 440,
+          "max": 554,
+          "mean": 499.54
+        },
+        "blueberry_bush": {
+          "count": 1763,
+          "min": 475,
+          "max": 539,
+          "mean": 500.85
+        }
+      },
+      "localFoodSamples": 82746,
+      "localServingsPerAgent": 2.35,
+      "localFoodEmptyPct": 73.12,
+      "travelCells": 64897659.22,
+      "meanTemperatureC": 20.04,
+      "meanNightVisionCells": 10.69,
+      "tickP95Ms": 6.33,
+      "peakRssBytes": 539701248,
+      "snapshotBytes": 689795,
+      "maxSnapshotBytes": 725435,
+      "replayTicks": 16,
+      "lateReplayTicks": 16,
+      "founders": [
+        {
+          "id": "a-1",
+          "lifespanDays": 620,
+          "death": {
+            "tick": 223200,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-2",
+          "lifespanDays": 641,
+          "death": {
+            "tick": 230760,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-3",
+          "lifespanDays": 567,
+          "death": {
+            "tick": 204120,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-4",
+          "lifespanDays": 688,
+          "death": {
+            "tick": 247680,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-5",
+          "lifespanDays": 505,
+          "death": {
+            "tick": 181800,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-6",
+          "lifespanDays": 680,
+          "death": {
+            "tick": 244800,
+            "cause": "old_age"
+          }
+        }
+      ],
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 4,
+          "localSoilMoisture": [
+            40,
+            43
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 4,
+          "localSoilMoisture": [
+            59,
+            63
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 11,
+          "births": 5,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 7,
+          "localSoilMoisture": [
+            47,
+            57
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 20,
+          "births": 14,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.3,
+          "agentsWithoutFood": 17,
+          "localSoilMoisture": [
+            22,
+            37
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 46,
+          "births": 40,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.33,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            43,
+            60
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.47,
+          "agentsWithoutFood": 48,
+          "localSoilMoisture": [
+            33,
+            52
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 49,
+          "localSoilMoisture": [
+            38,
+            60
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.58,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            33,
+            53
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.35,
+          "agentsWithoutFood": 46,
+          "localSoilMoisture": [
+            46,
+            61
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.58,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            21,
+            41
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.88,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            18,
+            34
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.42,
+          "agentsWithoutFood": 37,
+          "localSoilMoisture": [
+            44,
+            58
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.17,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            36,
+            53
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.55,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            49,
+            64
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.83,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            36,
+            56
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.28,
+          "agentsWithoutFood": 41,
+          "localSoilMoisture": [
+            55,
+            69
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.37,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            23,
+            45
+          ]
+        },
+        {
+          "day": 500,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.2,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            36,
+            52
+          ]
+        },
+        {
+          "day": 505,
+          "alive": 60,
+          "births": 55,
+          "deaths": 1,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 2.62,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            48,
+            64
+          ]
+        },
+        {
+          "day": 510,
+          "alive": 60,
+          "births": 55,
+          "deaths": 1,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 2.32,
+          "agentsWithoutFood": 46,
+          "localSoilMoisture": [
+            22,
+            44
+          ]
+        },
+        {
+          "day": 540,
+          "alive": 60,
+          "births": 55,
+          "deaths": 1,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 3.1,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            35,
+            56
+          ]
+        },
+        {
+          "day": 570,
+          "alive": 60,
+          "births": 56,
+          "deaths": 2,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 2,
+          "servingsPerAgent": 3.08,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            33,
+            50
+          ]
+        },
+        {
+          "day": 600,
+          "alive": 60,
+          "births": 56,
+          "deaths": 2,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 2,
+          "servingsPerAgent": 3.47,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            36,
+            56
+          ]
+        },
+        {
+          "day": 630,
+          "alive": 60,
+          "births": 60,
+          "deaths": 6,
+          "foundersAlive": 3,
+          "oldAgeDeaths": 6,
+          "servingsPerAgent": 3.73,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            32,
+            54
+          ]
+        },
+        {
+          "day": 660,
+          "alive": 60,
+          "births": 65,
+          "deaths": 11,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 11,
+          "servingsPerAgent": 3.68,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            48,
+            67
+          ]
+        },
+        {
+          "day": 690,
+          "alive": 60,
+          "births": 75,
+          "deaths": 21,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 21,
+          "servingsPerAgent": 1.62,
+          "agentsWithoutFood": 47,
+          "localSoilMoisture": [
+            51,
+            68
+          ]
+        },
+        {
+          "day": 700,
+          "alive": 60,
+          "births": 79,
+          "deaths": 25,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 25,
+          "servingsPerAgent": 5.35,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            35,
+            58
+          ]
+        },
+        {
+          "day": 720,
+          "alive": 60,
+          "births": 87,
+          "deaths": 33,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 33,
+          "servingsPerAgent": 5.73,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            41,
+            58
+          ]
+        },
+        {
+          "day": 750,
+          "alive": 60,
+          "births": 101,
+          "deaths": 47,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 47,
+          "servingsPerAgent": 4.27,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            49,
+            64
+          ]
+        },
+        {
+          "day": 780,
+          "alive": 60,
+          "births": 111,
+          "deaths": 57,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 57,
+          "servingsPerAgent": 5.3,
+          "agentsWithoutFood": 37,
+          "localSoilMoisture": [
+            19,
+            37
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_search_hint": 24348,
+            "food_goal_selected": 36610,
+            "food_goal_interrupted": 4980,
+            "food_action_started": 4676,
+            "food_spotted_on_search": 1821,
+            "fruit_picked": 4423,
+            "carried_meal": 4416,
+            "route_ended_short": 5030,
+            "queued_occupied": 13,
+            "direct_meal": 150,
+            "target_path_failed": 389,
+            "target_depleted_at_arrival": 370,
+            "depleted_route_abandoned": 322,
+            "target_missing_at_arrival": 260,
+            "depleted_while_queued": 2
+          },
+          "access": {
+            "no_local_source": 14495,
+            "stocked_out_of_sight": 13778,
+            "carrying_fruit": 101114,
+            "stocked_in_sight": 1067,
+            "all_local_sources_empty": 1869,
+            "stocked_without_scan": 20
+          },
+          "needs": {
+            "thirst": 6281,
+            "hunger": 30322,
+            "tiredness": 17415,
+            "none": 78325
+          },
+          "context": {
+            "explore_without_food_memory": 427,
+            "explore_despite_food_memory": 5386,
+            "selected_depleted_source": 1842,
+            "other_stocked_source_visible_while_traveling": 354,
+            "explore_with_cluster_only": 21297
+          },
+          "beforeHungerDeath": {}
+        },
+        "summer": {
+          "events": {
+            "food_action_started": 3617,
+            "fruit_picked": 3369,
+            "food_goal_interrupted": 4220,
+            "carried_meal": 3353,
+            "food_goal_selected": 32093,
+            "route_ended_short": 4205,
+            "food_search_hint": 20748,
+            "food_spotted_on_search": 1472,
+            "target_depleted_at_arrival": 433,
+            "target_path_failed": 536,
+            "depleted_route_abandoned": 415,
+            "direct_meal": 126,
+            "queued_occupied": 13,
+            "target_missing_at_arrival": 430,
+            "depleted_while_queued": 3
+          },
+          "access": {
+            "carrying_fruit": 75012,
+            "no_local_source": 12923,
+            "stocked_out_of_sight": 10731,
+            "stocked_in_sight": 915,
+            "all_local_sources_empty": 2394,
+            "stocked_without_scan": 14
+          },
+          "needs": {
+            "tiredness": 13318,
+            "none": 57624,
+            "thirst": 4830,
+            "hunger": 26217
+          },
+          "context": {
+            "explore_without_food_memory": 812,
+            "selected_depleted_source": 2174,
+            "explore_despite_food_memory": 7530,
+            "other_stocked_source_visible_while_traveling": 320,
+            "explore_with_cluster_only": 15326
+          },
+          "beforeHungerDeath": {}
+        },
+        "autumn": {
+          "events": {
+            "food_search_hint": 26586,
+            "food_goal_selected": 44127,
+            "route_ended_short": 5995,
+            "depleted_route_abandoned": 765,
+            "food_goal_interrupted": 7335,
+            "target_depleted_at_arrival": 810,
+            "food_action_started": 4595,
+            "fruit_picked": 4289,
+            "carried_meal": 4278,
+            "target_path_failed": 668,
+            "food_spotted_on_search": 1642,
+            "direct_meal": 152,
+            "queued_occupied": 17,
+            "target_missing_at_arrival": 265,
+            "depleted_while_queued": 5
+          },
+          "access": {
+            "stocked_out_of_sight": 13753,
+            "no_local_source": 18108,
+            "carrying_fruit": 90596,
+            "all_local_sources_empty": 4489,
+            "stocked_in_sight": 1144,
+            "stocked_without_scan": 16
+          },
+          "needs": {
+            "hunger": 35344,
+            "thirst": 7294,
+            "none": 70521,
+            "tiredness": 14947
+          },
+          "context": {
+            "explore_despite_food_memory": 13895,
+            "selected_depleted_source": 4067,
+            "other_stocked_source_visible_while_traveling": 333,
+            "explore_without_food_memory": 1280,
+            "explore_with_cluster_only": 15967
+          },
+          "beforeHungerDeath": {}
+        },
+        "winter": {
+          "events": {
+            "food_goal_selected": 37780,
+            "route_ended_short": 5554,
+            "food_search_hint": 22395,
+            "food_action_started": 4596,
+            "fruit_picked": 4334,
+            "target_depleted_at_arrival": 443,
+            "carried_meal": 4329,
+            "depleted_route_abandoned": 479,
+            "food_goal_interrupted": 6769,
+            "food_spotted_on_search": 1643,
+            "target_missing_at_arrival": 531,
+            "direct_meal": 142,
+            "target_path_failed": 749,
+            "queued_occupied": 11,
+            "depleted_while_queued": 3
+          },
+          "access": {
+            "carrying_fruit": 95540,
+            "stocked_in_sight": 1079,
+            "no_local_source": 15685,
+            "all_local_sources_empty": 2004,
+            "stocked_out_of_sight": 13216,
+            "stocked_without_scan": 25
+          },
+          "needs": {
+            "tiredness": 15145,
+            "thirst": 7450,
+            "none": 74983,
+            "hunger": 29971
+          },
+          "context": {
+            "selected_depleted_source": 2643,
+            "explore_despite_food_memory": 6788,
+            "other_stocked_source_visible_while_traveling": 340,
+            "explore_with_cluster_only": 18249,
+            "explore_without_food_memory": 446
+          },
+          "beforeHungerDeath": {}
+        }
+      },
+      "twoYearCheckpointsMatched": 45
+    },
+    {
+      "scenario": "long",
+      "seed": 20260421,
+      "band": "equator",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 6,
+      "days": 780,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 409,
+        "rain": 189,
+        "heatwave": 89,
+        "cold_front": 93
+      },
+      "ticksRun": 280800,
+      "alive": 60,
+      "births": 206,
+      "deathsByCause": {
+        "hunger": 138,
+        "old_age": 14
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 17166,
+      "regrowth": {
+        "forest_mushroom": {
+          "count": 922,
+          "min": 440,
+          "max": 560,
+          "mean": 493.9
+        },
+        "blueberry_bush": {
+          "count": 1340,
+          "min": 475,
+          "max": 540,
+          "mean": 497.69
+        },
+        "food": {
+          "count": 3427,
+          "min": 475,
+          "max": 540,
+          "mean": 497.34
+        }
+      },
+      "localFoodSamples": 83637,
+      "localServingsPerAgent": 2.04,
+      "localFoodEmptyPct": 73.46,
+      "travelCells": 63814198.3,
+      "meanTemperatureC": 19.51,
+      "meanNightVisionCells": 11.87,
+      "tickP95Ms": 4.49,
+      "peakRssBytes": 568668160,
+      "snapshotBytes": 688273,
+      "maxSnapshotBytes": 703265,
+      "replayTicks": 16,
+      "lateReplayTicks": 16,
+      "founders": [
+        {
+          "id": "a-1",
+          "lifespanDays": 550,
+          "death": {
+            "tick": 17749,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-2",
+          "lifespanDays": 678,
+          "death": {
+            "tick": 162729,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-3",
+          "lifespanDays": 665,
+          "death": {
+            "tick": 131718,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-4",
+          "lifespanDays": 506,
+          "death": {
+            "tick": 62069,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-5",
+          "lifespanDays": 513,
+          "death": {
+            "tick": 96863,
+            "cause": "hunger"
+          }
+        },
+        {
+          "id": "a-6",
+          "lifespanDays": 554,
+          "death": {
+            "tick": 85158,
+            "cause": "hunger"
+          }
+        }
+      ],
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1,
+          "agentsWithoutFood": 5,
+          "localSoilMoisture": [
+            39,
+            43
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            25,
+            36
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 14,
+          "births": 10,
+          "deaths": 2,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.43,
+          "agentsWithoutFood": 12,
+          "localSoilMoisture": [
+            23,
+            35
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 28,
+          "births": 27,
+          "deaths": 5,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.71,
+          "agentsWithoutFood": 18,
+          "localSoilMoisture": [
+            47,
+            56
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 50,
+          "births": 57,
+          "deaths": 13,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.36,
+          "agentsWithoutFood": 38,
+          "localSoilMoisture": [
+            40,
+            59
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 60,
+          "births": 80,
+          "deaths": 26,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.15,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            54,
+            68
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 60,
+          "births": 89,
+          "deaths": 35,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.83,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            30,
+            51
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 60,
+          "births": 99,
+          "deaths": 45,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.53,
+          "agentsWithoutFood": 47,
+          "localSoilMoisture": [
+            66,
+            74
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 60,
+          "births": 104,
+          "deaths": 50,
+          "foundersAlive": 3,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.08,
+          "agentsWithoutFood": 50,
+          "localSoilMoisture": [
+            33,
+            51
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 60,
+          "births": 115,
+          "deaths": 61,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.08,
+          "agentsWithoutFood": 50,
+          "localSoilMoisture": [
+            37,
+            54
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 60,
+          "births": 120,
+          "deaths": 66,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.85,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            42,
+            59
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 60,
+          "births": 130,
+          "deaths": 76,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.25,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            27,
+            44
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 60,
+          "births": 131,
+          "deaths": 77,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.75,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            25,
+            45
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 60,
+          "births": 137,
+          "deaths": 83,
+          "foundersAlive": 1,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            51,
+            65
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 60,
+          "births": 143,
+          "deaths": 89,
+          "foundersAlive": 1,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.23,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            36,
+            59
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 60,
+          "births": 147,
+          "deaths": 93,
+          "foundersAlive": 1,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.88,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            43,
+            60
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 60,
+          "births": 150,
+          "deaths": 96,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.72,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            42,
+            55
+          ]
+        },
+        {
+          "day": 500,
+          "alive": 60,
+          "births": 154,
+          "deaths": 100,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.47,
+          "agentsWithoutFood": 48,
+          "localSoilMoisture": [
+            32,
+            52
+          ]
+        },
+        {
+          "day": 510,
+          "alive": 60,
+          "births": 154,
+          "deaths": 100,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 4,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            53,
+            63
+          ]
+        },
+        {
+          "day": 540,
+          "alive": 60,
+          "births": 159,
+          "deaths": 105,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.92,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            29,
+            45
+          ]
+        },
+        {
+          "day": 567.5,
+          "alive": 60,
+          "births": 166,
+          "deaths": 112,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 1.92,
+          "agentsWithoutFood": 46,
+          "localSoilMoisture": [
+            48,
+            62
+          ]
+        },
+        {
+          "day": 570,
+          "alive": 60,
+          "births": 167,
+          "deaths": 113,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 4.9,
+          "agentsWithoutFood": 35,
+          "localSoilMoisture": [
+            74,
+            81
+          ]
+        },
+        {
+          "day": 600,
+          "alive": 60,
+          "births": 173,
+          "deaths": 119,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 1.25,
+          "agentsWithoutFood": 50,
+          "localSoilMoisture": [
+            65,
+            75
+          ]
+        },
+        {
+          "day": 630,
+          "alive": 60,
+          "births": 175,
+          "deaths": 121,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 1.8,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            38,
+            61
+          ]
+        },
+        {
+          "day": 660,
+          "alive": 60,
+          "births": 181,
+          "deaths": 127,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 4,
+          "servingsPerAgent": 2.67,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            54,
+            70
+          ]
+        },
+        {
+          "day": 690,
+          "alive": 60,
+          "births": 186,
+          "deaths": 132,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 5,
+          "servingsPerAgent": 5.82,
+          "agentsWithoutFood": 38,
+          "localSoilMoisture": [
+            51,
+            62
+          ]
+        },
+        {
+          "day": 700,
+          "alive": 60,
+          "births": 189,
+          "deaths": 135,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 6,
+          "servingsPerAgent": 3.9,
+          "agentsWithoutFood": 38,
+          "localSoilMoisture": [
+            42,
+            61
+          ]
+        },
+        {
+          "day": 720,
+          "alive": 60,
+          "births": 193,
+          "deaths": 139,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 8,
+          "servingsPerAgent": 3.38,
+          "agentsWithoutFood": 36,
+          "localSoilMoisture": [
+            61,
+            72
+          ]
+        },
+        {
+          "day": 750,
+          "alive": 60,
+          "births": 198,
+          "deaths": 144,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 10,
+          "servingsPerAgent": 2.77,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            34,
+            53
+          ]
+        },
+        {
+          "day": 780,
+          "alive": 60,
+          "births": 206,
+          "deaths": 152,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 14,
+          "servingsPerAgent": 3.27,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            46,
+            54
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_goal_selected": 42732,
+            "food_search_hint": 25898,
+            "food_action_started": 5264,
+            "food_spotted_on_search": 1035,
+            "direct_meal": 747,
+            "fruit_picked": 3882,
+            "food_goal_interrupted": 5644,
+            "carried_meal": 3881,
+            "route_ended_short": 7938,
+            "depleted_route_abandoned": 510,
+            "target_depleted_at_arrival": 449,
+            "target_path_failed": 603,
+            "hunger_death": 34,
+            "queued_occupied": 38,
+            "depleted_while_queued": 10,
+            "target_missing_at_arrival": 357
+          },
+          "access": {
+            "no_local_source": 19751,
+            "stocked_out_of_sight": 13282,
+            "carrying_fruit": 91721,
+            "stocked_in_sight": 1140,
+            "stocked_without_scan": 33,
+            "all_local_sources_empty": 2343
+          },
+          "needs": {
+            "hunger": 35375,
+            "none": 71690,
+            "tiredness": 15136,
+            "thirst": 6069
+          },
+          "context": {
+            "explore_without_food_memory": 3694,
+            "selected_depleted_source": 2836,
+            "explore_despite_food_memory": 8574,
+            "other_stocked_source_visible_while_traveling": 283,
+            "explore_with_cluster_only": 15731
+          },
+          "beforeHungerDeath": {
+            "stocked_out_of_sight": 215,
+            "no_local_source": 720,
+            "all_local_sources_empty": 2
+          }
+        },
+        "summer": {
+          "events": {
+            "depleted_route_abandoned": 473,
+            "food_goal_interrupted": 4946,
+            "food_search_hint": 24789,
+            "food_goal_selected": 39652,
+            "route_ended_short": 7088,
+            "food_action_started": 4250,
+            "fruit_picked": 3003,
+            "carried_meal": 2983,
+            "target_depleted_at_arrival": 463,
+            "direct_meal": 621,
+            "food_spotted_on_search": 709,
+            "target_path_failed": 570,
+            "hunger_death": 35,
+            "queued_occupied": 22,
+            "target_missing_at_arrival": 277,
+            "depleted_while_queued": 3
+          },
+          "access": {
+            "carrying_fruit": 69278,
+            "all_local_sources_empty": 2672,
+            "stocked_out_of_sight": 11936,
+            "no_local_source": 18498,
+            "stocked_in_sight": 966,
+            "stocked_without_scan": 37
+          },
+          "needs": {
+            "none": 54139,
+            "hunger": 32899,
+            "tiredness": 11428,
+            "thirst": 4921
+          },
+          "context": {
+            "explore_despite_food_memory": 9441,
+            "explore_without_food_memory": 4542,
+            "selected_depleted_source": 2608,
+            "other_stocked_source_visible_while_traveling": 185,
+            "explore_with_cluster_only": 12629
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 735,
+            "stocked_out_of_sight": 227,
+            "all_local_sources_empty": 4
+          }
+        },
+        "autumn": {
+          "events": {
+            "food_search_hint": 30063,
+            "food_goal_selected": 50170,
+            "carried_meal": 3696,
+            "route_ended_short": 8601,
+            "food_goal_interrupted": 7772,
+            "food_action_started": 5224,
+            "depleted_route_abandoned": 656,
+            "direct_meal": 729,
+            "fruit_picked": 3691,
+            "target_path_failed": 805,
+            "target_depleted_at_arrival": 656,
+            "food_spotted_on_search": 934,
+            "hunger_death": 39,
+            "queued_occupied": 38,
+            "depleted_while_queued": 4,
+            "target_missing_at_arrival": 279
+          },
+          "access": {
+            "carrying_fruit": 80573,
+            "no_local_source": 23184,
+            "stocked_out_of_sight": 15371,
+            "stocked_in_sight": 1173,
+            "all_local_sources_empty": 3593,
+            "stocked_without_scan": 48
+          },
+          "needs": {
+            "tiredness": 12928,
+            "none": 62867,
+            "hunger": 41073,
+            "thirst": 7074
+          },
+          "context": {
+            "explore_without_food_memory": 3708,
+            "explore_despite_food_memory": 13615,
+            "explore_with_cluster_only": 15496,
+            "selected_depleted_source": 3933,
+            "other_stocked_source_visible_while_traveling": 255
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 719,
+            "stocked_out_of_sight": 338,
+            "all_local_sources_empty": 21
+          }
+        },
+        "winter": {
+          "events": {
+            "food_goal_selected": 42789,
+            "food_goal_interrupted": 7235,
+            "food_search_hint": 24376,
+            "route_ended_short": 8280,
+            "food_action_started": 5133,
+            "food_spotted_on_search": 916,
+            "fruit_picked": 3813,
+            "direct_meal": 680,
+            "carried_meal": 3812,
+            "target_depleted_at_arrival": 548,
+            "target_path_failed": 317,
+            "depleted_route_abandoned": 581,
+            "queued_occupied": 33,
+            "depleted_while_queued": 5,
+            "target_missing_at_arrival": 246,
+            "hunger_death": 30
+          },
+          "access": {
+            "carrying_fruit": 86546,
+            "no_local_source": 19955,
+            "stocked_out_of_sight": 13382,
+            "stocked_without_scan": 48,
+            "all_local_sources_empty": 2463,
+            "stocked_in_sight": 1053
+          },
+          "needs": {
+            "none": 68157,
+            "hunger": 34717,
+            "thirst": 7220,
+            "tiredness": 13353
+          },
+          "context": {
+            "explore_despite_food_memory": 10816,
+            "explore_with_cluster_only": 13376,
+            "selected_depleted_source": 3263,
+            "explore_without_food_memory": 2281,
+            "other_stocked_source_visible_while_traveling": 222
+          },
+          "beforeHungerDeath": {
+            "no_local_source": 613,
+            "stocked_out_of_sight": 183,
+            "all_local_sources_empty": 32
+          }
+        }
+      },
+      "twoYearCheckpointsMatched": 45
+    },
+    {
+      "scenario": "long",
+      "seed": 20260422,
+      "band": "polar",
+      "mode": "moisture",
+      "size": 512,
+      "agents": 6,
+      "days": 780,
+      "startDay": 0,
+      "weatherDays": {
+        "clear": 379,
+        "rain": 205,
+        "heatwave": 108,
+        "cold_front": 88
+      },
+      "ticksRun": 280800,
+      "alive": 60,
+      "births": 113,
+      "deathsByCause": {
+        "old_age": 59
+      },
+      "extinctionTick": null,
+      "servingsConsumed": 17407,
+      "regrowth": {
+        "food": {
+          "count": 4222,
+          "min": 475,
+          "max": 536,
+          "mean": 498.82
+        },
+        "blueberry_bush": {
+          "count": 1321,
+          "min": 475,
+          "max": 537,
+          "mean": 498.33
+        },
+        "forest_mushroom": {
+          "count": 210,
+          "min": 444,
+          "max": 546,
+          "mean": 494.73
+        }
+      },
+      "localFoodSamples": 84595,
+      "localServingsPerAgent": 2.54,
+      "localFoodEmptyPct": 73.1,
+      "travelCells": 66123265.15,
+      "meanTemperatureC": 20.17,
+      "meanNightVisionCells": 11.13,
+      "tickP95Ms": 6.37,
+      "peakRssBytes": 538210304,
+      "snapshotBytes": 728827,
+      "maxSnapshotBytes": 728827,
+      "replayTicks": 16,
+      "lateReplayTicks": 16,
+      "founders": [
+        {
+          "id": "a-1",
+          "lifespanDays": 600,
+          "death": {
+            "tick": 216000,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-2",
+          "lifespanDays": 684,
+          "death": {
+            "tick": 246240,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-3",
+          "lifespanDays": 540,
+          "death": {
+            "tick": 194400,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-4",
+          "lifespanDays": 619,
+          "death": {
+            "tick": 222840,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-5",
+          "lifespanDays": 700,
+          "death": {
+            "tick": 252000,
+            "cause": "old_age"
+          }
+        },
+        {
+          "id": "a-6",
+          "lifespanDays": 519,
+          "death": {
+            "tick": 186840,
+            "cause": "old_age"
+          }
+        }
+      ],
+      "daily": [
+        {
+          "day": 0.5,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0,
+          "agentsWithoutFood": 6,
+          "localSoilMoisture": [
+            40,
+            42
+          ]
+        },
+        {
+          "day": 30,
+          "alive": 6,
+          "births": 0,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.67,
+          "agentsWithoutFood": 4,
+          "localSoilMoisture": [
+            42,
+            51
+          ]
+        },
+        {
+          "day": 60,
+          "alive": 15,
+          "births": 9,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.07,
+          "agentsWithoutFood": 14,
+          "localSoilMoisture": [
+            55,
+            66
+          ]
+        },
+        {
+          "day": 90,
+          "alive": 32,
+          "births": 26,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.59,
+          "agentsWithoutFood": 18,
+          "localSoilMoisture": [
+            43,
+            56
+          ]
+        },
+        {
+          "day": 120,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.53,
+          "agentsWithoutFood": 52,
+          "localSoilMoisture": [
+            34,
+            54
+          ]
+        },
+        {
+          "day": 150,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.08,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            63,
+            76
+          ]
+        },
+        {
+          "day": 180,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.27,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            42,
+            61
+          ]
+        },
+        {
+          "day": 210,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 0.75,
+          "agentsWithoutFood": 49,
+          "localSoilMoisture": [
+            59,
+            72
+          ]
+        },
+        {
+          "day": 240,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.35,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            41,
+            57
+          ]
+        },
+        {
+          "day": 270,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.48,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            23,
+            44
+          ]
+        },
+        {
+          "day": 300,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.8,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            16,
+            36
+          ]
+        },
+        {
+          "day": 330,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.63,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            43,
+            55
+          ]
+        },
+        {
+          "day": 360,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.08,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            29,
+            42
+          ]
+        },
+        {
+          "day": 390,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.95,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            31,
+            52
+          ]
+        },
+        {
+          "day": 420,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.75,
+          "agentsWithoutFood": 35,
+          "localSoilMoisture": [
+            65,
+            79
+          ]
+        },
+        {
+          "day": 450,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 2.87,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            53,
+            67
+          ]
+        },
+        {
+          "day": 480,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            48,
+            62
+          ]
+        },
+        {
+          "day": 500,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 3.77,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            40,
+            54
+          ]
+        },
+        {
+          "day": 510,
+          "alive": 60,
+          "births": 54,
+          "deaths": 0,
+          "foundersAlive": 6,
+          "oldAgeDeaths": 0,
+          "servingsPerAgent": 1.73,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            39,
+            56
+          ]
+        },
+        {
+          "day": 519,
+          "alive": 60,
+          "births": 55,
+          "deaths": 1,
+          "foundersAlive": 5,
+          "oldAgeDeaths": 1,
+          "servingsPerAgent": 4.02,
+          "agentsWithoutFood": 40,
+          "localSoilMoisture": [
+            40,
+            52
+          ]
+        },
+        {
+          "day": 540,
+          "alive": 60,
+          "births": 56,
+          "deaths": 2,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 2,
+          "servingsPerAgent": 2.98,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            24,
+            41
+          ]
+        },
+        {
+          "day": 570,
+          "alive": 60,
+          "births": 56,
+          "deaths": 2,
+          "foundersAlive": 4,
+          "oldAgeDeaths": 2,
+          "servingsPerAgent": 3.9,
+          "agentsWithoutFood": 42,
+          "localSoilMoisture": [
+            19,
+            35
+          ]
+        },
+        {
+          "day": 600,
+          "alive": 60,
+          "births": 58,
+          "deaths": 4,
+          "foundersAlive": 3,
+          "oldAgeDeaths": 4,
+          "servingsPerAgent": 2.65,
+          "agentsWithoutFood": 45,
+          "localSoilMoisture": [
+            25,
+            42
+          ]
+        },
+        {
+          "day": 630,
+          "alive": 60,
+          "births": 61,
+          "deaths": 7,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 7,
+          "servingsPerAgent": 2.82,
+          "agentsWithoutFood": 41,
+          "localSoilMoisture": [
+            35,
+            54
+          ]
+        },
+        {
+          "day": 660,
+          "alive": 60,
+          "births": 65,
+          "deaths": 11,
+          "foundersAlive": 2,
+          "oldAgeDeaths": 11,
+          "servingsPerAgent": 4.25,
+          "agentsWithoutFood": 44,
+          "localSoilMoisture": [
+            41,
+            58
+          ]
+        },
+        {
+          "day": 690,
+          "alive": 60,
+          "births": 77,
+          "deaths": 23,
+          "foundersAlive": 1,
+          "oldAgeDeaths": 23,
+          "servingsPerAgent": 4.97,
+          "agentsWithoutFood": 41,
+          "localSoilMoisture": [
+            36,
+            57
+          ]
+        },
+        {
+          "day": 700,
+          "alive": 60,
+          "births": 82,
+          "deaths": 28,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 28,
+          "servingsPerAgent": 4.35,
+          "agentsWithoutFood": 38,
+          "localSoilMoisture": [
+            45,
+            63
+          ]
+        },
+        {
+          "day": 720,
+          "alive": 60,
+          "births": 89,
+          "deaths": 35,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 35,
+          "servingsPerAgent": 2.23,
+          "agentsWithoutFood": 43,
+          "localSoilMoisture": [
+            51,
+            66
+          ]
+        },
+        {
+          "day": 750,
+          "alive": 60,
+          "births": 104,
+          "deaths": 50,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 50,
+          "servingsPerAgent": 7.53,
+          "agentsWithoutFood": 34,
+          "localSoilMoisture": [
+            35,
+            49
+          ]
+        },
+        {
+          "day": 780,
+          "alive": 60,
+          "births": 113,
+          "deaths": 59,
+          "foundersAlive": 0,
+          "oldAgeDeaths": 59,
+          "servingsPerAgent": 5.23,
+          "agentsWithoutFood": 39,
+          "localSoilMoisture": [
+            36,
+            51
+          ]
+        }
+      ],
+      "foodDiagnostics": {
+        "spring": {
+          "events": {
+            "food_goal_selected": 23156,
+            "food_search_hint": 11520,
+            "food_goal_interrupted": 4015,
+            "food_action_started": 4718,
+            "food_spotted_on_search": 851,
+            "fruit_picked": 4507,
+            "carried_meal": 4470,
+            "route_ended_short": 5590,
+            "target_depleted_at_arrival": 311,
+            "target_path_failed": 166,
+            "depleted_route_abandoned": 333,
+            "direct_meal": 134,
+            "queued_occupied": 10,
+            "target_missing_at_arrival": 413,
+            "depleted_while_queued": 2
+          },
+          "access": {
+            "no_local_source": 8879,
+            "stocked_out_of_sight": 8840,
+            "carrying_fruit": 113337,
+            "stocked_in_sight": 1027,
+            "all_local_sources_empty": 712,
+            "stocked_without_scan": 17
+          },
+          "needs": {
+            "hunger": 18731,
+            "thirst": 7017,
+            "none": 89984,
+            "tiredness": 17080
+          },
+          "context": {
+            "explore_without_food_memory": 519,
+            "other_stocked_source_visible_while_traveling": 261,
+            "explore_despite_food_memory": 4188,
+            "selected_depleted_source": 1500,
+            "explore_with_cluster_only": 7159
+          },
+          "beforeHungerDeath": {}
+        },
+        "summer": {
+          "events": {
+            "food_search_hint": 15292,
+            "food_goal_selected": 27947,
+            "carried_meal": 3633,
+            "food_goal_interrupted": 4409,
+            "food_action_started": 3960,
+            "fruit_picked": 3631,
+            "route_ended_short": 5269,
+            "direct_meal": 170,
+            "food_spotted_on_search": 752,
+            "depleted_route_abandoned": 610,
+            "target_depleted_at_arrival": 561,
+            "target_path_failed": 665,
+            "queued_occupied": 13,
+            "depleted_while_queued": 5,
+            "target_missing_at_arrival": 143
+          },
+          "access": {
+            "carrying_fruit": 87155,
+            "stocked_out_of_sight": 8650,
+            "no_local_source": 11039,
+            "all_local_sources_empty": 2813,
+            "stocked_in_sight": 865,
+            "stocked_without_scan": 15
+          },
+          "needs": {
+            "none": 68555,
+            "tiredness": 13743,
+            "hunger": 22522,
+            "thirst": 5717
+          },
+          "context": {
+            "explore_despite_food_memory": 9646,
+            "selected_depleted_source": 2626,
+            "explore_without_food_memory": 2177,
+            "other_stocked_source_visible_while_traveling": 167,
+            "explore_with_cluster_only": 5118
+          },
+          "beforeHungerDeath": {}
+        },
+        "autumn": {
+          "events": {
+            "food_search_hint": 17034,
+            "food_goal_selected": 32190,
+            "food_goal_interrupted": 6535,
+            "carried_meal": 4309,
+            "depleted_route_abandoned": 680,
+            "food_action_started": 4647,
+            "direct_meal": 156,
+            "route_ended_short": 5936,
+            "fruit_picked": 4322,
+            "target_depleted_at_arrival": 653,
+            "food_spotted_on_search": 903,
+            "target_path_failed": 508,
+            "queued_occupied": 13,
+            "depleted_while_queued": 2,
+            "target_missing_at_arrival": 142
+          },
+          "access": {
+            "carrying_fruit": 100455,
+            "stocked_out_of_sight": 10568,
+            "no_local_source": 13203,
+            "all_local_sources_empty": 2692,
+            "stocked_in_sight": 1056,
+            "stocked_without_scan": 23
+          },
+          "needs": {
+            "none": 79548,
+            "hunger": 25455,
+            "tiredness": 14845,
+            "thirst": 8149
+          },
+          "context": {
+            "explore_despite_food_memory": 10459,
+            "explore_without_food_memory": 711,
+            "selected_depleted_source": 3237,
+            "other_stocked_source_visible_while_traveling": 238,
+            "explore_with_cluster_only": 7459
+          },
+          "beforeHungerDeath": {}
+        },
+        "winter": {
+          "events": {
+            "food_search_hint": 13705,
+            "food_goal_selected": 27699,
+            "food_goal_interrupted": 6063,
+            "food_action_started": 4671,
+            "fruit_picked": 4315,
+            "route_ended_short": 5699,
+            "carried_meal": 4312,
+            "depleted_route_abandoned": 441,
+            "food_spotted_on_search": 832,
+            "target_missing_at_arrival": 467,
+            "target_path_failed": 576,
+            "target_depleted_at_arrival": 465,
+            "direct_meal": 172,
+            "queued_occupied": 14,
+            "depleted_while_queued": 5
+          },
+          "access": {
+            "carrying_fruit": 103132,
+            "stocked_out_of_sight": 9951,
+            "no_local_source": 11083,
+            "stocked_in_sight": 1045,
+            "all_local_sources_empty": 1178,
+            "stocked_without_scan": 27
+          },
+          "needs": {
+            "thirst": 8066,
+            "none": 82330,
+            "hunger": 21328,
+            "tiredness": 14692
+          },
+          "context": {
+            "explore_with_cluster_only": 7441,
+            "selected_depleted_source": 2321,
+            "explore_despite_food_memory": 6338,
+            "other_stocked_source_visible_while_traveling": 208,
+            "explore_without_food_memory": 380
+          },
+          "beforeHungerDeath": {}
+        }
+      },
+      "twoYearCheckpointsMatched": 45
+    }
+  ],
+  "capacityRuns": [
+    {
+      "season": "summer",
+      "startDay": 60,
+      "ticksRun": 7560,
+      "tickP95Ms": 290.89,
+      "deathsByCause": {},
+      "highWaterRssBytes": 437727232,
+      "viewer": {
+        "byRoute": {
+          "/world/meta": {
+            "requests": 1,
+            "p95Ms": 162.09,
+            "decodedBytes": 643,
+            "missing": 0
+          },
+          "/agents": {
+            "requests": 1,
+            "p95Ms": 62.5,
+            "decodedBytes": 48542,
+            "missing": 0
+          },
+          "/world/chunks": {
+            "requests": 30,
+            "p95Ms": 6903.52,
+            "decodedBytes": 28097189,
+            "missing": 0
+          },
+          "/entities/in-view": {
+            "requests": 356,
+            "p95Ms": 2287.63,
+            "decodedBytes": 25716821,
+            "missing": 0
+          },
+          "/health": {
+            "requests": 1,
+            "p95Ms": 1000.78,
+            "decodedBytes": 29,
+            "missing": 0
+          },
+          "/world/statistics": {
+            "requests": 1,
+            "p95Ms": 1005.94,
+            "decodedBytes": 444,
+            "missing": 0
+          },
+          "/object-definitions": {
+            "requests": 1,
+            "p95Ms": 1031.62,
+            "decodedBytes": 2649,
+            "missing": 0
+          },
+          "/agents/:id": {
+            "requests": 291,
+            "p95Ms": 2108.31,
+            "decodedBytes": 5175345,
+            "missing": 0
+          },
+          "/simulation/status": {
+            "requests": 221,
+            "p95Ms": 2113.53,
+            "decodedBytes": 95148,
+            "missing": 0
+          }
+        },
+        "failures": []
+      },
+      "daily": [
+        {
+          "day": 61,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1023556,
+          "backupBytes": 1025961,
+          "highWaterRssBytes": 240295936
+        },
+        {
+          "day": 62,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1325054,
+          "backupBytes": 1324227,
+          "highWaterRssBytes": 328450048
+        },
+        {
+          "day": 63,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1526899,
+          "backupBytes": 1549358,
+          "highWaterRssBytes": 343281664
+        },
+        {
+          "day": 64,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1620725,
+          "backupBytes": 1622936,
+          "highWaterRssBytes": 355979264
+        },
+        {
+          "day": 65,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1804869,
+          "backupBytes": 1817704,
+          "highWaterRssBytes": 369111040
+        },
+        {
+          "day": 66,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1790361,
+          "backupBytes": 1790027,
+          "highWaterRssBytes": 369373184
+        },
+        {
+          "day": 67,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1867153,
+          "backupBytes": 1866724,
+          "highWaterRssBytes": 370589696
+        },
+        {
+          "day": 68,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1887939,
+          "backupBytes": 1890331,
+          "highWaterRssBytes": 379428864
+        },
+        {
+          "day": 69,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1924520,
+          "backupBytes": 1930611,
+          "highWaterRssBytes": 388243456
+        },
+        {
+          "day": 70,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1960803,
+          "backupBytes": 1967116,
+          "highWaterRssBytes": 400023552
+        },
+        {
+          "day": 71,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2000321,
+          "backupBytes": 1996372,
+          "highWaterRssBytes": 405561344
+        },
+        {
+          "day": 72,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1993046,
+          "backupBytes": 1998282,
+          "highWaterRssBytes": 417775616
+        },
+        {
+          "day": 73,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2001097,
+          "backupBytes": 2002064,
+          "highWaterRssBytes": 417775616
+        },
+        {
+          "day": 74,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2008863,
+          "backupBytes": 2001711,
+          "highWaterRssBytes": 420917248
+        },
+        {
+          "day": 75,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1916569,
+          "backupBytes": 1907106,
+          "highWaterRssBytes": 420917248
+        },
+        {
+          "day": 76,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1886700,
+          "backupBytes": 1887201,
+          "highWaterRssBytes": 426663936
+        },
+        {
+          "day": 77,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1919915,
+          "backupBytes": 1926275,
+          "highWaterRssBytes": 426663936
+        },
+        {
+          "day": 78,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1869238,
+          "backupBytes": 1866488,
+          "highWaterRssBytes": 426823680
+        },
+        {
+          "day": 79,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1930042,
+          "backupBytes": 1921539,
+          "highWaterRssBytes": 426823680
+        },
+        {
+          "day": 80,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1987237,
+          "backupBytes": 1979017,
+          "highWaterRssBytes": 435027968
+        },
+        {
+          "day": 81,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1981231,
+          "backupBytes": 1971082,
+          "highWaterRssBytes": 437727232
+        }
+      ]
+    },
+    {
+      "season": "winter",
+      "startDay": 180,
+      "ticksRun": 7560,
+      "tickP95Ms": 245.15,
+      "deathsByCause": {},
+      "highWaterRssBytes": 437723136,
+      "viewer": {
+        "byRoute": {
+          "/world/meta": {
+            "requests": 1,
+            "p95Ms": 132.58,
+            "decodedBytes": 643,
+            "missing": 0
+          },
+          "/agents": {
+            "requests": 1,
+            "p95Ms": 36.23,
+            "decodedBytes": 48662,
+            "missing": 0
+          },
+          "/world/chunks": {
+            "requests": 28,
+            "p95Ms": 4649.22,
+            "decodedBytes": 26195436,
+            "missing": 0
+          },
+          "/entities/in-view": {
+            "requests": 328,
+            "p95Ms": 2205.92,
+            "decodedBytes": 23672404,
+            "missing": 0
+          },
+          "/health": {
+            "requests": 1,
+            "p95Ms": 1029.57,
+            "decodedBytes": 29,
+            "missing": 0
+          },
+          "/world/statistics": {
+            "requests": 1,
+            "p95Ms": 1029.59,
+            "decodedBytes": 444,
+            "missing": 0
+          },
+          "/object-definitions": {
+            "requests": 1,
+            "p95Ms": 1039.48,
+            "decodedBytes": 2649,
+            "missing": 0
+          },
+          "/agents/:id": {
+            "requests": 267,
+            "p95Ms": 1592.15,
+            "decodedBytes": 4009645,
+            "missing": 0
+          },
+          "/simulation/status": {
+            "requests": 203,
+            "p95Ms": 1997.77,
+            "decodedBytes": 87969,
+            "missing": 0
+          }
+        },
+        "failures": []
+      },
+      "daily": [
+        {
+          "day": 181,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1089015,
+          "backupBytes": 1081147,
+          "highWaterRssBytes": 248815616
+        },
+        {
+          "day": 182,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1350951,
+          "backupBytes": 1351559,
+          "highWaterRssBytes": 314773504
+        },
+        {
+          "day": 183,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1493540,
+          "backupBytes": 1492834,
+          "highWaterRssBytes": 337383424
+        },
+        {
+          "day": 184,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1557879,
+          "backupBytes": 1566416,
+          "highWaterRssBytes": 349921280
+        },
+        {
+          "day": 185,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1650541,
+          "backupBytes": 1655963,
+          "highWaterRssBytes": 351698944
+        },
+        {
+          "day": 186,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1691050,
+          "backupBytes": 1697957,
+          "highWaterRssBytes": 356298752
+        },
+        {
+          "day": 187,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1835066,
+          "backupBytes": 1833002,
+          "highWaterRssBytes": 356298752
+        },
+        {
+          "day": 188,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1818959,
+          "backupBytes": 1817610,
+          "highWaterRssBytes": 356298752
+        },
+        {
+          "day": 189,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1842359,
+          "backupBytes": 1829848,
+          "highWaterRssBytes": 369811456
+        },
+        {
+          "day": 190,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1856108,
+          "backupBytes": 1850870,
+          "highWaterRssBytes": 381464576
+        },
+        {
+          "day": 191,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1849015,
+          "backupBytes": 1846397,
+          "highWaterRssBytes": 389902336
+        },
+        {
+          "day": 192,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1926314,
+          "backupBytes": 1922383,
+          "highWaterRssBytes": 395395072
+        },
+        {
+          "day": 193,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1937569,
+          "backupBytes": 1936984,
+          "highWaterRssBytes": 399921152
+        },
+        {
+          "day": 194,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1863908,
+          "backupBytes": 1867182,
+          "highWaterRssBytes": 405790720
+        },
+        {
+          "day": 195,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1909941,
+          "backupBytes": 1911873,
+          "highWaterRssBytes": 415944704
+        },
+        {
+          "day": 196,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1912794,
+          "backupBytes": 1901827,
+          "highWaterRssBytes": 415944704
+        },
+        {
+          "day": 197,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 1955724,
+          "backupBytes": 1950417,
+          "highWaterRssBytes": 415944704
+        },
+        {
+          "day": 198,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2011502,
+          "backupBytes": 2004849,
+          "highWaterRssBytes": 420990976
+        },
+        {
+          "day": 199,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2042502,
+          "backupBytes": 2041197,
+          "highWaterRssBytes": 437026816
+        },
+        {
+          "day": 200,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2135410,
+          "backupBytes": 2132699,
+          "highWaterRssBytes": 437723136
+        },
+        {
+          "day": 201,
+          "agentCount": 60,
+          "birthCount": 0,
+          "deathCount": 0,
+          "primaryBytes": 2106665,
+          "backupBytes": 2099596,
+          "highWaterRssBytes": 437723136
+        }
+      ]
+    }
+  ],
+  "pacedViewerCheck": {
+    "season": "paced",
+    "startDay": 79.4,
+    "ticksRun": 5,
+    "tickP95Ms": 703.6,
+    "deathsByCause": {},
+    "highWaterRssBytes": 138469376,
+    "viewer": {
+      "byRoute": {
+        "/world/meta": {
+          "requests": 1,
+          "p95Ms": 56.01,
+          "decodedBytes": 643,
+          "missing": 0
+        },
+        "/agents": {
+          "requests": 1,
+          "p95Ms": 14.35,
+          "decodedBytes": 112116,
+          "missing": 0
+        },
+        "/world/chunks": {
+          "requests": 4,
+          "p95Ms": 918.73,
+          "decodedBytes": 3754526,
+          "missing": 0
+        },
+        "/entities/in-view": {
+          "requests": 42,
+          "p95Ms": 764.57,
+          "decodedBytes": 2541648,
+          "missing": 0
+        },
+        "/health": {
+          "requests": 1,
+          "p95Ms": 753.16,
+          "decodedBytes": 29,
+          "missing": 0
+        },
+        "/world/statistics": {
+          "requests": 1,
+          "p95Ms": 753.43,
+          "decodedBytes": 503,
+          "missing": 0
+        },
+        "/object-definitions": {
+          "requests": 1,
+          "p95Ms": 759.22,
+          "decodedBytes": 2649,
+          "missing": 0
+        },
+        "/agents/:id": {
+          "requests": 33,
+          "p95Ms": 27.35,
+          "decodedBytes": 667253,
+          "missing": 0
+        },
+        "/simulation/status": {
+          "requests": 25,
+          "p95Ms": 708.17,
+          "decodedBytes": 10775,
+          "missing": 0
+        }
+      },
+      "failures": []
+    },
+    "daily": [
+      {
+        "day": 79.41388888888889,
+        "agentCount": 60,
+        "birthCount": 0,
+        "deathCount": 0,
+        "primaryBytes": 1991288,
+        "backupBytes": 1991288,
+        "highWaterRssBytes": 138469376
+      }
+    ]
+  }
+}

@@ -130,6 +130,16 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
     const store = createSnapshotStore(dir, config, world.objectCatalog, world);
     assert.equal(world.agents.listAll().length, agents);
     placeFounders(world, band);
+    const founders = new Map(world.agents.listAll().map(agent =>
+      [agent.id, { id: agent.id, lifespanDays: agent.lifespanDays }]));
+    const causes = {};
+    const addDeath = world.deaths.addDeath;
+    world.deaths.addDeath = (id, tick, cause) => {
+      causes[cause] = (causes[cause] || 0) + 1;
+      const founder = founders.get(id);
+      if (founder) founder.death = { tick, cause };
+      return addDeath(id, tick, cause);
+    };
     // Stress windows start with identical fresh founders at a later clock
     // date. Soil reconstructs actual prior weather without simulating agents.
     world.simulation.restore({ ...world.simulation.snapshot(), tickCount: startTick });
@@ -140,6 +150,8 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
     let maxSnapshotBytes = 0;
     let extinctionTick = null;
     let replayTicks = 0;
+    let lateReplayTicks = 0;
+    let lateReplay = false;
     let replayWorld = null;
     let servingsConsumed = 0;
     let travel = 0;
@@ -204,6 +216,8 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
       localServings += food.total;
       emptyFoodSamples += food.empty;
       daily.push({ day: round(elapsed / tpd), alive: residents.length, births: status.birthCount, deaths: status.deathCount,
+        foundersAlive: residents.filter(agent => founders.has(agent.id)).length,
+        oldAgeDeaths: causes.old_age || 0,
         servingsPerAgent: average(food.total, residents.length), agentsWithoutFood: food.empty,
         localSoilMoisture: Number.isFinite(bounds.min) ? [bounds.min, bounds.max] : null });
     };
@@ -221,7 +235,8 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
       if (replayWorld) {
         replayWorld.simulation.tick();
         assert.deepEqual(replayWorld.snapshotState(), world.snapshotState());
-        if (++replayTicks === 16) replayWorld = null;
+        const checked = lateReplay ? ++lateReplayTicks : ++replayTicks;
+        if (checked === 16) replayWorld = null;
       }
       assert.ok(residents.length <= world.reproductionPolicy.maxPopulation, 'population cap');
       for (const a of residents) {
@@ -231,10 +246,16 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
       if (elapsed % 60 === 0 || !residents.length) rss = Math.max(rss, process.memoryUsage().rss);
       if (elapsed % tpd === Math.floor(tpd / 2) || elapsed % tpd === 0 || !residents.length || elapsed === horizon) sample(residents, tick, elapsed);
       if (elapsed % (tpd * 14) === 0 || !residents.length || elapsed === horizon) snapshot();
-      if (!replayWorld && replayTicks === 0 && mode === 'moisture' && elapsed >= tpd && world.objects.snapshot().regrowsAt.length > 0) {
-        snapshot();
-        replayWorld = createWorld({ ...options, snapshotDir: dir });
-        assert.deepEqual(replayWorld.snapshotState(), world.snapshotState());
+      if (!replayWorld && mode === 'moisture' && residents.length) {
+        const lateReplayDue = elapsed === 700 * tpd && horizon >= elapsed + 16;
+        const firstReplayDue = replayTicks === 0 && elapsed >= tpd
+          && world.objects.snapshot().regrowsAt.length > 0;
+        if (firstReplayDue || lateReplayDue) {
+          lateReplay = lateReplayDue;
+          snapshot();
+          replayWorld = createWorld({ ...options, snapshotDir: dir, onFoodEvent: null });
+          assert.deepEqual(replayWorld.snapshotState(), world.snapshotState());
+        }
       }
       if (!residents.length) {
         extinctionTick = tick;
@@ -242,8 +263,6 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
       }
     }
     const status = world.simulation.getStatus();
-    const causes = {};
-    for (const death of world.deaths.getAll()) causes[death.cause] = (causes[death.cause] || 0) + 1;
     assert.equal(Object.values(causes).reduce((a, b) => a + b, 0), status.deathCount);
     for (const value of Object.values(extents)) {
       value.mean = average(value.sum, value.count);
@@ -257,7 +276,7 @@ function run({ scenario, seed, band, mode, size, agents, days, foodDiagnostics }
       travelCells: round(travel), meanTemperatureC: average(temperature, populationSamples),
       meanNightVisionCells: average(nightVision, nightSamples),
       tickP95Ms: percentiles(timings, [.95])[0], peakRssBytes: rss,
-      snapshotBytes, maxSnapshotBytes, replayTicks, daily,
+      snapshotBytes, maxSnapshotBytes, replayTicks, lateReplayTicks, founders: [...founders.values()], daily,
       ...(diagnostics && { foodDiagnostics: diagnostics.results() }) };
   } finally {
     world.stop();
@@ -277,7 +296,7 @@ function main() {
   assert.ok((flag === undefined || flag === '--food-diagnostics') && rest.length === 0);
   for (const value of [seed, size, agents, days]) assert.ok(/^\d+$/.test(value));
   assert.ok(+seed <= 0xffffffff && +size >= 64 && +size <= 5120 && +size % 64 === 0
-    && +agents >= 1 && +agents <= 60 && +days >= 1 && +days <= 480);
+    && +agents >= 1 && +agents <= 60 && +days >= 1 && +days <= 780);
   assert.ok(!['wet', 'drought'].includes(scenario) || +days <= 226);
   const log = console.log;
   console.log = (...args) => { if (!String(args[0]).startsWith('[simulation]')) log(...args); };
